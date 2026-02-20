@@ -1,0 +1,16 @@
+cellMap,*NOR2X3,*NOR2X3,*CORELIBD,*cmos_sch
+netMap,*NOR2X3,*vdd!,*vdd!
+netMap,*NOR2X3,*gnd!,*0
+instMap,*NOR2X3,*M_i_3,*M_i_3
+instMaster,*NOR2X3,*M_i_3,*PRIMLIB_pmos4_spectre,*modp
+instMap,*NOR2X3,*M_i_2,*M_i_2
+instMaster,*NOR2X3,*M_i_2,*PRIMLIB_pmos4_spectre,*modp
+instMap,*NOR2X3,*M_i_1,*M_i_1
+instMaster,*NOR2X3,*M_i_1,*PRIMLIB_nmos4_spectre,*modn
+instMap,*NOR2X3,*M_i_0,*M_i_0
+instMaster,*NOR2X3,*M_i_0,*PRIMLIB_nmos4_spectre,*modn
+netMap,*NOR2X3,*inh_gnd_gnd!,*inh_gnd
+netMap,*NOR2X3,*inh_vdd_vdd!,*inh_vdd
+portMap,*NOR2X3,*A,*A
+portMap,*NOR2X3,*B,*B
+portMap,*NOR2X3,*Q,*Q

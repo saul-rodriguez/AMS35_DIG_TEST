@@ -1,0 +1,11 @@
+
+counter (* 
+integer cds_net_set
+[0:1] = { "gnd","vdd" };
+integer gnd = "gndd";
+integer vdd = "vddd";
+*) I0 ( .out(out), .reset(reset), .clk(clk), .enable(enable));
+
+stimulus_counter I1 ( .clk(clk), .enable(enable), .reset(reset));
+
+endmodule

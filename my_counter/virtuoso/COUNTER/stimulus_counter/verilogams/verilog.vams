@@ -1,0 +1,37 @@
+//Verilog-AMS HDL for "COUNTER", "stimulus_counter" "verilogams"
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+`timescale 1ns / 1ps
+
+module stimulus_counter ( clk, enable, reset );
+
+  output enable;
+  output reset;
+  output clk;
+
+  reg clk, reset, enable;
+
+  initial begin
+	//$dumpfile("dump.vcd");
+	//$dumpvars(0,counter1);
+	
+	//SDF annotation
+	$sdf_annotate("/home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf",I0,,"sdf.log","MAXIMUM");
+
+	clk = 0;
+	reset = 0;
+	enable = 0;
+	#16 reset = 1;
+	#18 reset = 0;
+	#10 enable = 1;	
+	#1000 $finish;
+  end
+    
+  always begin
+	#10 clk = ~clk;
+  end
+
+endmodule
+

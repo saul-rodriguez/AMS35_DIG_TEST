@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(19Feb2026:23:08:10):( xrun -f /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/.mapi/mapi_run.args )&&(/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/.mapi//xcelium.d/env.d/env.history.19Feb2026_23_08_10)

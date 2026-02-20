@@ -1,0 +1,6 @@
+    MP0 (net5 net7 inh_vdd inh_vdd) modp w=2.85u l=8.9u as=2.4225e-12 \
+        ad=2.4225e-12 ps=4.55u pd=4.55u nrd=0.1754386 nrs=0.1754386 ng=1
+    MN0 (inh_gnd net5 net7 inh_gnd) modn w=9.8u l=1.25u as=8.33e-12 \
+        ad=8.33e-12 ps=11.5u pd=11.5u nrd=0.05102041 nrs=0.05102041 ng=1
+ends FILLCAPX8
+// End of subcircuit definition.

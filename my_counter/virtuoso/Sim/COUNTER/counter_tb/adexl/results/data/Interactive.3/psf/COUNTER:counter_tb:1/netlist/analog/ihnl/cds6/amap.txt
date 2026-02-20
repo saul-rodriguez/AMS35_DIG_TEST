@@ -1,0 +1,11 @@
+cellMap,*CLKINVX4,*CLKINVX4,*CORELIBD,*cmos_sch
+netMap,*CLKINVX4,*vdd!,*vdd!
+netMap,*CLKINVX4,*gnd!,*0
+instMap,*CLKINVX4,*M_i_1,*M_i_1
+instMaster,*CLKINVX4,*M_i_1,*PRIMLIB_pmos4_spectre,*modp
+instMap,*CLKINVX4,*M_i_0,*M_i_0
+instMaster,*CLKINVX4,*M_i_0,*PRIMLIB_nmos4_spectre,*modn
+netMap,*CLKINVX4,*inh_gnd_gnd!,*inh_gnd
+netMap,*CLKINVX4,*inh_vdd_vdd!,*inh_vdd
+portMap,*CLKINVX4,*A,*A
+portMap,*CLKINVX4,*Q,*Q

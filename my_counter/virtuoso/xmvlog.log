@@ -1,0 +1,27 @@
+xmvlog: *W,DLNOHV: Unable to find an 'hdl.var' file to load in.
+TOOL:	xmvlog(64)	24.09-s008: Started on Feb 19, 2026 at 21:06:29 UTC
+xmvlog
+    -work __nclib
+    -view module
+    -logfile xmvlog.log
+    -cdslib /tmp/ihdl_cdslibc3967_193967
+    -messages
+    -nostdout
+    -nocopyright
+    -ESCAPEDNAME
+    /home/saul/projects/AMS35_DIG_TEST/my_counter/src/counter.v
+    /home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/pnr_cap.v
+
+file: /home/saul/projects/AMS35_DIG_TEST/my_counter/src/counter.v
+	module __nclib.counter:module
+		errors: 0, warnings: 0
+file: /home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/pnr_cap.v
+module counter (
+             |
+xmvlog: *W,RECOMP (/home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/pnr_cap.v,10|13): recompiling design unit __nclib.counter:module.
+	First compiled from line 9 of /home/saul/projects/AMS35_DIG_TEST/my_counter/src/counter.v.
+	module __nclib.counter:module
+		errors: 0, warnings: 1
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1
+TOOL:	xmvlog(64)	24.09-s008: Exiting on Feb 19, 2026 at 21:06:30 UTC  (total: 00:00:01)

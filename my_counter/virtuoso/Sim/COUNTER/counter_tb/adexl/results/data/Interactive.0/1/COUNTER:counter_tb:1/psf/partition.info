@@ -1,0 +1,29 @@
+( global ( resolution_type detailed ) )
+
+( net counter_tb.out counter_tb.out digital logic )
+( net counter_tb.I0.out counter_tb.out digital logic )
+
+( net counter_tb.enable counter_tb.enable digital logic )
+( net counter_tb.I1.enable counter_tb.enable digital logic )
+( net counter_tb.I0.enable counter_tb.enable digital logic )
+
+( net counter_tb.clk counter_tb.clk digital logic )
+( net counter_tb.I1.clk counter_tb.clk digital logic )
+( net counter_tb.I0.clk counter_tb.clk digital logic )
+
+( net counter_tb.reset counter_tb.reset digital logic )
+( net counter_tb.I1.reset counter_tb.reset digital logic )
+( net counter_tb.I0.reset counter_tb.reset digital logic )
+
+( net counter_tb.gndd counter_tb.gndd analog electrical )
+
+( net counter_tb.vddd counter_tb.vddd analog electrical )
+
+( net cds_globals.\gnd!  cds_globals.\gnd!  analog electrical )
+
+(instance counter_tb.I0 digital)
+(instance counter_tb.I1 digital)
+(instance counter_tb.V1 analog)
+(instance counter_tb.V0 analog)
+(instance counter_tb mixed)
+(instance cds_globals analog)

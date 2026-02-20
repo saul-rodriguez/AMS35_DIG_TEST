@@ -1,0 +1,22 @@
+    M_i_0 (net_0 A1 Q inh_gnd) modn w=1.325u l=0.35u as=1.12625e-12 \
+        ad=1.12625e-12 ps=3.025u pd=3.025u nrd=0.3773585 nrs=0.3773585 \
+        ng=1
+    M_i_3 (net_1 B2 inh_gnd inh_gnd) modn w=1.325u l=0.35u as=1.12625e-12 \
+        ad=1.12625e-12 ps=3.025u pd=3.025u nrd=0.3773585 nrs=0.3773585 \
+        ng=1
+    M_i_2 (Q B1 net_1 inh_gnd) modn w=1.325u l=0.35u as=1.12625e-12 \
+        ad=1.12625e-12 ps=3.025u pd=3.025u nrd=0.3773585 nrs=0.3773585 \
+        ng=1
+    M_i_1 (inh_gnd A2 net_0 inh_gnd) modn w=1.325u l=0.35u as=1.12625e-12 \
+        ad=1.12625e-12 ps=3.025u pd=3.025u nrd=0.3773585 nrs=0.3773585 \
+        ng=1
+    M_i_4 (Q A1 net_2 inh_vdd) modp w=2.35u l=0.35u as=1.9975e-12 \
+        ad=1.9975e-12 ps=4.05u pd=4.05u nrd=0.212766 nrs=0.212766 ng=1
+    M_i_7 (inh_vdd B2 net_2 inh_vdd) modp w=2.35u l=0.35u as=1.9975e-12 \
+        ad=1.9975e-12 ps=4.05u pd=4.05u nrd=0.212766 nrs=0.212766 ng=1
+    M_i_5 (net_2 A2 Q inh_vdd) modp w=2.35u l=0.35u as=1.9975e-12 \
+        ad=1.9975e-12 ps=4.05u pd=4.05u nrd=0.212766 nrs=0.212766 ng=1
+    M_i_6 (net_2 B1 inh_vdd inh_vdd) modp w=2.35u l=0.35u as=1.9975e-12 \
+        ad=1.9975e-12 ps=4.05u pd=4.05u nrd=0.212766 nrs=0.212766 ng=1
+ends AOI22X3
+// End of subcircuit definition.

@@ -1,0 +1,3 @@
+("COUNTER" "stimulus_counter" "verilogams") "stimulus_counter"
+("analogLib" "vdc" "spectre") "vsource"
+("COUNTER" "counter" "functional") "counter"

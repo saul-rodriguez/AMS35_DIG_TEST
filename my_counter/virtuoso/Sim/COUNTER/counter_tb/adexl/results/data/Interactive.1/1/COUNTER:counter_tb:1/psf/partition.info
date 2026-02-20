@@ -1,0 +1,841 @@
+( global ( resolution_type detailed ) )
+
+( net counter_tb.I0.FE_PHN23_out_2 counter_tb.I0.FE_PHN23_out_2 digital logic )
+( net counter_tb.I0.FE_OFC5_out_2.Q counter_tb.I0.FE_PHN23_out_2 digital logic )
+( net counter_tb.I0.FE_PHC24_out_2.A counter_tb.I0.FE_PHN23_out_2 digital logic )
+
+( net counter_tb.out[2] counter_tb.out[2] digital logic )
+( net counter_tb.I0.out[2] counter_tb.out[2] digital logic )
+( net counter_tb.I0.g261__4733.A counter_tb.out[2] digital logic )
+( net counter_tb.I0.g259__5115.B1 counter_tb.out[2] digital logic )
+( net counter_tb.I0.FE_PHC24_out_2.Q counter_tb.out[2] digital logic )
+
+( net counter_tb.I0.FE_PHN53_enable counter_tb.I0.FE_PHN53_enable digital logic )
+( net counter_tb.I0.g247__3680.A2 counter_tb.I0.FE_PHN53_enable digital logic )
+( net counter_tb.I0.g251__1705.A2 counter_tb.I0.FE_PHN53_enable digital logic )
+( net counter_tb.I0.g255__7098.A2 counter_tb.I0.FE_PHN53_enable digital logic )
+( net counter_tb.I0.g259__5115.A2 counter_tb.I0.FE_PHN53_enable digital logic )
+( net counter_tb.I0.g263__6161.A2 counter_tb.I0.FE_PHN53_enable digital logic )
+( net counter_tb.I0.g285.A counter_tb.I0.FE_PHN53_enable digital logic )
+( net counter_tb.I0.FE_PHC53_enable.Q counter_tb.I0.FE_PHN53_enable digital logic )
+( net counter_tb.I0.FE_PHC48_enable.A counter_tb.I0.FE_PHN53_enable digital logic )
+( net counter_tb.I0.FE_PHC58_enable.A counter_tb.I0.FE_PHN53_enable digital logic )
+
+( net counter_tb.I0.FE_PHN58_enable counter_tb.I0.FE_PHN58_enable digital logic )
+( net counter_tb.I0.g267__2883.B counter_tb.I0.FE_PHN58_enable digital logic )
+( net counter_tb.I0.FE_PHC61_enable.A counter_tb.I0.FE_PHN58_enable digital logic )
+( net counter_tb.I0.FE_PHC58_enable.Q counter_tb.I0.FE_PHN58_enable digital logic )
+
+( net counter_tb.I0.FE_PHN48_enable counter_tb.I0.FE_PHN48_enable digital logic )
+( net counter_tb.I0.FE_PHC50_enable.A counter_tb.I0.FE_PHN48_enable digital logic )
+( net counter_tb.I0.FE_PHC48_enable.Q counter_tb.I0.FE_PHN48_enable digital logic )
+
+( net counter_tb.I0.FE_OFN0_out_7 counter_tb.I0.FE_OFN0_out_7 digital logic )
+( net counter_tb.I0.\out_reg[7] .Q counter_tb.I0.FE_OFN0_out_7 digital logic )
+( net counter_tb.I0.FE_PHC15_FE_OFN0_out_7.A counter_tb.I0.FE_OFN0_out_7 digital logic )
+
+( net counter_tb.I0.FE_PHN15_FE_OFN0_out_7 counter_tb.I0.FE_PHN15_FE_OFN0_out_7 digital logic )
+( net counter_tb.I0.FE_OFC0_out_7.A counter_tb.I0.FE_PHN15_FE_OFN0_out_7 digital logic )
+( net counter_tb.I0.FE_PHC15_FE_OFN0_out_7.Q counter_tb.I0.FE_PHN15_FE_OFN0_out_7 digital logic )
+
+( net counter_tb.I0.FE_PHN52_reset counter_tb.I0.FE_PHN52_reset digital logic )
+( net counter_tb.I0.FE_PHC52_reset.Q counter_tb.I0.FE_PHN52_reset digital logic )
+( net counter_tb.I0.FE_PHC11_reset.A counter_tb.I0.FE_PHN52_reset digital logic )
+
+( net counter_tb.I0.FE_PHN11_reset counter_tb.I0.FE_PHN11_reset digital logic )
+( net counter_tb.I0.g266__9315.B counter_tb.I0.FE_PHN11_reset digital logic )
+( net counter_tb.I0.g254__5122.B counter_tb.I0.FE_PHN11_reset digital logic )
+( net counter_tb.I0.FE_PHC65_reset.A counter_tb.I0.FE_PHN11_reset digital logic )
+( net counter_tb.I0.FE_PHC11_reset.Q counter_tb.I0.FE_PHN11_reset digital logic )
+
+( net counter_tb.I0.FE_PHN12_enable counter_tb.I0.FE_PHN12_enable digital logic )
+( net counter_tb.I0.FE_PHC12_enable.Q counter_tb.I0.FE_PHN12_enable digital logic )
+( net counter_tb.I0.FE_PHC53_enable.A counter_tb.I0.FE_PHN12_enable digital logic )
+
+( net counter_tb.I0.FE_PHN46_enable counter_tb.I0.FE_PHN46_enable digital logic )
+( net counter_tb.I0.FE_PHC46_enable.Q counter_tb.I0.FE_PHN46_enable digital logic )
+( net counter_tb.I0.FE_PHC12_enable.A counter_tb.I0.FE_PHN46_enable digital logic )
+
+( net counter_tb.I0.FE_PHN49_out_7 counter_tb.I0.FE_PHN49_out_7 digital logic )
+( net counter_tb.I0.FE_PHC49_out_7.Q counter_tb.I0.FE_PHN49_out_7 digital logic )
+( net counter_tb.I0.FE_PHC31_out_7.A counter_tb.I0.FE_PHN49_out_7 digital logic )
+
+( net counter_tb.I0.FE_PHN31_out_7 counter_tb.I0.FE_PHN31_out_7 digital logic )
+( net counter_tb.I0.g243__8428.A counter_tb.I0.FE_PHN31_out_7 digital logic )
+( net counter_tb.I0.FE_PHC38_out_7.A counter_tb.I0.FE_PHN31_out_7 digital logic )
+( net counter_tb.I0.FE_PHC31_out_7.Q counter_tb.I0.FE_PHN31_out_7 digital logic )
+
+( net counter_tb.I0.FE_PHN65_reset counter_tb.I0.FE_PHN65_reset digital logic )
+( net counter_tb.I0.g262__7482.B counter_tb.I0.FE_PHN65_reset digital logic )
+( net counter_tb.I0.FE_PHC65_reset.Q counter_tb.I0.FE_PHN65_reset digital logic )
+( net counter_tb.I0.FE_PHC64_reset.A counter_tb.I0.FE_PHN65_reset digital logic )
+
+( net counter_tb.I0.FE_PHN64_reset counter_tb.I0.FE_PHN64_reset digital logic )
+( net counter_tb.I0.g241__6260.B counter_tb.I0.FE_PHN64_reset digital logic )
+( net counter_tb.I0.g246__5526.B counter_tb.I0.FE_PHN64_reset digital logic )
+( net counter_tb.I0.g250__1617.B counter_tb.I0.FE_PHN64_reset digital logic )
+( net counter_tb.I0.g258__6131.B counter_tb.I0.FE_PHN64_reset digital logic )
+( net counter_tb.I0.g238__2398.B counter_tb.I0.FE_PHN64_reset digital logic )
+( net counter_tb.I0.FE_PHC64_reset.Q counter_tb.I0.FE_PHN64_reset digital logic )
+
+( net counter_tb.out[6] counter_tb.out[6] digital logic )
+( net counter_tb.I0.out[6] counter_tb.out[6] digital logic )
+( net counter_tb.I0.FE_OFC1_out_6.Q counter_tb.out[6] digital logic )
+( net counter_tb.I0.FE_PHC29_out_6.A counter_tb.out[6] digital logic )
+
+( net counter_tb.I0.FE_PHN29_out_6 counter_tb.I0.FE_PHN29_out_6 digital logic )
+( net counter_tb.I0.g245__6783.A counter_tb.I0.FE_PHN29_out_6 digital logic )
+( net counter_tb.I0.g242__4319.B1 counter_tb.I0.FE_PHN29_out_6 digital logic )
+( net counter_tb.I0.FE_PHC29_out_6.Q counter_tb.I0.FE_PHN29_out_6 digital logic )
+
+( net counter_tb.I0.FE_OFN7_out_0 counter_tb.I0.FE_OFN7_out_0 digital logic )
+( net counter_tb.I0.\out_reg[0] .Q counter_tb.I0.FE_OFN7_out_0 digital logic )
+( net counter_tb.I0.FE_OFC10_out_0.A counter_tb.I0.FE_OFN7_out_0 digital logic )
+( net counter_tb.I0.FE_PHC21_FE_OFN7_out_0.A counter_tb.I0.FE_OFN7_out_0 digital logic )
+
+( net counter_tb.I0.FE_PHN21_FE_OFN7_out_0 counter_tb.I0.FE_PHN21_FE_OFN7_out_0 digital logic )
+( net counter_tb.I0.g265__9945.B counter_tb.I0.FE_PHN21_FE_OFN7_out_0 digital logic )
+( net counter_tb.I0.g267__2883.A counter_tb.I0.FE_PHN21_FE_OFN7_out_0 digital logic )
+( net counter_tb.I0.FE_PHC21_FE_OFN7_out_0.Q counter_tb.I0.FE_PHN21_FE_OFN7_out_0 digital logic )
+
+( net counter_tb.out[7] counter_tb.out[7] digital logic )
+( net counter_tb.I0.out[7] counter_tb.out[7] digital logic )
+( net counter_tb.I0.FE_PHC49_out_7.A counter_tb.out[7] digital logic )
+( net counter_tb.I0.FE_OFC0_out_7.Q counter_tb.out[7] digital logic )
+
+( net counter_tb.I0.FE_OFN5_out_2 counter_tb.I0.FE_OFN5_out_2 digital logic )
+( net counter_tb.I0.\out_reg[2] .Q counter_tb.I0.FE_OFN5_out_2 digital logic )
+( net counter_tb.I0.FE_OFC5_out_2.A counter_tb.I0.FE_OFN5_out_2 digital logic )
+
+( net counter_tb.I0.FE_OFN4_out_3 counter_tb.I0.FE_OFN4_out_3 digital logic )
+( net counter_tb.I0.\out_reg[3] .Q counter_tb.I0.FE_OFN4_out_3 digital logic )
+( net counter_tb.I0.FE_OFC4_out_3.A counter_tb.I0.FE_OFN4_out_3 digital logic )
+
+( net counter_tb.out[3] counter_tb.out[3] digital logic )
+( net counter_tb.I0.out[3] counter_tb.out[3] digital logic )
+( net counter_tb.I0.FE_PHC22_out_3.A counter_tb.out[3] digital logic )
+( net counter_tb.I0.FE_OFC4_out_3.Q counter_tb.out[3] digital logic )
+
+( net counter_tb.I0.FE_PHN18_FE_OFN3_out_4 counter_tb.I0.FE_PHN18_FE_OFN3_out_4 digital logic )
+( net counter_tb.I0.FE_PHC18_FE_OFN3_out_4.Q counter_tb.I0.FE_PHN18_FE_OFN3_out_4 digital logic )
+( net counter_tb.I0.FE_OFC3_out_4.A counter_tb.I0.FE_PHN18_FE_OFN3_out_4 digital logic )
+
+( net counter_tb.out[4] counter_tb.out[4] digital logic )
+( net counter_tb.I0.out[4] counter_tb.out[4] digital logic )
+( net counter_tb.I0.g253__8246.A counter_tb.out[4] digital logic )
+( net counter_tb.I0.g251__1705.B1 counter_tb.out[4] digital logic )
+( net counter_tb.I0.FE_OFC3_out_4.Q counter_tb.out[4] digital logic )
+
+( net counter_tb.I0.FE_PHN16_FE_OFN2_out_5 counter_tb.I0.FE_PHN16_FE_OFN2_out_5 digital logic )
+( net counter_tb.I0.FE_PHC16_FE_OFN2_out_5.Q counter_tb.I0.FE_PHN16_FE_OFN2_out_5 digital logic )
+( net counter_tb.I0.FE_OFC2_out_5.A counter_tb.I0.FE_PHN16_FE_OFN2_out_5 digital logic )
+
+( net counter_tb.out[5] counter_tb.out[5] digital logic )
+( net counter_tb.I0.out[5] counter_tb.out[5] digital logic )
+( net counter_tb.I0.g249__2802.A counter_tb.out[5] digital logic )
+( net counter_tb.I0.g247__3680.B1 counter_tb.out[5] digital logic )
+( net counter_tb.I0.FE_OFC2_out_5.Q counter_tb.out[5] digital logic )
+
+( net counter_tb.I0.FE_PHN17_FE_OFN1_out_6 counter_tb.I0.FE_PHN17_FE_OFN1_out_6 digital logic )
+( net counter_tb.I0.FE_PHC17_FE_OFN1_out_6.Q counter_tb.I0.FE_PHN17_FE_OFN1_out_6 digital logic )
+( net counter_tb.I0.FE_OFC1_out_6.A counter_tb.I0.FE_PHN17_FE_OFN1_out_6 digital logic )
+
+( net counter_tb.out[0] counter_tb.out[0] digital logic )
+( net counter_tb.I0.out[0] counter_tb.out[0] digital logic )
+( net counter_tb.I0.FE_OFC10_out_0.Q counter_tb.out[0] digital logic )
+
+( net counter_tb.I0.FE_OFN6_out_1 counter_tb.I0.FE_OFN6_out_1 digital logic )
+( net counter_tb.I0.\out_reg[1] .Q counter_tb.I0.FE_OFN6_out_1 digital logic )
+( net counter_tb.I0.FE_PHC20_FE_OFN6_out_1.A counter_tb.I0.FE_OFN6_out_1 digital logic )
+
+( net counter_tb.I0.FE_PHN20_FE_OFN6_out_1 counter_tb.I0.FE_PHN20_FE_OFN6_out_1 digital logic )
+( net counter_tb.I0.g265__9945.A counter_tb.I0.FE_PHN20_FE_OFN6_out_1 digital logic )
+( net counter_tb.I0.FE_OFC8_out_1.A counter_tb.I0.FE_PHN20_FE_OFN6_out_1 digital logic )
+( net counter_tb.I0.FE_PHC20_FE_OFN6_out_1.Q counter_tb.I0.FE_PHN20_FE_OFN6_out_1 digital logic )
+
+( net counter_tb.I0.FE_PHN22_out_3 counter_tb.I0.FE_PHN22_out_3 digital logic )
+( net counter_tb.I0.g257__1881.A counter_tb.I0.FE_PHN22_out_3 digital logic )
+( net counter_tb.I0.g255__7098.B1 counter_tb.I0.FE_PHN22_out_3 digital logic )
+( net counter_tb.I0.FE_PHC22_out_3.Q counter_tb.I0.FE_PHN22_out_3 digital logic )
+
+( net counter_tb.I0.n_45 counter_tb.I0.n_45 digital logic )
+( net counter_tb.I0.g240__5107.Q counter_tb.I0.n_45 digital logic )
+( net counter_tb.I0.FE_PHC51_n_45.A counter_tb.I0.n_45 digital logic )
+
+( net counter_tb.I0.FE_PHN51_n_45 counter_tb.I0.FE_PHN51_n_45 digital logic )
+( net counter_tb.I0.g238__2398.A counter_tb.I0.FE_PHN51_n_45 digital logic )
+( net counter_tb.I0.FE_PHC51_n_45.Q counter_tb.I0.FE_PHN51_n_45 digital logic )
+
+( net counter_tb.I0.n_39 counter_tb.I0.n_39 digital logic )
+( net counter_tb.I0.g246__5526.Q counter_tb.I0.n_39 digital logic )
+( net counter_tb.I0.FE_PHC28_n_39.A counter_tb.I0.n_39 digital logic )
+
+( net counter_tb.I0.FE_PHN28_n_39 counter_tb.I0.FE_PHN28_n_39 digital logic )
+( net counter_tb.I0.\out_reg[5] .D counter_tb.I0.FE_PHN28_n_39 digital logic )
+( net counter_tb.I0.FE_PHC28_n_39.Q counter_tb.I0.FE_PHN28_n_39 digital logic )
+
+( net counter_tb.I0.n_43 counter_tb.I0.n_43 digital logic )
+( net counter_tb.I0.g242__4319.Q counter_tb.I0.n_43 digital logic )
+( net counter_tb.I0.FE_PHC44_n_43.A counter_tb.I0.n_43 digital logic )
+
+( net counter_tb.I0.FE_PHN44_n_43 counter_tb.I0.FE_PHN44_n_43 digital logic )
+( net counter_tb.I0.FE_PHC47_n_43.A counter_tb.I0.FE_PHN44_n_43 digital logic )
+( net counter_tb.I0.FE_PHC44_n_43.Q counter_tb.I0.FE_PHN44_n_43 digital logic )
+
+( net counter_tb.I0.FE_PHN47_n_43 counter_tb.I0.FE_PHN47_n_43 digital logic )
+( net counter_tb.I0.g241__6260.A counter_tb.I0.FE_PHN47_n_43 digital logic )
+( net counter_tb.I0.FE_PHC47_n_43.Q counter_tb.I0.FE_PHN47_n_43 digital logic )
+
+( net counter_tb.clk counter_tb.clk digital logic )
+( net counter_tb.I1.clk counter_tb.clk digital logic )
+( net counter_tb.I0.clk counter_tb.clk digital logic )
+( net counter_tb.I0.CTS_cdb_buf_00008.A counter_tb.clk digital logic )
+
+( net counter_tb.I0.CTS_1 counter_tb.I0.CTS_1 digital logic )
+( net counter_tb.I0.\out_reg[6] .CP counter_tb.I0.CTS_1 digital logic )
+( net counter_tb.I0.\out_reg[5] .CP counter_tb.I0.CTS_1 digital logic )
+( net counter_tb.I0.\out_reg[4] .CP counter_tb.I0.CTS_1 digital logic )
+( net counter_tb.I0.\out_reg[3] .CP counter_tb.I0.CTS_1 digital logic )
+( net counter_tb.I0.\out_reg[2] .CP counter_tb.I0.CTS_1 digital logic )
+( net counter_tb.I0.\out_reg[7] .CP counter_tb.I0.CTS_1 digital logic )
+( net counter_tb.I0.\out_reg[0] .CP counter_tb.I0.CTS_1 digital logic )
+( net counter_tb.I0.\out_reg[1] .CP counter_tb.I0.CTS_1 digital logic )
+( net counter_tb.I0.CTS_cdb_buf_00008.Q counter_tb.I0.CTS_1 digital logic )
+
+( net counter_tb.I0.n_42 counter_tb.I0.n_42 digital logic )
+( net counter_tb.I0.g242__4319.B2 counter_tb.I0.n_42 digital logic )
+( net counter_tb.I0.g247__3680.B2 counter_tb.I0.n_42 digital logic )
+( net counter_tb.I0.g251__1705.B2 counter_tb.I0.n_42 digital logic )
+( net counter_tb.I0.g255__7098.B2 counter_tb.I0.n_42 digital logic )
+( net counter_tb.I0.g259__5115.B2 counter_tb.I0.n_42 digital logic )
+( net counter_tb.I0.g263__6161.B2 counter_tb.I0.n_42 digital logic )
+( net counter_tb.I0.g240__5107.B2 counter_tb.I0.n_42 digital logic )
+( net counter_tb.I0.g285.Q counter_tb.I0.n_42 digital logic )
+
+( net counter_tb.I0.FE_PHN38_out_7 counter_tb.I0.FE_PHN38_out_7 digital logic )
+( net counter_tb.I0.g240__5107.B1 counter_tb.I0.FE_PHN38_out_7 digital logic )
+( net counter_tb.I0.FE_PHC38_out_7.Q counter_tb.I0.FE_PHN38_out_7 digital logic )
+
+( net counter_tb.I0.FE_PHN50_enable counter_tb.I0.FE_PHN50_enable digital logic )
+( net counter_tb.I0.g240__5107.A2 counter_tb.I0.FE_PHN50_enable digital logic )
+( net counter_tb.I0.FE_PHC50_enable.Q counter_tb.I0.FE_PHN50_enable digital logic )
+
+( net counter_tb.I0.n_15 counter_tb.I0.n_15 digital logic )
+( net counter_tb.I0.g263__6161.Q counter_tb.I0.n_15 digital logic )
+( net counter_tb.I0.FE_PHC41_n_15.A counter_tb.I0.n_15 digital logic )
+
+( net counter_tb.I0.FE_PHN41_n_15 counter_tb.I0.FE_PHN41_n_15 digital logic )
+( net counter_tb.I0.g262__7482.A counter_tb.I0.FE_PHN41_n_15 digital logic )
+( net counter_tb.I0.FE_PHC41_n_15.Q counter_tb.I0.FE_PHN41_n_15 digital logic )
+
+( net counter_tb.I0.n_19 counter_tb.I0.n_19 digital logic )
+( net counter_tb.I0.g262__7482.Q counter_tb.I0.n_19 digital logic )
+( net counter_tb.I0.FE_PHC55_n_19.A counter_tb.I0.n_19 digital logic )
+
+( net counter_tb.I0.FE_PHN55_n_19 counter_tb.I0.FE_PHN55_n_19 digital logic )
+( net counter_tb.I0.FE_PHC36_n_19.A counter_tb.I0.FE_PHN55_n_19 digital logic )
+( net counter_tb.I0.FE_PHC55_n_19.Q counter_tb.I0.FE_PHN55_n_19 digital logic )
+
+( net counter_tb.I0.FE_PHN36_n_19 counter_tb.I0.FE_PHN36_n_19 digital logic )
+( net counter_tb.I0.\out_reg[1] .D counter_tb.I0.FE_PHN36_n_19 digital logic )
+( net counter_tb.I0.FE_PHC36_n_19.Q counter_tb.I0.FE_PHN36_n_19 digital logic )
+
+( net counter_tb.I0.n_20 counter_tb.I0.n_20 digital logic )
+( net counter_tb.I0.g259__5115.Q counter_tb.I0.n_20 digital logic )
+( net counter_tb.I0.FE_PHC33_n_20.A counter_tb.I0.n_20 digital logic )
+
+( net counter_tb.I0.FE_PHN33_n_20 counter_tb.I0.FE_PHN33_n_20 digital logic )
+( net counter_tb.I0.FE_PHC40_n_20.A counter_tb.I0.FE_PHN33_n_20 digital logic )
+( net counter_tb.I0.FE_PHC33_n_20.Q counter_tb.I0.FE_PHN33_n_20 digital logic )
+
+( net counter_tb.I0.FE_PHN40_n_20 counter_tb.I0.FE_PHN40_n_20 digital logic )
+( net counter_tb.I0.g258__6131.A counter_tb.I0.FE_PHN40_n_20 digital logic )
+( net counter_tb.I0.FE_PHC40_n_20.Q counter_tb.I0.FE_PHN40_n_20 digital logic )
+
+( net counter_tb.I0.n_24 counter_tb.I0.n_24 digital logic )
+( net counter_tb.I0.g258__6131.Q counter_tb.I0.n_24 digital logic )
+( net counter_tb.I0.FE_PHC26_n_24.A counter_tb.I0.n_24 digital logic )
+
+( net counter_tb.I0.FE_PHN26_n_24 counter_tb.I0.FE_PHN26_n_24 digital logic )
+( net counter_tb.I0.\out_reg[2] .D counter_tb.I0.FE_PHN26_n_24 digital logic )
+( net counter_tb.I0.FE_PHC26_n_24.Q counter_tb.I0.FE_PHN26_n_24 digital logic )
+
+( net counter_tb.I0.n_25 counter_tb.I0.n_25 digital logic )
+( net counter_tb.I0.g255__7098.Q counter_tb.I0.n_25 digital logic )
+( net counter_tb.I0.FE_PHC42_n_25.A counter_tb.I0.n_25 digital logic )
+
+( net counter_tb.I0.FE_PHN42_n_25 counter_tb.I0.FE_PHN42_n_25 digital logic )
+( net counter_tb.I0.g254__5122.A counter_tb.I0.FE_PHN42_n_25 digital logic )
+( net counter_tb.I0.FE_PHC42_n_25.Q counter_tb.I0.FE_PHN42_n_25 digital logic )
+
+( net counter_tb.I0.n_29 counter_tb.I0.n_29 digital logic )
+( net counter_tb.I0.g254__5122.Q counter_tb.I0.n_29 digital logic )
+( net counter_tb.I0.FE_PHC56_n_29.A counter_tb.I0.n_29 digital logic )
+
+( net counter_tb.I0.FE_PHN56_n_29 counter_tb.I0.FE_PHN56_n_29 digital logic )
+( net counter_tb.I0.FE_PHC35_n_29.A counter_tb.I0.FE_PHN56_n_29 digital logic )
+( net counter_tb.I0.FE_PHC56_n_29.Q counter_tb.I0.FE_PHN56_n_29 digital logic )
+
+( net counter_tb.I0.FE_PHN35_n_29 counter_tb.I0.FE_PHN35_n_29 digital logic )
+( net counter_tb.I0.FE_PHC27_n_29.A counter_tb.I0.FE_PHN35_n_29 digital logic )
+( net counter_tb.I0.FE_PHC35_n_29.Q counter_tb.I0.FE_PHN35_n_29 digital logic )
+
+( net counter_tb.I0.FE_PHN27_n_29 counter_tb.I0.FE_PHN27_n_29 digital logic )
+( net counter_tb.I0.\out_reg[3] .D counter_tb.I0.FE_PHN27_n_29 digital logic )
+( net counter_tb.I0.FE_PHC27_n_29.Q counter_tb.I0.FE_PHN27_n_29 digital logic )
+
+( net counter_tb.I0.n_30 counter_tb.I0.n_30 digital logic )
+( net counter_tb.I0.g251__1705.Q counter_tb.I0.n_30 digital logic )
+( net counter_tb.I0.FE_PHC34_n_30.A counter_tb.I0.n_30 digital logic )
+
+( net counter_tb.I0.FE_PHN34_n_30 counter_tb.I0.FE_PHN34_n_30 digital logic )
+( net counter_tb.I0.FE_PHC43_n_30.A counter_tb.I0.FE_PHN34_n_30 digital logic )
+( net counter_tb.I0.FE_PHC34_n_30.Q counter_tb.I0.FE_PHN34_n_30 digital logic )
+
+( net counter_tb.I0.FE_PHN43_n_30 counter_tb.I0.FE_PHN43_n_30 digital logic )
+( net counter_tb.I0.g250__1617.A counter_tb.I0.FE_PHN43_n_30 digital logic )
+( net counter_tb.I0.FE_PHC43_n_30.Q counter_tb.I0.FE_PHN43_n_30 digital logic )
+
+( net counter_tb.I0.n_34 counter_tb.I0.n_34 digital logic )
+( net counter_tb.I0.g250__1617.Q counter_tb.I0.n_34 digital logic )
+( net counter_tb.I0.FE_PHC25_n_34.A counter_tb.I0.n_34 digital logic )
+
+( net counter_tb.I0.FE_PHN25_n_34 counter_tb.I0.FE_PHN25_n_34 digital logic )
+( net counter_tb.I0.\out_reg[4] .D counter_tb.I0.FE_PHN25_n_34 digital logic )
+( net counter_tb.I0.FE_PHC25_n_34.Q counter_tb.I0.FE_PHN25_n_34 digital logic )
+
+( net counter_tb.I0.FE_OFN3_out_4 counter_tb.I0.FE_OFN3_out_4 digital logic )
+( net counter_tb.I0.\out_reg[4] .Q counter_tb.I0.FE_OFN3_out_4 digital logic )
+( net counter_tb.I0.FE_PHC18_FE_OFN3_out_4.A counter_tb.I0.FE_OFN3_out_4 digital logic )
+
+( net counter_tb.I0.n_35 counter_tb.I0.n_35 digital logic )
+( net counter_tb.I0.g247__3680.Q counter_tb.I0.n_35 digital logic )
+( net counter_tb.I0.FE_PHC37_n_35.A counter_tb.I0.n_35 digital logic )
+
+( net counter_tb.I0.FE_PHN37_n_35 counter_tb.I0.FE_PHN37_n_35 digital logic )
+( net counter_tb.I0.FE_PHC45_n_35.A counter_tb.I0.FE_PHN37_n_35 digital logic )
+( net counter_tb.I0.FE_PHC37_n_35.Q counter_tb.I0.FE_PHN37_n_35 digital logic )
+
+( net counter_tb.I0.FE_PHN45_n_35 counter_tb.I0.FE_PHN45_n_35 digital logic )
+( net counter_tb.I0.g246__5526.A counter_tb.I0.FE_PHN45_n_35 digital logic )
+( net counter_tb.I0.FE_PHC45_n_35.Q counter_tb.I0.FE_PHN45_n_35 digital logic )
+
+( net counter_tb.I0.FE_OFN2_out_5 counter_tb.I0.FE_OFN2_out_5 digital logic )
+( net counter_tb.I0.\out_reg[5] .Q counter_tb.I0.FE_OFN2_out_5 digital logic )
+( net counter_tb.I0.FE_PHC16_FE_OFN2_out_5.A counter_tb.I0.FE_OFN2_out_5 digital logic )
+
+( net counter_tb.I0.FE_OFN1_out_6 counter_tb.I0.FE_OFN1_out_6 digital logic )
+( net counter_tb.I0.\out_reg[6] .Q counter_tb.I0.FE_OFN1_out_6 digital logic )
+( net counter_tb.I0.FE_PHC17_FE_OFN1_out_6.A counter_tb.I0.FE_OFN1_out_6 digital logic )
+
+( net counter_tb.I0.FE_PHN61_enable counter_tb.I0.FE_PHN61_enable digital logic )
+( net counter_tb.I0.g242__4319.A2 counter_tb.I0.FE_PHN61_enable digital logic )
+( net counter_tb.I0.FE_PHC61_enable.Q counter_tb.I0.FE_PHN61_enable digital logic )
+
+( net counter_tb.I0.FE_PHN54_n_14 counter_tb.I0.FE_PHN54_n_14 digital logic )
+( net counter_tb.I0.FE_PHC54_n_14.Q counter_tb.I0.FE_PHN54_n_14 digital logic )
+( net counter_tb.I0.FE_PHC13_n_14.A counter_tb.I0.FE_PHN54_n_14 digital logic )
+
+( net counter_tb.I0.FE_PHN13_n_14 counter_tb.I0.FE_PHN13_n_14 digital logic )
+( net counter_tb.I0.\out_reg[0] .D counter_tb.I0.FE_PHN13_n_14 digital logic )
+( net counter_tb.I0.FE_PHC13_n_14.Q counter_tb.I0.FE_PHN13_n_14 digital logic )
+
+( net counter_tb.I0.FE_PHN59_n_14 counter_tb.I0.FE_PHN59_n_14 digital logic )
+( net counter_tb.I0.FE_PHC59_n_14.Q counter_tb.I0.FE_PHN59_n_14 digital logic )
+( net counter_tb.I0.FE_PHC54_n_14.A counter_tb.I0.FE_PHN59_n_14 digital logic )
+
+( net counter_tb.I0.FE_PHN60_reset counter_tb.I0.FE_PHN60_reset digital logic )
+( net counter_tb.I0.FE_PHC60_reset.Q counter_tb.I0.FE_PHN60_reset digital logic )
+( net counter_tb.I0.FE_PHC52_reset.A counter_tb.I0.FE_PHN60_reset digital logic )
+
+( net counter_tb.I0.FE_PHN63_reset counter_tb.I0.FE_PHN63_reset digital logic )
+( net counter_tb.I0.FE_PHC63_reset.Q counter_tb.I0.FE_PHN63_reset digital logic )
+( net counter_tb.I0.FE_PHC60_reset.A counter_tb.I0.FE_PHN63_reset digital logic )
+
+( net counter_tb.I0.FE_PHN62_reset counter_tb.I0.FE_PHN62_reset digital logic )
+( net counter_tb.I0.FE_PHC62_reset.Q counter_tb.I0.FE_PHN62_reset digital logic )
+( net counter_tb.I0.FE_PHC63_reset.A counter_tb.I0.FE_PHN62_reset digital logic )
+
+( net counter_tb.I0.FE_PHN57_reset counter_tb.I0.FE_PHN57_reset digital logic )
+( net counter_tb.I0.FE_PHC57_reset.Q counter_tb.I0.FE_PHN57_reset digital logic )
+( net counter_tb.I0.FE_PHC62_reset.A counter_tb.I0.FE_PHN57_reset digital logic )
+
+( net counter_tb.I0.FE_PHN30_reset counter_tb.I0.FE_PHN30_reset digital logic )
+( net counter_tb.I0.FE_PHC30_reset.Q counter_tb.I0.FE_PHN30_reset digital logic )
+( net counter_tb.I0.FE_PHC57_reset.A counter_tb.I0.FE_PHN30_reset digital logic )
+
+( net counter_tb.I0.FE_PHN14_reset counter_tb.I0.FE_PHN14_reset digital logic )
+( net counter_tb.I0.FE_PHC14_reset.Q counter_tb.I0.FE_PHN14_reset digital logic )
+( net counter_tb.I0.FE_PHC30_reset.A counter_tb.I0.FE_PHN14_reset digital logic )
+
+( net counter_tb.reset counter_tb.reset digital logic )
+( net counter_tb.I1.reset counter_tb.reset digital logic )
+( net counter_tb.I0.reset counter_tb.reset digital logic )
+( net counter_tb.I0.FE_PHC14_reset.A counter_tb.reset digital logic )
+
+( net counter_tb.I0.FE_PHN39_enable counter_tb.I0.FE_PHN39_enable digital logic )
+( net counter_tb.I0.FE_PHC39_enable.Q counter_tb.I0.FE_PHN39_enable digital logic )
+( net counter_tb.I0.FE_PHC46_enable.A counter_tb.I0.FE_PHN39_enable digital logic )
+
+( net counter_tb.I0.FE_PHN32_enable counter_tb.I0.FE_PHN32_enable digital logic )
+( net counter_tb.I0.FE_PHC32_enable.Q counter_tb.I0.FE_PHN32_enable digital logic )
+( net counter_tb.I0.FE_PHC39_enable.A counter_tb.I0.FE_PHN32_enable digital logic )
+
+( net counter_tb.I0.FE_PHN19_enable counter_tb.I0.FE_PHN19_enable digital logic )
+( net counter_tb.I0.FE_PHC19_enable.Q counter_tb.I0.FE_PHN19_enable digital logic )
+( net counter_tb.I0.FE_PHC32_enable.A counter_tb.I0.FE_PHN19_enable digital logic )
+
+( net counter_tb.enable counter_tb.enable digital logic )
+( net counter_tb.I1.enable counter_tb.enable digital logic )
+( net counter_tb.I0.enable counter_tb.enable digital logic )
+( net counter_tb.I0.FE_PHC19_enable.A counter_tb.enable digital logic )
+
+( net counter_tb.I0.FE_OFN8_n counter_tb.I0.FE_OFN8_n digital logic )
+( net counter_tb.I0.FE_OFC8_out_1.Q counter_tb.I0.FE_OFN8_n digital logic )
+( net counter_tb.I0.FE_OFC9_out_1.A counter_tb.I0.FE_OFN8_n digital logic )
+
+( net counter_tb.out[1] counter_tb.out[1] digital logic )
+( net counter_tb.I0.out[1] counter_tb.out[1] digital logic )
+( net counter_tb.I0.g263__6161.B1 counter_tb.out[1] digital logic )
+( net counter_tb.I0.FE_OFC9_out_1.Q counter_tb.out[1] digital logic )
+
+( net counter_tb.I0.n_10 counter_tb.I0.n_10 digital logic )
+( net counter_tb.I0.g266__9315.A counter_tb.I0.n_10 digital logic )
+( net counter_tb.I0.g267__2883.Q counter_tb.I0.n_10 digital logic )
+
+( net counter_tb.I0.g267__2883.i_463 counter_tb.I0.g267__2883.i_463 digital logic )
+
+( net counter_tb.I0.n_46 counter_tb.I0.n_46 digital logic )
+( net counter_tb.I0.\out_reg[7] .D counter_tb.I0.n_46 digital logic )
+( net counter_tb.I0.g238__2398.Q counter_tb.I0.n_46 digital logic )
+
+( net counter_tb.I0.g238__2398.i_244 counter_tb.I0.g238__2398.i_244 digital logic )
+
+( net counter_tb.I0.g262__7482.i_244 counter_tb.I0.g262__7482.i_244 digital logic )
+
+( net counter_tb.I0.g258__6131.i_244 counter_tb.I0.g258__6131.i_244 digital logic )
+
+( net counter_tb.I0.g254__5122.i_244 counter_tb.I0.g254__5122.i_244 digital logic )
+
+( net counter_tb.I0.g250__1617.i_244 counter_tb.I0.g250__1617.i_244 digital logic )
+
+( net counter_tb.I0.g246__5526.i_244 counter_tb.I0.g246__5526.i_244 digital logic )
+
+( net counter_tb.I0.n_44 counter_tb.I0.n_44 digital logic )
+( net counter_tb.I0.\out_reg[6] .D counter_tb.I0.n_44 digital logic )
+( net counter_tb.I0.g241__6260.Q counter_tb.I0.n_44 digital logic )
+
+( net counter_tb.I0.g241__6260.i_244 counter_tb.I0.g241__6260.i_244 digital logic )
+
+( net counter_tb.I0.n_14 counter_tb.I0.n_14 digital logic )
+( net counter_tb.I0.FE_PHC59_n_14.A counter_tb.I0.n_14 digital logic )
+( net counter_tb.I0.g266__9315.Q counter_tb.I0.n_14 digital logic )
+
+( net counter_tb.I0.g266__9315.i_244 counter_tb.I0.g266__9315.i_244 digital logic )
+
+( net counter_tb.I0.UNCONNECTED5 counter_tb.I0.UNCONNECTED5 digital logic )
+( net counter_tb.I0.\out_reg[1] .QN counter_tb.I0.UNCONNECTED5 digital logic )
+
+( net counter_tb.I0.\out_reg[1] .NOTIFIER counter_tb.I0.\out_reg[1] .NOTIFIER digital logic )
+
+( net counter_tb.I0.\out_reg[1] .CP_d counter_tb.I0.\out_reg[1] .CP_d digital logic )
+
+( net counter_tb.I0.\out_reg[1] .nextstate counter_tb.I0.\out_reg[1] .nextstate digital logic )
+
+( net counter_tb.I0.\out_reg[1] .IQ counter_tb.I0.\out_reg[1] .IQ digital logic )
+
+( net counter_tb.I0.\out_reg[1] .IQN counter_tb.I0.\out_reg[1] .IQN digital logic )
+
+( net counter_tb.I0.\out_reg[1] .D_d counter_tb.I0.\out_reg[1] .D_d digital logic )
+
+( net counter_tb.I0.UNCONNECTED6 counter_tb.I0.UNCONNECTED6 digital logic )
+( net counter_tb.I0.\out_reg[0] .QN counter_tb.I0.UNCONNECTED6 digital logic )
+
+( net counter_tb.I0.\out_reg[0] .NOTIFIER counter_tb.I0.\out_reg[0] .NOTIFIER digital logic )
+
+( net counter_tb.I0.\out_reg[0] .CP_d counter_tb.I0.\out_reg[0] .CP_d digital logic )
+
+( net counter_tb.I0.\out_reg[0] .nextstate counter_tb.I0.\out_reg[0] .nextstate digital logic )
+
+( net counter_tb.I0.\out_reg[0] .IQ counter_tb.I0.\out_reg[0] .IQ digital logic )
+
+( net counter_tb.I0.\out_reg[0] .IQN counter_tb.I0.\out_reg[0] .IQN digital logic )
+
+( net counter_tb.I0.\out_reg[0] .D_d counter_tb.I0.\out_reg[0] .D_d digital logic )
+
+( net counter_tb.I0.n_41 counter_tb.I0.n_41 digital logic )
+( net counter_tb.I0.g243__8428.Q counter_tb.I0.n_41 digital logic )
+( net counter_tb.I0.g240__5107.A1 counter_tb.I0.n_41 digital logic )
+
+( net counter_tb.I0.g240__5107.i_180 counter_tb.I0.g240__5107.i_180 digital logic )
+
+( net counter_tb.I0.g240__5107.i_182 counter_tb.I0.g240__5107.i_182 digital logic )
+
+( net counter_tb.I0.g240__5107.i_181 counter_tb.I0.g240__5107.i_181 digital logic )
+
+( net counter_tb.I0.n_13 counter_tb.I0.n_13 digital logic )
+( net counter_tb.I0.g265__9945.SUM counter_tb.I0.n_13 digital logic )
+( net counter_tb.I0.g263__6161.A1 counter_tb.I0.n_13 digital logic )
+
+( net counter_tb.I0.g263__6161.i_180 counter_tb.I0.g263__6161.i_180 digital logic )
+
+( net counter_tb.I0.g263__6161.i_182 counter_tb.I0.g263__6161.i_182 digital logic )
+
+( net counter_tb.I0.g263__6161.i_181 counter_tb.I0.g263__6161.i_181 digital logic )
+
+( net counter_tb.I0.n_18 counter_tb.I0.n_18 digital logic )
+( net counter_tb.I0.g261__4733.SUM counter_tb.I0.n_18 digital logic )
+( net counter_tb.I0.g259__5115.A1 counter_tb.I0.n_18 digital logic )
+
+( net counter_tb.I0.g259__5115.i_180 counter_tb.I0.g259__5115.i_180 digital logic )
+
+( net counter_tb.I0.g259__5115.i_182 counter_tb.I0.g259__5115.i_182 digital logic )
+
+( net counter_tb.I0.g259__5115.i_181 counter_tb.I0.g259__5115.i_181 digital logic )
+
+( net counter_tb.I0.n_23 counter_tb.I0.n_23 digital logic )
+( net counter_tb.I0.g257__1881.SUM counter_tb.I0.n_23 digital logic )
+( net counter_tb.I0.g255__7098.A1 counter_tb.I0.n_23 digital logic )
+
+( net counter_tb.I0.g255__7098.i_180 counter_tb.I0.g255__7098.i_180 digital logic )
+
+( net counter_tb.I0.g255__7098.i_182 counter_tb.I0.g255__7098.i_182 digital logic )
+
+( net counter_tb.I0.g255__7098.i_181 counter_tb.I0.g255__7098.i_181 digital logic )
+
+( net counter_tb.I0.n_28 counter_tb.I0.n_28 digital logic )
+( net counter_tb.I0.g253__8246.SUM counter_tb.I0.n_28 digital logic )
+( net counter_tb.I0.g251__1705.A1 counter_tb.I0.n_28 digital logic )
+
+( net counter_tb.I0.g251__1705.i_180 counter_tb.I0.g251__1705.i_180 digital logic )
+
+( net counter_tb.I0.g251__1705.i_182 counter_tb.I0.g251__1705.i_182 digital logic )
+
+( net counter_tb.I0.g251__1705.i_181 counter_tb.I0.g251__1705.i_181 digital logic )
+
+( net counter_tb.I0.n_33 counter_tb.I0.n_33 digital logic )
+( net counter_tb.I0.g249__2802.SUM counter_tb.I0.n_33 digital logic )
+( net counter_tb.I0.g247__3680.A1 counter_tb.I0.n_33 digital logic )
+
+( net counter_tb.I0.g247__3680.i_180 counter_tb.I0.g247__3680.i_180 digital logic )
+
+( net counter_tb.I0.g247__3680.i_182 counter_tb.I0.g247__3680.i_182 digital logic )
+
+( net counter_tb.I0.g247__3680.i_181 counter_tb.I0.g247__3680.i_181 digital logic )
+
+( net counter_tb.I0.n_38 counter_tb.I0.n_38 digital logic )
+( net counter_tb.I0.g245__6783.SUM counter_tb.I0.n_38 digital logic )
+( net counter_tb.I0.g242__4319.A1 counter_tb.I0.n_38 digital logic )
+
+( net counter_tb.I0.g242__4319.i_180 counter_tb.I0.g242__4319.i_180 digital logic )
+
+( net counter_tb.I0.g242__4319.i_182 counter_tb.I0.g242__4319.i_182 digital logic )
+
+( net counter_tb.I0.g242__4319.i_181 counter_tb.I0.g242__4319.i_181 digital logic )
+
+( net counter_tb.I0.UNCONNECTED counter_tb.I0.UNCONNECTED digital logic )
+( net counter_tb.I0.\out_reg[7] .QN counter_tb.I0.UNCONNECTED digital logic )
+
+( net counter_tb.I0.\out_reg[7] .NOTIFIER counter_tb.I0.\out_reg[7] .NOTIFIER digital logic )
+
+( net counter_tb.I0.\out_reg[7] .CP_d counter_tb.I0.\out_reg[7] .CP_d digital logic )
+
+( net counter_tb.I0.\out_reg[7] .nextstate counter_tb.I0.\out_reg[7] .nextstate digital logic )
+
+( net counter_tb.I0.\out_reg[7] .IQ counter_tb.I0.\out_reg[7] .IQ digital logic )
+
+( net counter_tb.I0.\out_reg[7] .IQN counter_tb.I0.\out_reg[7] .IQN digital logic )
+
+( net counter_tb.I0.\out_reg[7] .D_d counter_tb.I0.\out_reg[7] .D_d digital logic )
+
+( net counter_tb.I0.UNCONNECTED4 counter_tb.I0.UNCONNECTED4 digital logic )
+( net counter_tb.I0.\out_reg[2] .QN counter_tb.I0.UNCONNECTED4 digital logic )
+
+( net counter_tb.I0.\out_reg[2] .NOTIFIER counter_tb.I0.\out_reg[2] .NOTIFIER digital logic )
+
+( net counter_tb.I0.\out_reg[2] .CP_d counter_tb.I0.\out_reg[2] .CP_d digital logic )
+
+( net counter_tb.I0.\out_reg[2] .nextstate counter_tb.I0.\out_reg[2] .nextstate digital logic )
+
+( net counter_tb.I0.\out_reg[2] .IQ counter_tb.I0.\out_reg[2] .IQ digital logic )
+
+( net counter_tb.I0.\out_reg[2] .IQN counter_tb.I0.\out_reg[2] .IQN digital logic )
+
+( net counter_tb.I0.\out_reg[2] .D_d counter_tb.I0.\out_reg[2] .D_d digital logic )
+
+( net counter_tb.I0.UNCONNECTED3 counter_tb.I0.UNCONNECTED3 digital logic )
+( net counter_tb.I0.\out_reg[3] .QN counter_tb.I0.UNCONNECTED3 digital logic )
+
+( net counter_tb.I0.\out_reg[3] .NOTIFIER counter_tb.I0.\out_reg[3] .NOTIFIER digital logic )
+
+( net counter_tb.I0.\out_reg[3] .CP_d counter_tb.I0.\out_reg[3] .CP_d digital logic )
+
+( net counter_tb.I0.\out_reg[3] .nextstate counter_tb.I0.\out_reg[3] .nextstate digital logic )
+
+( net counter_tb.I0.\out_reg[3] .IQ counter_tb.I0.\out_reg[3] .IQ digital logic )
+
+( net counter_tb.I0.\out_reg[3] .IQN counter_tb.I0.\out_reg[3] .IQN digital logic )
+
+( net counter_tb.I0.\out_reg[3] .D_d counter_tb.I0.\out_reg[3] .D_d digital logic )
+
+( net counter_tb.I0.UNCONNECTED2 counter_tb.I0.UNCONNECTED2 digital logic )
+( net counter_tb.I0.\out_reg[4] .QN counter_tb.I0.UNCONNECTED2 digital logic )
+
+( net counter_tb.I0.\out_reg[4] .NOTIFIER counter_tb.I0.\out_reg[4] .NOTIFIER digital logic )
+
+( net counter_tb.I0.\out_reg[4] .CP_d counter_tb.I0.\out_reg[4] .CP_d digital logic )
+
+( net counter_tb.I0.\out_reg[4] .nextstate counter_tb.I0.\out_reg[4] .nextstate digital logic )
+
+( net counter_tb.I0.\out_reg[4] .IQ counter_tb.I0.\out_reg[4] .IQ digital logic )
+
+( net counter_tb.I0.\out_reg[4] .IQN counter_tb.I0.\out_reg[4] .IQN digital logic )
+
+( net counter_tb.I0.\out_reg[4] .D_d counter_tb.I0.\out_reg[4] .D_d digital logic )
+
+( net counter_tb.I0.UNCONNECTED1 counter_tb.I0.UNCONNECTED1 digital logic )
+( net counter_tb.I0.\out_reg[5] .QN counter_tb.I0.UNCONNECTED1 digital logic )
+
+( net counter_tb.I0.\out_reg[5] .NOTIFIER counter_tb.I0.\out_reg[5] .NOTIFIER digital logic )
+
+( net counter_tb.I0.\out_reg[5] .CP_d counter_tb.I0.\out_reg[5] .CP_d digital logic )
+
+( net counter_tb.I0.\out_reg[5] .nextstate counter_tb.I0.\out_reg[5] .nextstate digital logic )
+
+( net counter_tb.I0.\out_reg[5] .IQ counter_tb.I0.\out_reg[5] .IQ digital logic )
+
+( net counter_tb.I0.\out_reg[5] .IQN counter_tb.I0.\out_reg[5] .IQN digital logic )
+
+( net counter_tb.I0.\out_reg[5] .D_d counter_tb.I0.\out_reg[5] .D_d digital logic )
+
+( net counter_tb.I0.UNCONNECTED0 counter_tb.I0.UNCONNECTED0 digital logic )
+( net counter_tb.I0.\out_reg[6] .QN counter_tb.I0.UNCONNECTED0 digital logic )
+
+( net counter_tb.I0.\out_reg[6] .NOTIFIER counter_tb.I0.\out_reg[6] .NOTIFIER digital logic )
+
+( net counter_tb.I0.\out_reg[6] .CP_d counter_tb.I0.\out_reg[6] .CP_d digital logic )
+
+( net counter_tb.I0.\out_reg[6] .nextstate counter_tb.I0.\out_reg[6] .nextstate digital logic )
+
+( net counter_tb.I0.\out_reg[6] .IQ counter_tb.I0.\out_reg[6] .IQ digital logic )
+
+( net counter_tb.I0.\out_reg[6] .IQN counter_tb.I0.\out_reg[6] .IQN digital logic )
+
+( net counter_tb.I0.\out_reg[6] .D_d counter_tb.I0.\out_reg[6] .D_d digital logic )
+
+( net counter_tb.I0.n_12 counter_tb.I0.n_12 digital logic )
+( net counter_tb.I0.g261__4733.B counter_tb.I0.n_12 digital logic )
+( net counter_tb.I0.g265__9945.CO counter_tb.I0.n_12 digital logic )
+
+( net counter_tb.I0.g265__9945.i_334 counter_tb.I0.g265__9945.i_334 digital logic )
+
+( net counter_tb.I0.g265__9945.i_336 counter_tb.I0.g265__9945.i_336 digital logic )
+
+( net counter_tb.I0.g265__9945.i_335 counter_tb.I0.g265__9945.i_335 digital logic )
+
+( net counter_tb.I0.g265__9945.i_337 counter_tb.I0.g265__9945.i_337 digital logic )
+
+( net counter_tb.I0.n_17 counter_tb.I0.n_17 digital logic )
+( net counter_tb.I0.g261__4733.CO counter_tb.I0.n_17 digital logic )
+( net counter_tb.I0.g257__1881.B counter_tb.I0.n_17 digital logic )
+
+( net counter_tb.I0.n_22 counter_tb.I0.n_22 digital logic )
+( net counter_tb.I0.g253__8246.B counter_tb.I0.n_22 digital logic )
+( net counter_tb.I0.g257__1881.CO counter_tb.I0.n_22 digital logic )
+
+( net counter_tb.I0.g257__1881.i_334 counter_tb.I0.g257__1881.i_334 digital logic )
+
+( net counter_tb.I0.g257__1881.i_336 counter_tb.I0.g257__1881.i_336 digital logic )
+
+( net counter_tb.I0.g257__1881.i_335 counter_tb.I0.g257__1881.i_335 digital logic )
+
+( net counter_tb.I0.g257__1881.i_337 counter_tb.I0.g257__1881.i_337 digital logic )
+
+( net counter_tb.I0.g261__4733.i_334 counter_tb.I0.g261__4733.i_334 digital logic )
+
+( net counter_tb.I0.g261__4733.i_336 counter_tb.I0.g261__4733.i_336 digital logic )
+
+( net counter_tb.I0.g261__4733.i_335 counter_tb.I0.g261__4733.i_335 digital logic )
+
+( net counter_tb.I0.g261__4733.i_337 counter_tb.I0.g261__4733.i_337 digital logic )
+
+( net counter_tb.I0.n_27 counter_tb.I0.n_27 digital logic )
+( net counter_tb.I0.g253__8246.CO counter_tb.I0.n_27 digital logic )
+( net counter_tb.I0.g249__2802.B counter_tb.I0.n_27 digital logic )
+
+( net counter_tb.I0.n_32 counter_tb.I0.n_32 digital logic )
+( net counter_tb.I0.g245__6783.B counter_tb.I0.n_32 digital logic )
+( net counter_tb.I0.g249__2802.CO counter_tb.I0.n_32 digital logic )
+
+( net counter_tb.I0.g249__2802.i_334 counter_tb.I0.g249__2802.i_334 digital logic )
+
+( net counter_tb.I0.g249__2802.i_336 counter_tb.I0.g249__2802.i_336 digital logic )
+
+( net counter_tb.I0.g249__2802.i_335 counter_tb.I0.g249__2802.i_335 digital logic )
+
+( net counter_tb.I0.g249__2802.i_337 counter_tb.I0.g249__2802.i_337 digital logic )
+
+( net counter_tb.I0.g253__8246.i_334 counter_tb.I0.g253__8246.i_334 digital logic )
+
+( net counter_tb.I0.g253__8246.i_336 counter_tb.I0.g253__8246.i_336 digital logic )
+
+( net counter_tb.I0.g253__8246.i_335 counter_tb.I0.g253__8246.i_335 digital logic )
+
+( net counter_tb.I0.g253__8246.i_337 counter_tb.I0.g253__8246.i_337 digital logic )
+
+( net counter_tb.I0.n_37 counter_tb.I0.n_37 digital logic )
+( net counter_tb.I0.g243__8428.B counter_tb.I0.n_37 digital logic )
+( net counter_tb.I0.g245__6783.CO counter_tb.I0.n_37 digital logic )
+
+( net counter_tb.I0.g245__6783.i_334 counter_tb.I0.g245__6783.i_334 digital logic )
+
+( net counter_tb.I0.g245__6783.i_336 counter_tb.I0.g245__6783.i_336 digital logic )
+
+( net counter_tb.I0.g245__6783.i_335 counter_tb.I0.g245__6783.i_335 digital logic )
+
+( net counter_tb.I0.g245__6783.i_337 counter_tb.I0.g245__6783.i_337 digital logic )
+
+( net counter_tb.I0.g243__8428.i_358 counter_tb.I0.g243__8428.i_358 digital logic )
+
+( net counter_tb.I0.g243__8428.i_360 counter_tb.I0.g243__8428.i_360 digital logic )
+
+( net counter_tb.I0.g243__8428.i_359 counter_tb.I0.g243__8428.i_359 digital logic )
+
+( net counter_tb.I0.g243__8428.i_361 counter_tb.I0.g243__8428.i_361 digital logic )
+
+( net counter_tb.gndd counter_tb.gndd analog electrical )
+
+( net counter_tb.vddd counter_tb.vddd analog electrical )
+
+( net cds_globals.\gnd!  cds_globals.\gnd!  analog electrical )
+
+(instance counter_tb.I0.FE_PHC24_out_2 digital)
+(instance counter_tb.I0.FE_PHC58_enable digital)
+(instance counter_tb.I0.FE_PHC48_enable digital)
+(instance counter_tb.I0.FE_PHC15_FE_OFN0_out_7 digital)
+(instance counter_tb.I0.FE_PHC11_reset digital)
+(instance counter_tb.I0.FE_PHC53_enable digital)
+(instance counter_tb.I0.FE_PHC12_enable digital)
+(instance counter_tb.I0.FE_PHC31_out_7 digital)
+(instance counter_tb.I0.FE_PHC64_reset digital)
+(instance counter_tb.I0.FE_PHC29_out_6 digital)
+(instance counter_tb.I0.FE_PHC21_FE_OFN7_out_0 digital)
+(instance counter_tb.I0.FE_OFC0_out_7 digital)
+(instance counter_tb.I0.FE_OFC5_out_2 digital)
+(instance counter_tb.I0.FE_OFC4_out_3 digital)
+(instance counter_tb.I0.FE_OFC3_out_4 digital)
+(instance counter_tb.I0.FE_OFC2_out_5 digital)
+(instance counter_tb.I0.FE_OFC1_out_6 digital)
+(instance counter_tb.I0.FE_OFC10_out_0 digital)
+(instance counter_tb.I0.FE_PHC20_FE_OFN6_out_1 digital)
+(instance counter_tb.I0.FE_PHC22_out_3 digital)
+(instance counter_tb.I0.FE_PHC51_n_45 digital)
+(instance counter_tb.I0.FE_PHC28_n_39 digital)
+(instance counter_tb.I0.FE_PHC44_n_43 digital)
+(instance counter_tb.I0.FE_PHC47_n_43 digital)
+(instance counter_tb.I0.FE_PHC65_reset digital)
+(instance counter_tb.I0.CTS_cdb_buf_00008 digital)
+(instance counter_tb.I0.g285 digital)
+(instance counter_tb.I0.FILLCAP_T_0_7 digital)
+(instance counter_tb.I0.FILLCAP_T_0_13 digital)
+(instance counter_tb.I0.FILLCAP_T_0_17 digital)
+(instance counter_tb.I0.FILLCAP_T_0_18 digital)
+(instance counter_tb.I0.FILLCAP_T_0_20 digital)
+(instance counter_tb.I0.FILLCAP_T_0_22 digital)
+(instance counter_tb.I0.FILLCAP_T_0_23 digital)
+(instance counter_tb.I0.FILLCAP_T_0_24 digital)
+(instance counter_tb.I0.FILLCAP_T_0_25 digital)
+(instance counter_tb.I0.FILLCAP_T_0_28 digital)
+(instance counter_tb.I0.FILLCAP_T_0_2 digital)
+(instance counter_tb.I0.FILLCAP_T_0_6 digital)
+(instance counter_tb.I0.FILLCAP_T_0_9 digital)
+(instance counter_tb.I0.FILLCAP_T_0_10 digital)
+(instance counter_tb.I0.FILLCAP_T_0_15 digital)
+(instance counter_tb.I0.FILLCAP_T_0_16 digital)
+(instance counter_tb.I0.FILLCAP_T_0_21 digital)
+(instance counter_tb.I0.FILLCAP_T_0_27 digital)
+(instance counter_tb.I0.FILLCAP_T_0_1 digital)
+(instance counter_tb.I0.FILLCAP_T_0_3 digital)
+(instance counter_tb.I0.FILLCAP_T_0_5 digital)
+(instance counter_tb.I0.FILLCAP_T_0_8 digital)
+(instance counter_tb.I0.FILLCAP_T_0_12 digital)
+(instance counter_tb.I0.FILLCAP_T_0_14 digital)
+(instance counter_tb.I0.FILLCAP_T_0_19 digital)
+(instance counter_tb.I0.FILLCAP_T_0_26 digital)
+(instance counter_tb.I0.FILLCAP_T_0_4 digital)
+(instance counter_tb.I0.FILLCAP_T_0_11 digital)
+(instance counter_tb.I0.FE_PHC38_out_7 digital)
+(instance counter_tb.I0.FE_PHC50_enable digital)
+(instance counter_tb.I0.FE_PHC41_n_15 digital)
+(instance counter_tb.I0.FE_PHC55_n_19 digital)
+(instance counter_tb.I0.FE_PHC36_n_19 digital)
+(instance counter_tb.I0.FE_PHC33_n_20 digital)
+(instance counter_tb.I0.FE_PHC40_n_20 digital)
+(instance counter_tb.I0.FE_PHC26_n_24 digital)
+(instance counter_tb.I0.FE_PHC42_n_25 digital)
+(instance counter_tb.I0.FE_PHC56_n_29 digital)
+(instance counter_tb.I0.FE_PHC35_n_29 digital)
+(instance counter_tb.I0.FE_PHC27_n_29 digital)
+(instance counter_tb.I0.FE_PHC34_n_30 digital)
+(instance counter_tb.I0.FE_PHC43_n_30 digital)
+(instance counter_tb.I0.FE_PHC25_n_34 digital)
+(instance counter_tb.I0.FE_PHC18_FE_OFN3_out_4 digital)
+(instance counter_tb.I0.FE_PHC37_n_35 digital)
+(instance counter_tb.I0.FE_PHC45_n_35 digital)
+(instance counter_tb.I0.FE_PHC16_FE_OFN2_out_5 digital)
+(instance counter_tb.I0.FE_PHC17_FE_OFN1_out_6 digital)
+(instance counter_tb.I0.FE_PHC61_enable digital)
+(instance counter_tb.I0.FE_PHC13_n_14 digital)
+(instance counter_tb.I0.FE_PHC54_n_14 digital)
+(instance counter_tb.I0.FE_PHC52_reset digital)
+(instance counter_tb.I0.FE_PHC60_reset digital)
+(instance counter_tb.I0.FE_PHC63_reset digital)
+(instance counter_tb.I0.FE_PHC62_reset digital)
+(instance counter_tb.I0.FE_PHC57_reset digital)
+(instance counter_tb.I0.FE_PHC30_reset digital)
+(instance counter_tb.I0.FE_PHC14_reset digital)
+(instance counter_tb.I0.FE_PHC46_enable digital)
+(instance counter_tb.I0.FE_PHC39_enable digital)
+(instance counter_tb.I0.FE_PHC32_enable digital)
+(instance counter_tb.I0.FE_PHC19_enable digital)
+(instance counter_tb.I0.FE_PHC49_out_7 digital)
+(instance counter_tb.I0.FE_OFC9_out_1 digital)
+(instance counter_tb.I0.FE_OFC8_out_1 digital)
+(instance counter_tb.I0.g267__2883 digital)
+(instance counter_tb.I0.g238__2398 digital)
+(instance counter_tb.I0.g262__7482 digital)
+(instance counter_tb.I0.g258__6131 digital)
+(instance counter_tb.I0.g254__5122 digital)
+(instance counter_tb.I0.g250__1617 digital)
+(instance counter_tb.I0.g246__5526 digital)
+(instance counter_tb.I0.g241__6260 digital)
+(instance counter_tb.I0.g266__9315 digital)
+(instance counter_tb.I0.FE_PHC59_n_14 digital)
+(instance counter_tb.I0.\out_reg[1]  digital)
+(instance counter_tb.I0.\out_reg[0]  digital)
+(instance counter_tb.I0.g240__5107 digital)
+(instance counter_tb.I0.g263__6161 digital)
+(instance counter_tb.I0.g259__5115 digital)
+(instance counter_tb.I0.g255__7098 digital)
+(instance counter_tb.I0.g251__1705 digital)
+(instance counter_tb.I0.g247__3680 digital)
+(instance counter_tb.I0.g242__4319 digital)
+(instance counter_tb.I0.\out_reg[7]  digital)
+(instance counter_tb.I0.\out_reg[2]  digital)
+(instance counter_tb.I0.\out_reg[3]  digital)
+(instance counter_tb.I0.\out_reg[4]  digital)
+(instance counter_tb.I0.\out_reg[5]  digital)
+(instance counter_tb.I0.\out_reg[6]  digital)
+(instance counter_tb.I0.g265__9945 digital)
+(instance counter_tb.I0.g257__1881 digital)
+(instance counter_tb.I0.g261__4733 digital)
+(instance counter_tb.I0.g249__2802 digital)
+(instance counter_tb.I0.g253__8246 digital)
+(instance counter_tb.I0.g245__6783 digital)
+(instance counter_tb.I0.g243__8428 digital)
+(instance counter_tb.I0 digital)
+(instance counter_tb.I1 digital)
+(instance counter_tb.V1 analog)
+(instance counter_tb.V0 analog)
+(instance counter_tb mixed)
+(instance cds_globals analog)

@@ -1,0 +1,18 @@
+// Library - COUNTER, Cell - counter, View - schematic
+// LAST TIME SAVED: Feb 19 21:13:58 2026
+// NETLIST TIME: Feb 19 23:15:36 2026
+`timescale 1ns / 1ps 
+
+`worklib COUNTER
+`view schematic
+
+(* cds_ams_schematic *) 
+(* dfII_lib="COUNTER", dfII_cell="counter", dfII_view="schematic", worklib_name="COUNTER", view_name="schematic", last_save_time="Feb 19 21:13:58 2026" *)
+
+module counter (out, enable, clk, reset);
+
+
+input  clk, enable, reset;
+
+output [7:0]  out;
+

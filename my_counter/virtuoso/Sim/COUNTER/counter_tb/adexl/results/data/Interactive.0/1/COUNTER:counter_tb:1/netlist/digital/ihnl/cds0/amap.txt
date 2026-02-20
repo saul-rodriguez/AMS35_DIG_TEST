@@ -1,0 +1,16 @@
+netMap,*counter_tb,*out<7>,*out[7]
+netMap,*counter_tb,*out<6>,*out[6]
+netMap,*counter_tb,*out<5>,*out[5]
+netMap,*counter_tb,*out<4>,*out[4]
+netMap,*counter_tb,*out<3>,*out[3]
+netMap,*counter_tb,*out<2>,*out[2]
+netMap,*counter_tb,*out<1>,*out[1]
+netMap,*counter_tb,*out<0>,*out[0]
+netMap,*counter_tb,*gnd!,*cds_globals.\gnd! 
+instAttribute,*counter_tb,*I0,*" integer cds_net_set [0:1] = { "gnd","vdd" }; integer gnd = "gndd"; integer vdd = "vddd"; "
+instMap,*counter_tb,*I0,*I0
+instMaster,*counter_tb,*I0,*COUNTER_counter_functional
+instMap,*counter_tb,*I1,*I1
+instMaster,*counter_tb,*I1,*COUNTER_stimulus_counter_verilogams
+cellMap,*counter_tb,*counter_tb,*COUNTER,*schematic
+topMap,*counter_tb

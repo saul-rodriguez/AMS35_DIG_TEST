@@ -1,0 +1,26 @@
+CADENCE IHNL041224
+
+CORELIBD CLKBUFX32 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds0
+CORELIBD CLKBUFX2 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds1
+CORELIBD CLKBUFX16 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds2
+CORELIBD CLKBUFX3 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds3
+CORELIBD CLKBUFX12 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds4
+CORELIBD BUFX2 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds5
+CORELIBD CLKINVX4 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds6
+CORELIBD FILLCAPX2 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds7
+CORELIBD FILLCAPX4 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds8
+CORELIBD FILLCAPX8 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds9
+CORELIBD FILLCAPX16 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds10
+CORELIBD CLKBUFX4 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds11
+CORELIBD INVX16 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds12
+CORELIBD INVX4 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds13
+CORELIBD XNOR2X2 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds14
+CORELIBD NOR2X3 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds15
+CORELIBD CLKBUFX24 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds16
+CORELIBD DFX3 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds17
+CORELIBD AOI22X3 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds18
+CORELIBD DFX4 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds19
+CORELIBD HAX3 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds20
+CORELIBD XOR2X1 cmos_sch nil cmos_sch COUNTER counter_tb config 0 cds21
+COUNTER counter schematic nil schematic COUNTER counter_tb config 0 cds22
+COUNTER counter_tb schematic nil schematic COUNTER counter_tb config 1 cds23

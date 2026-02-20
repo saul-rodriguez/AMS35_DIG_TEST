@@ -1,0 +1,34 @@
+    M_instance_11 (NS NCO inh_vdd inh_vdd) modp w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+    M_instance_5 (inh_vdd B NCO inh_vdd) modp w=1.1u l=0.35u as=9.35e-13 \
+        ad=9.35e-13 ps=2.8u pd=2.8u nrd=0.4545455 nrs=0.4545455 ng=1
+    M_instance_4 (NCO A inh_vdd inh_vdd) modp w=1.1u l=0.35u as=9.35e-13 \
+        ad=9.35e-13 ps=2.8u pd=2.8u nrd=0.4545455 nrs=0.4545455 ng=1
+    M_instance_1 (inh_vdd NCO CO inh_vdd) modp w=2.1u l=0.35u as=1.785e-12 \
+        ad=1.785e-12 ps=3.8u pd=3.8u nrd=0.2380952 nrs=0.2380952 ng=1
+    M_instance_13 (SUM NS inh_vdd inh_vdd) modp w=2.1u l=0.35u \
+        as=1.785e-12 ad=1.785e-12 ps=3.8u pd=3.8u nrd=0.2380952 \
+        nrs=0.2380952 ng=1
+    M_instance_10 (inh_vdd B net_2 inh_vdd) modp w=1.2u l=0.35u \
+        as=1.02e-12 ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 \
+        nrs=0.4166667 ng=1
+    M_instance_9 (net_2 A NS inh_vdd) modp w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+    M_instance_7 (net_1 B NS inh_gnd) modn w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_instance_6 (NS A net_1 inh_gnd) modn w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_instance_3 (inh_gnd B net_0 inh_gnd) modn w=0.675u l=0.35u \
+        as=5.7375e-13 ad=5.7375e-13 ps=2.375u pd=2.375u nrd=0.7407407 \
+        nrs=0.7407407 ng=1
+    M_instance_2 (net_0 A NCO inh_gnd) modn w=0.675u l=0.35u as=5.7375e-13 \
+        ad=5.7375e-13 ps=2.375u pd=2.375u nrd=0.7407407 nrs=0.7407407 ng=1
+    M_instance_8 (net_1 NCO inh_gnd inh_gnd) modn w=0.7u l=0.35u \
+        as=5.95e-13 ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 \
+        nrs=0.7142857 ng=1
+    M_instance_0 (inh_gnd NCO CO inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+    M_instance_12 (SUM NS inh_gnd inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+ends HAX3
+// End of subcircuit definition.

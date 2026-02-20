@@ -1,0 +1,13 @@
+HEADER
+"PSFversion" "1.00"
+"Av" "(FUNCTION or(mappedRoot(\".2@index\") mappedRoot(\".A\")))v"
+"Av" ".Av"
+"Av" ".\\2 v"
+"Bv" "(FUNCTION or(mappedRoot(\".3@index\") mappedRoot(\".B\")))v"
+"Bv" ".Bv"
+"Bv" ".\\3 v"
+"Qv" "(FUNCTION or(mappedRoot(\".1@index\") mappedRoot(\".Q\")))v"
+"Qv" ".Qv"
+"Qv" ".\\1 v"
+"M_MP1n M_MP2n M_MP3n M_MP4n M_MP5n" "PRIMLIB_pmos4_spectre"
+"M_MN1n M_MN2n M_MN3n M_MN4n M_MN5n" "PRIMLIB_nmos4_spectre"

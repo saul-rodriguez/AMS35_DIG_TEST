@@ -1,0 +1,20 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "counter_tb"
+  repList "verilogams veriloga behavioral functional module schematic spectre symbol"
+  stopList "symbol spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.1/1/COUNTER:counter_tb:1/netlist/analog"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "COUNTER/counter_tb/schematic" "counter_tb" )
+( "COUNTER/counter/schematic" "counter" )
+ )
+( "counter_tb" "ihnl/cds1/map" )
+( "counter" "ihnl/cds0/map" )
+ )

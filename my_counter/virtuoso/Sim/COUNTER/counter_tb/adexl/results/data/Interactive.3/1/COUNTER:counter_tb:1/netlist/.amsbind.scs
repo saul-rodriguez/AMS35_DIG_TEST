@@ -1,0 +1,41 @@
+// -----------------------------------------------------------------------------
+// (c) Copyright 2010 Cadence Design Systems, Inc. All rights reserved worldwide.
+// -----------------------------------------------------------------------------
+
+
+// Binding AMSD Control Block for config COUNTER.counter_tb:config
+// Created On: Feb 19 23:15:42 2026
+// NOTE      : DO NOT change this system generated file.
+
+amsd {
+	config designtop="COUNTER.counter_tb:schematic"
+
+	config cell="counter" lib="COUNTER" view="schematic"
+	config cell="CLKBUFX3" lib="CORELIBD" view="cmos_sch"
+	config cell="CLKBUFX24" lib="CORELIBD" view="cmos_sch"
+	config cell="XOR2X1" lib="CORELIBD" view="cmos_sch"
+	config cell="BUFX2" lib="CORELIBD" view="cmos_sch"
+	config cell="vsource" view="analogtext"
+	config cell="FILLCAPX2" lib="CORELIBD" view="cmos_sch"
+	config cell="stimulus_counter" lib="COUNTER" view="verilogams"
+	config cell="CLKBUFX16" lib="CORELIBD" view="cmos_sch"
+	config cell="FILLCAPX8" lib="CORELIBD" view="cmos_sch"
+	config cell="DFX4" lib="CORELIBD" view="cmos_sch"
+	config cell="CLKBUFX2" lib="CORELIBD" view="cmos_sch"
+	config cell="INVX16" lib="CORELIBD" view="cmos_sch"
+	config cell="HAX3" lib="CORELIBD" view="cmos_sch"
+	config cell="modp" view="analogtext"
+	config cell="CLKBUFX32" lib="CORELIBD" view="cmos_sch"
+	config cell="INVX4" lib="CORELIBD" view="cmos_sch"
+	config cell="CLKINVX4" lib="CORELIBD" view="cmos_sch"
+	config cell="CLKBUFX12" lib="CORELIBD" view="cmos_sch"
+	config cell="FILLCAPX4" lib="CORELIBD" view="cmos_sch"
+	config cell="AOI22X3" lib="CORELIBD" view="cmos_sch"
+	config cell="FILLCAPX16" lib="CORELIBD" view="cmos_sch"
+	config cell="modn" view="analogtext"
+	config cell="NOR2X3" lib="CORELIBD" view="cmos_sch"
+	config cell="DFX3" lib="CORELIBD" view="cmos_sch"
+	config cell="XNOR2X2" lib="CORELIBD" view="cmos_sch"
+	config cell="CLKBUFX4" lib="CORELIBD" view="cmos_sch"
+
+ }

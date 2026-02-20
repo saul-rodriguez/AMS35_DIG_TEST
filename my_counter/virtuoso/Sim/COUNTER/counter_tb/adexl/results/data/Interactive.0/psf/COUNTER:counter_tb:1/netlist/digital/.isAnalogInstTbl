@@ -1,0 +1,3 @@
+("COUNTER" "stimulus_counter" "verilogams" nil) nil
+("analogLib" "vdc" "spectre" spectreSrcPrim) t
+("COUNTER" "counter" "functional" nil) nil

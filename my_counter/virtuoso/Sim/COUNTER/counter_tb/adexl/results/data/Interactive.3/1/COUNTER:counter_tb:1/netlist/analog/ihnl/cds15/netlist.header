@@ -1,0 +1,6 @@
+
+// Library name: CORELIBD
+// Cell name: NOR2X3
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt NOR2X3

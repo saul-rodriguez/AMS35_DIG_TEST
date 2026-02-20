@@ -1,0 +1,39 @@
+// -----------------------------------------------------------------------------
+// (c) Copyright 2010 Cadence Design Systems, Inc. All rights reserved worldwide.
+// -----------------------------------------------------------------------------
+
+
+// Binding AMSD Control Block for config COUNTER.counter_tb:config
+// Created On: Feb 19 23:08:16 2026
+// NOTE      : DO NOT change this system generated file.
+
+amsd {
+	config designtop="COUNTER.counter_tb:schematic"
+
+	config cell="counter" lib="COUNTER" view="schematic"
+	config cell="CLKBUFX3" view="digitaltext"
+	config cell="CLKBUFX24" view="digitaltext"
+	config cell="BUFX2" view="digitaltext"
+	config cell="XOR2X1" view="digitaltext"
+	config cell="vsource" view="analogtext"
+	config cell="FILLCAPX2" view="digitaltext"
+	config cell="stimulus_counter" lib="COUNTER" view="verilogams"
+	config cell="CLKBUFX16" view="digitaltext"
+	config cell="FILLCAPX8" view="digitaltext"
+	config cell="DFX4" view="digitaltext"
+	config cell="CLKBUFX2" view="digitaltext"
+	config cell="INVX16" view="digitaltext"
+	config cell="HAX3" view="digitaltext"
+	config cell="CLKBUFX32" view="digitaltext"
+	config cell="INVX4" view="digitaltext"
+	config cell="CLKINVX4" view="digitaltext"
+	config cell="CLKBUFX12" view="digitaltext"
+	config cell="FILLCAPX4" view="digitaltext"
+	config cell="AOI22X3" view="digitaltext"
+	config cell="FILLCAPX16" view="digitaltext"
+	config cell="NOR2X3" view="digitaltext"
+	config cell="DFX3" view="digitaltext"
+	config cell="XNOR2X2" view="digitaltext"
+	config cell="CLKBUFX4" view="digitaltext"
+
+ }

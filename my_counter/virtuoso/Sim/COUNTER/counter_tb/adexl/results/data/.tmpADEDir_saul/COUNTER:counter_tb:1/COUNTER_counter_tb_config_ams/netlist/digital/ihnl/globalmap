@@ -1,0 +1,34 @@
+CADENCE IHNL04120
+$model
+CORELIBD/XNOR2X2/cmos_sch CORELIBD/XNOR2X2/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 XNOR2X2
+CORELIBD/HAX3/cmos_sch CORELIBD/HAX3/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 HAX3
+CORELIBD/FILLCAPX2/cmos_sch CORELIBD/FILLCAPX2/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 FILLCAPX2
+CORELIBD/DFX4/cmos_sch CORELIBD/DFX4/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 DFX4
+CORELIBD/FILLCAPX8/cmos_sch CORELIBD/FILLCAPX8/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 FILLCAPX8
+CORELIBD/FILLCAPX4/cmos_sch CORELIBD/FILLCAPX4/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 FILLCAPX4
+CORELIBD/DFX3/cmos_sch CORELIBD/DFX3/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 DFX3
+CORELIBD/CLKBUFX24/cmos_sch CORELIBD/CLKBUFX24/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 CLKBUFX24
+CORELIBD/INVX16/cmos_sch CORELIBD/INVX16/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 INVX16
+CORELIBD/CLKBUFX32/cmos_sch CORELIBD/CLKBUFX32/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 CLKBUFX32
+COUNTER/counter/schematic COUNTER/counter/schematic/schematic/COUNTER_counter_tb_config/0 counter
+COUNTER/counter_tb/schematic COUNTER/counter_tb/schematic/schematic/COUNTER_counter_tb_config/1 counter_tb
+CORELIBD/FILLCAPX16/cmos_sch CORELIBD/FILLCAPX16/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 FILLCAPX16
+CORELIBD/NOR2X3/cmos_sch CORELIBD/NOR2X3/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 NOR2X3
+CORELIBD/CLKBUFX4/cmos_sch CORELIBD/CLKBUFX4/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 CLKBUFX4
+CORELIBD/CLKINVX4/cmos_sch CORELIBD/CLKINVX4/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 CLKINVX4
+CORELIBD/XOR2X1/cmos_sch CORELIBD/XOR2X1/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 XOR2X1
+CORELIBD/CLKBUFX12/cmos_sch CORELIBD/CLKBUFX12/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 CLKBUFX12
+CORELIBD/CLKBUFX3/cmos_sch CORELIBD/CLKBUFX3/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 CLKBUFX3
+CORELIBD/CLKBUFX2/cmos_sch CORELIBD/CLKBUFX2/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 CLKBUFX2
+CORELIBD/BUFX2/cmos_sch CORELIBD/BUFX2/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 BUFX2
+CORELIBD/CLKBUFX16/cmos_sch CORELIBD/CLKBUFX16/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 CLKBUFX16
+CORELIBD/AOI22X3/cmos_sch CORELIBD/AOI22X3/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 AOI22X3
+CORELIBD/INVX4/cmos_sch CORELIBD/INVX4/cmos_sch/cmos_sch/COUNTER_counter_tb_config/0 INVX4
+$endmodel
+$net
+gnd! cds_globals.\gnd! 
+vdd! cds_globals.\vdd! 
+$endnet
+$param
+temperature cds_globals.\temperature 
+$endparam

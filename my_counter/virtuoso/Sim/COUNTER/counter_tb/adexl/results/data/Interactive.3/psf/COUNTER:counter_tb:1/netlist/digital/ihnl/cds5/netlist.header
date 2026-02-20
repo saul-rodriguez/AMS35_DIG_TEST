@@ -1,0 +1,27 @@
+// Library - CORELIBD, Cell - BUFX2, View - cmos_sch
+// LAST TIME SAVED: Sep  5 09:27:35 2012
+// NETLIST TIME: Feb 19 23:15:36 2026
+`timescale 1ns / 1ps 
+
+`worklib CORELIBD
+`view cmos_sch
+
+(* cds_ams_schematic *) 
+(* dfII_lib="CORELIBD", dfII_cell="BUFX2", dfII_view="cmos_sch", worklib_name="CORELIBD", view_name="cmos_sch", last_save_time="Sep  5 09:27:35 2012" *)
+
+module BUFX2 (Q, A);
+
+output  Q;
+
+input  A;
+
+wire (*
+integer inh_conn_prop_name = "gnd";
+integer inh_conn_def_value = "cds_globals.\\gnd! ";*)
+\gnd! ;
+
+wire (*
+integer inh_conn_prop_name = "vdd";
+integer inh_conn_def_value = "cds_globals.\\vdd! ";*)
+\vdd! ;
+

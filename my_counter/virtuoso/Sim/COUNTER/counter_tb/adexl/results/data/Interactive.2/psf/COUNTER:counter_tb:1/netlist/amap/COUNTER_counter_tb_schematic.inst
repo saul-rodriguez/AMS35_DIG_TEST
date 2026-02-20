@@ -1,0 +1,5 @@
+HEADER
+"PSFversion" "1.00"
+"I1n" "COUNTER_stimulus_counter_verilogams"
+"I0n" "COUNTER_counter_schematic"
+"V0n V1n" "analogLib_vdc_spectre"

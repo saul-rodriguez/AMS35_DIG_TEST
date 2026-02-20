@@ -1,0 +1,14 @@
+1771542497 /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/spiceModels.scs
+1347018022 /opt/pdk/ams/410/spectre/c35/soac/soac.scs
+1501232111 /opt/pdk/ams/410/spectre/c35/soac/processOption.scs
+1443604416 /opt/pdk/ams/410/spectre/c35/soac/process.scs
+1452500540 /opt/pdk/ams/410/spectre/c35/soac/soac.va
+1501232111 /opt/pdk/ams/410/spectre/c35/processOption/C35B4C3.scs
+1443604415 /opt/pdk/ams/410/spectre/c35/soac/cmos53.scs
+1443604416 /opt/pdk/ams/410/spectre/c35/soac/res.scs
+1443604416 /opt/pdk/ams/410/spectre/c35/soac/cap.scs
+1443604416 /opt/pdk/ams/410/spectre/c35/soac/bip.scs
+1443604416 /opt/pdk/ams/410/spectre/c35/soac/ind.scs
+1443604416 /opt/pdk/ams/410/spectre/c35/soac/esddiode.scs
+1771541063 /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/amsControlSpectre.scs
+1771542496 /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/.amsbind.scs

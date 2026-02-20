@@ -1,0 +1,5 @@
+netMap,*CLKBUFX16,*inh_gnd_gnd!,*\gnd! 
+netMap,*CLKBUFX16,*inh_vdd_vdd!,*\vdd! 
+netMap,*CLKBUFX16,*vdd!,*cds_globals.\vdd! 
+netMap,*CLKBUFX16,*gnd!,*cds_globals.\gnd! 
+cellMap,*CLKBUFX16,*CLKBUFX16,*CORELIBD,*cmos_sch

@@ -1,0 +1,36 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++sdf_nocheck_celltype
+-SPECTRE_ARGS
+"-ahdllibdir /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/.mapi/xcelium.d/AMSD/ahdlSimDB"
+-amsdlibdir
+/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/.mapi/xcelium.d/AMSD
+-NOCOPYRIGHT
+-NOSTDOUT
+-NOWARN
+DLNOHV
+-NOWARN
+DLNOHV
+-NOWARN
+DLCLAP
+-V93
+-SDF_NOCHECK_CELLTYPE
+-AMSCOMPILEFILE
+"file:/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/COUNTER/stimulus_counter/verilogams/verilog.vams lib:COUNTER cell:stimulus_counter view:verilogams"
+-MESSAGES
+-AMSELAB
+-DMS_ELAB_REPORT
+3
+-dms_perf
+-XLMODE
+/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d
+-RUNMODE
+-CDSLIB
+/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d/cds.lib
+-HDLVAR
+/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d/hdl.var
+-WORK
+worklib
+-HASXLMODE

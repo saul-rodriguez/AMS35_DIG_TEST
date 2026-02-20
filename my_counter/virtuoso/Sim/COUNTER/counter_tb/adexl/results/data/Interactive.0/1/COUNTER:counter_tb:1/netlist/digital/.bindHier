@@ -1,0 +1,4 @@
+("COUNTER" "stimulus_counter" "verilogams" "verilogams") nil
+("COUNTER" "counter_tb" "schematic" "schematic") nil
+("analogLib" "vdc" "spectre" "spectre") nil
+("COUNTER" "counter" "functional" "functional") nil

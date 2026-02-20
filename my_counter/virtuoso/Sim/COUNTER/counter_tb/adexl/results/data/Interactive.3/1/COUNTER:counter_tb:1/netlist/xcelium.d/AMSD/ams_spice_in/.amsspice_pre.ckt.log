@@ -1,0 +1,73 @@
+
+Spectre (R) Circuit Simulator
+Version 24.1.0.288.isr5 64bit -- 3 Apr 2025
+Copyright (C) 1989-2025 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: saul   Host: edatools   HostID: 11AC0200   PID: 206280
+Memory  available: 56.0506 GB  physical: 67.1571 GB
+Linux   : Rocky Linux release 8.10 (Green Obsidian)
+CPU Type: 11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [900.1] (  8 ),  1 [800.0] (  9 ),  2 [800.0] ( 10 )
+                 3 [800.0] ( 11 ),  4 [1790.8] ( 12 ),  5 [1794.1] ( 13 )
+                 6 [800.0] ( 14 ),  7 [800.0] ( 15 )
+        
+System load averages (1min, 5min, 15min) : 1.1 %, 0.9 %, 1.0 %
+Hyperthreading is enabled
+
+
+Simulating `./xcelium.d/AMSD/ams_spice_in/./.amsspice_pre.ckt' on edatools at 11:15:45 PM, Thur Feb 19, 2026 (process id: 206280).
+Current working directory: /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist
+Environment variable:
+    SPECTRE_DEFAULTS=
+Command line:
+    /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/bin/spectre -64  \
+        ./xcelium.d/AMSD/ams_spice_in/./.amsspice_pre.ckt +dcopt=0  \
+        -va,amsspice_pre -ahdllibdir  \
+        /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB  \
+        =log ./xcelium.d/AMSD/ams_spice_in/./.amsspice_pre.ckt.log +mts  \
+        -I/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/  \
+        -token{token}
+
+Licensing Information:
+[23:15:45.121762] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se:29000@lic06.ug.kth.se
+
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/xcelium.d/AMSD/ams_spice_in/.amsspice_pre.ckt
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/spiceModels.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/soac.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/processOption.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/process.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/soac.va
+
+Warning from spectre during AHDL read-in.
+    WARNING (VACOMP-2435): The environment variable CDS_AHDLCMI_ENABLE is no longer supported. Therefore, the simulator will use the default compiled C code flow.
+
+Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.vams
+Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading file:  /opt/pdk/ams/410/spectre/c35/processOption/C35B4C3.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/cmos53.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/res.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/cap.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/bip.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/ind.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/esddiode.scs
+Reading file:  /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/amsControlSpectre.scs
+Time for NDB Parsing: CPU = 56.656 ms, elapsed = 114.815 ms.
+Time accumulated: CPU = 139.749 ms, elapsed = 114.821 ms.
+Peak resident memory used = 172 Mbytes.
+
+Licensing Information:
+Lic Summary:
+[23:15:45.321922] Cdslmd servers:3000@lic08.ug.kth.se:29000@lic06.ug.kth.se
+[23:15:45.846211] Feature usage summary:
+

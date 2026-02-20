@@ -1,0 +1,1 @@
+/home/saul/projects/AMS35_DIG_TEST/my_counter/genus/genus_output/design.sdc

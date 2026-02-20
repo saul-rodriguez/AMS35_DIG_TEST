@@ -1,0 +1,27 @@
+Schematic                      | Layout                        | Status
+-------------------------------------------------------------------------------
+XOR2X1 cmos_sch CORELIBD       | XOR2X1 layout CORELIBD        | matched    
+HAX3 cmos_sch CORELIBD         | HAX3 layout CORELIBD          | matched    
+DFX4 cmos_sch CORELIBD         | DFX4 layout CORELIBD          | matched    
+AOI22X3 cmos_sch CORELIBD      | AOI22X3 layout CORELIBD       | matched    
+DFX3 cmos_sch CORELIBD         | DFX3 layout CORELIBD          | matched    
+CLKBUFX24 cmos_sch CORELIBD    | CLKBUFX24 layout CORELIBD     | matched    
+NOR2X3 cmos_sch CORELIBD       | NOR2X3 layout CORELIBD        | matched    
+XNOR2X2 cmos_sch CORELIBD      | XNOR2X2 layout CORELIBD       | matched    
+INVX4 cmos_sch CORELIBD        | INVX4 layout CORELIBD         | matched    
+INVX16 cmos_sch CORELIBD       | INVX16 layout CORELIBD        | matched    
+CLKBUFX4 cmos_sch CORELIBD     | CLKBUFX4 layout CORELIBD      | matched    
+FILLCAPX16 cmos_sch CORELIBD   | FILLCAPX16 layout CORELIBD    | matched    
+FILLCAPX8 cmos_sch CORELIBD    | FILLCAPX8 layout CORELIBD     | matched    
+FILLCAPX4 cmos_sch CORELIBD    | FILLCAPX4 layout CORELIBD     | matched    
+FILLCAPX2 cmos_sch CORELIBD    | FILLCAPX2 layout CORELIBD     | matched    
+CLKINVX4 cmos_sch CORELIBD     | CLKINVX4 layout CORELIBD      | matched    
+BUFX2 cmos_sch CORELIBD        | BUFX2 layout CORELIBD         | matched    
+CLKBUFX12 cmos_sch CORELIBD    | CLKBUFX12 layout CORELIBD     | matched    
+CLKBUFX3 cmos_sch CORELIBD     | CLKBUFX3 layout CORELIBD      | matched    
+CLKBUFX16 cmos_sch CORELIBD    | CLKBUFX16 layout CORELIBD     | matched    
+CLKBUFX2 cmos_sch CORELIBD     | CLKBUFX2 layout CORELIBD      | matched    
+CLKBUFX32 cmos_sch CORELIBD    | CLKBUFX32 layout CORELIBD     | matched    
+counter schematic COUNTER      | counter layout COUNTER        | matched    
+
+Schematic and Layout Match

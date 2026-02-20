@@ -1,0 +1,8 @@
+
+// Library name: COUNTER
+// Cell name: counter_tb
+// View name: schematic
+// Inherited view list: schematic
+I0 counter
+V1 (gndd 0) vsource dc=0 type=dc
+V0 (vddd 0) vsource dc=3.3 type=dc

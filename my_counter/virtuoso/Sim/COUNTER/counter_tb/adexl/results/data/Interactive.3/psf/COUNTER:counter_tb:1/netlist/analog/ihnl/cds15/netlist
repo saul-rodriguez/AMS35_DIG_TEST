@@ -1,0 +1,10 @@
+    M_i_3 (net_0 B inh_vdd inh_vdd) modp w=2.35u l=0.35u as=1.9975e-12 \
+        ad=1.9975e-12 ps=4.05u pd=4.05u nrd=0.212766 nrs=0.212766 ng=1
+    M_i_2 (Q A net_0 inh_vdd) modp w=2.35u l=0.35u as=1.9975e-12 \
+        ad=1.9975e-12 ps=4.05u pd=4.05u nrd=0.212766 nrs=0.212766 ng=1
+    M_i_1 (Q B inh_gnd inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+    M_i_0 (inh_gnd A Q inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+ends NOR2X3
+// End of subcircuit definition.

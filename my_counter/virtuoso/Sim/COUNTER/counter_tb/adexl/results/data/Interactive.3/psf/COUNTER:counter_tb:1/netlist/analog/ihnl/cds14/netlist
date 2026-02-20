@@ -1,0 +1,30 @@
+    M_i_9 (inh_vdd B I inh_vdd) modp w=1.575u l=0.35u as=1.33875e-12 \
+        ad=1.33875e-12 ps=3.275u pd=3.275u nrd=0.3174603 nrs=0.3174603 \
+        ng=1
+    M_i_5 (Q I inh_vdd inh_vdd) modp w=2.075u l=0.35u as=1.76375e-12 \
+        ad=1.76375e-12 ps=3.775u pd=3.775u nrd=0.2409639 nrs=0.2409639 \
+        ng=1
+    M_i_4 (inh_vdd B net_1 inh_vdd) modp w=2.075u l=0.35u as=1.76375e-12 \
+        ad=1.76375e-12 ps=3.775u pd=3.775u nrd=0.2409639 nrs=0.2409639 \
+        ng=1
+    M_i_8 (I A inh_vdd inh_vdd) modp w=1.575u l=0.35u as=1.33875e-12 \
+        ad=1.33875e-12 ps=3.275u pd=3.275u nrd=0.3174603 nrs=0.3174603 \
+        ng=1
+    M_i_3 (net_1 A Q inh_vdd) modp w=2.075u l=0.35u as=1.76375e-12 \
+        ad=1.76375e-12 ps=3.775u pd=3.775u nrd=0.2409639 nrs=0.2409639 \
+        ng=1
+    M_i_6 (net_2 A I inh_gnd) modn w=0.95u l=0.35u as=8.075e-13 \
+        ad=8.075e-13 ps=2.65u pd=2.65u nrd=0.5263158 nrs=0.5263158 ng=1
+    M_i_1 (net_0 B Q inh_gnd) modn w=1.275u l=0.35u as=1.08375e-12 \
+        ad=1.08375e-12 ps=2.975u pd=2.975u nrd=0.3921569 nrs=0.3921569 \
+        ng=1
+    M_i_7 (inh_gnd B net_2 inh_gnd) modn w=0.95u l=0.35u as=8.075e-13 \
+        ad=8.075e-13 ps=2.65u pd=2.65u nrd=0.5263158 nrs=0.5263158 ng=1
+    M_i_0 (Q A net_0 inh_gnd) modn w=1.275u l=0.35u as=1.08375e-12 \
+        ad=1.08375e-12 ps=2.975u pd=2.975u nrd=0.3921569 nrs=0.3921569 \
+        ng=1
+    M_i_2 (net_0 I inh_gnd inh_gnd) modn w=1.275u l=0.35u as=1.08375e-12 \
+        ad=1.08375e-12 ps=2.975u pd=2.975u nrd=0.3921569 nrs=0.3921569 \
+        ng=1
+ends XNOR2X2
+// End of subcircuit definition.

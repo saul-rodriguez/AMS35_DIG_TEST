@@ -1,0 +1,34 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-timescale
+1ns/1ns
+-DISCIPLINE
+logic
+-DELAY_MODE
+None
+-NOVITALACCL
+-ACCESS
+r
+-AMSPARTINFO
+../psf/partition.info
+-RNM_PARTINFO
+-MODELINCDIR
+/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/
+-SPECTRE_ARGS
+"-ahdllibdir /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.0/sharedData/CDS/ahdl/input.ahdlSimDB"
+-SPECTRE_ARGS
++logstatus
+-AMSCONNRULES
+ConnRules_3V_full_fast
+
+COUNTER.counter_tb:schematic
+
+cds_globals
+-AMSCOMPILEFILE
+"file:/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/COUNTER/counter/functional/verilog.v lib:COUNTER cell:counter view:functional"
+-AMSCOMPILEFILE
+"file:/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/COUNTER/stimulus_counter/verilogams/verilog.vams lib:COUNTER cell:stimulus_counter view:verilogams"
+-SPECTRE_ARGS
++aps

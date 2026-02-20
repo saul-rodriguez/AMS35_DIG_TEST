@@ -1,0 +1,10 @@
+    M_i_3 (inh_vdd A Q_neg inh_vdd) modp w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_i_1 (Q Q_neg inh_vdd inh_vdd) modp w=1.4u l=0.35u as=1.19e-12 \
+        ad=1.19e-12 ps=3.1u pd=3.1u nrd=0.3571429 nrs=0.3571429 ng=1
+    M_i_2 (inh_gnd A Q_neg inh_gnd) modn w=0.4u l=0.35u as=3.4e-13 \
+        ad=3.4e-13 ps=2.1u pd=2.1u nrd=1.25 nrs=1.25 ng=1
+    M_i_0 (Q Q_neg inh_gnd inh_gnd) modn w=0.8u l=0.35u as=6.8e-13 \
+        ad=6.8e-13 ps=2.5u pd=2.5u nrd=0.625 nrs=0.625 ng=1
+ends CLKBUFX2
+// End of subcircuit definition.

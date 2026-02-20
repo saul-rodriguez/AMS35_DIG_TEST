@@ -1,0 +1,5 @@
+cds.lib: ${AMS_CDS_LIB} 
+lib:  COUNTER 
+cell: counter_tb 
+view: config 
+topCellLib: COUNTER 

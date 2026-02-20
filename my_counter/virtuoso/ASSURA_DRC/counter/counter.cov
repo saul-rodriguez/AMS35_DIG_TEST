@@ -1,0 +1,84 @@
+================================================================================
+Rule No. 7022 : PO_R_1 Minimum density of POLY1 area [%] = 14
+
+Real Error Count : 1; Flat Error Count : 1                     
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : counter layout COUNTER
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1  
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1           X2           Y2    
+
+  1        1                  0.400        0.000      143.900      124.800
+
+Shape               Environments Status & Error Marker
+
+         1           X1         Y1         X2         Y2    Cov        Real area
+
+   1     X        0.400      0.000    143.900    124.800  0.111         1986.534
+================================================================================
+Rule No. 7301 : M2_R_1 Minimum density of MET2 area [%] = 30
+
+Real Error Count : 1; Flat Error Count : 1                     
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : counter layout COUNTER
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1  
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1           X2           Y2    
+
+  1        1                  0.400        0.000      143.900      124.800
+
+Shape               Environments Status & Error Marker
+
+         1           X1         Y1         X2         Y2    Cov        Real area
+
+   1     X        0.400      0.000    143.900    124.800  0.231         4143.413
+================================================================================
+Rule No. 7384 : M3_R_1 Minimum density of MET3 area [%] = 30
+
+Real Error Count : 1; Flat Error Count : 1                     
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : counter layout COUNTER
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1  
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1           X2           Y2    
+
+  1        1                  0.400        0.000      143.900      124.800
+
+Shape               Environments Status & Error Marker
+
+         1           X1         Y1         X2         Y2    Cov        Real area
+
+   1     X        0.400      0.000    143.900    124.800  0.066         1190.305
+================================================================================
+Rule No. 7467 : M4_R_1 Minimum density of MET4 area [%] = 30
+
+Real Error Count : 1; Flat Error Count : 1                     
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : counter layout COUNTER
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1  
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1           X2           Y2    
+
+  1        1                  0.400        0.000      143.900      124.800
+
+Shape               Environments Status & Error Marker
+
+         1           X1         Y1         X2         Y2    Cov        Real area
+
+   1     X        0.400      0.000    143.900    124.800  0.013          236.270

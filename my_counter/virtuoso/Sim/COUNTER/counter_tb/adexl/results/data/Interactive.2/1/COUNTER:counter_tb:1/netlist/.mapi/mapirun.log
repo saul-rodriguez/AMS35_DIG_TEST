@@ -1,0 +1,55 @@
+TOOL:	xrun(64)	24.09-s008: Started on Feb 19, 2026 at 23:08:10 UTC
+xrun
+	-f /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/.mapi/mapi_run.args
+		-64bit
+		-compile
+		-NOCOPYRIGHT
+		-nostdout
+		-nowarn DLNOHV
+		-logfile /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/.mapi/mapirun.log
+		-nowarn DLNOHV
+		-nowarn DLCLAP
+		-v93
+		-allowredefinition
+		-incdir /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/
+		-f /opt/pdk/ams/410/verilog/c35b4/vxl.inc
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIBD_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIBD.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_V5_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_V5.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIB_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBC_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBCV5_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIB.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBV5.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/FILLANT.v
+			-v /local/slg/ams/hk/410/verilog/udp.v
+			+sdf_nocheck_celltype
+		-xmlibdirpath /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/.mapi/
+		-cdslib /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/.mapi/cds.lib
+		-amscompilefile "file:/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/COUNTER/stimulus_counter/verilogams/verilog.vams lib:COUNTER cell:stimulus_counter view:verilogams"
+		/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/.mapi//dummyMapi.vams
+		/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/.mapi//dummyMapi.vhms
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIBD_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIBD.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_V5_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_V5.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIB_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBC_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBCV5_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIB.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBV5.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/FILLANT.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/udp.v" does not exist.
+file: /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/.mapi//dummyMapi.vams
+file: /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/COUNTER/stimulus_counter/verilogams/verilog.vams
+	module COUNTER.stimulus_counter:verilogams
+		errors: 0, warnings: 0
+xmvlog: *W,SPDUSD: Include directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/ given but not used.
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 14
+TOOL:	xrun(64)	24.09-s008: Exiting on Feb 19, 2026 at 23:08:10 UTC  (total: 00:00:00)

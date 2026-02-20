@@ -1,0 +1,54 @@
+    M_tp4 (cki ncki inh_vdd inh_vdd) modp w=1.05u l=0.35u as=8.925e-13 \
+        ad=8.925e-13 ps=2.75u pd=2.75u nrd=0.4761905 nrs=0.4761905 ng=1
+    M_tp8 (net3 net2 inh_vdd inh_vdd) modp w=0.85u l=0.35u as=7.225e-13 \
+        ad=7.225e-13 ps=2.55u pd=2.55u nrd=0.5882353 nrs=0.5882353 ng=1
+    M_tp7 (net2 ncki net0 inh_vdd) modp w=1.15u l=0.35u as=9.775e-13 \
+        ad=9.775e-13 ps=2.85u pd=2.85u nrd=0.4347826 nrs=0.4347826 ng=1
+    M_tp0 (net0 net4 inh_vdd inh_vdd) modp w=1.15u l=0.35u as=9.775e-13 \
+        ad=9.775e-13 ps=2.85u pd=2.85u nrd=0.4347826 nrs=0.4347826 ng=1
+    M_tp9 (net1 cki net2 inh_vdd) modp w=1.15u l=0.35u as=9.775e-13 \
+        ad=9.775e-13 ps=2.85u pd=2.85u nrd=0.4347826 nrs=0.4347826 ng=1
+    M_tp10 (inh_vdd net3 net1 inh_vdd) modp w=0.85u l=0.35u as=7.225e-13 \
+        ad=7.225e-13 ps=2.55u pd=2.55u nrd=0.5882353 nrs=0.5882353 ng=1
+    M_tp3 (inh_vdd CP ncki inh_vdd) modp w=0.925u l=0.35u as=7.8625e-13 \
+        ad=7.8625e-13 ps=2.625u pd=2.625u nrd=0.5405405 nrs=0.5405405 ng=1
+    M_tp6 (net8 ncki net4 inh_vdd) modp w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_tp5 (inh_vdd net0 net8 inh_vdd) modp w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_tp1 (Q net3 inh_vdd inh_vdd) modp w=2.1u l=0.35u as=1.785e-12 \
+        ad=1.785e-12 ps=3.8u pd=3.8u nrd=0.2380952 nrs=0.2380952 ng=1
+    M_tp2 (QN net1 inh_vdd inh_vdd) modp w=2.1u l=0.35u as=1.785e-12 \
+        ad=1.785e-12 ps=3.8u pd=3.8u nrd=0.2380952 nrs=0.2380952 ng=1
+    M_tp12 (net7 cki inh_vdd inh_vdd) modp w=1.1u l=0.35u as=9.35e-13 \
+        ad=9.35e-13 ps=2.8u pd=2.8u nrd=0.4545455 nrs=0.4545455 ng=1
+    M_tp11 (net4 D net7 inh_vdd) modp w=1.1u l=0.35u as=9.35e-13 \
+        ad=9.35e-13 ps=2.8u pd=2.8u nrd=0.4545455 nrs=0.4545455 ng=1
+    M_tn4 (cki ncki inh_gnd inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn9 (net2 cki net0 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn11 (net1 ncki net2 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn10 (net3 net2 inh_gnd inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn12 (inh_gnd net3 net1 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn0 (net0 net4 inh_gnd inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn3 (inh_gnd CP ncki inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn6 (net6 cki net4 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn7 (inh_gnd net0 net6 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn1 (Q net3 inh_gnd inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+    M_tn2 (QN net1 inh_gnd inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+    M_tn5 (net5 ncki inh_gnd inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn8 (net4 D net5 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+ends DFX3
+// End of subcircuit definition.

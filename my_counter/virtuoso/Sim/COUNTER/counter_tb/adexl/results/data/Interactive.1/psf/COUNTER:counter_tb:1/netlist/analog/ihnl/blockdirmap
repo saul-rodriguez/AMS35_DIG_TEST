@@ -1,0 +1,4 @@
+CADENCE IHNL04122
+
+COUNTER counter schematic nil schematic COUNTER counter_tb config 0 cds0
+COUNTER counter_tb schematic nil schematic COUNTER counter_tb config 1 cds1

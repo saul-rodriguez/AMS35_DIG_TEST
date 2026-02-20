@@ -1,0 +1,3 @@
+("COUNTER" "stimulus_counter" "verilogams" "verilogams") "USED"
+("analogLib" "vdc" "spectre" "spectre") "USED"
+("COUNTER" "counter" "functional" "functional") "USED"

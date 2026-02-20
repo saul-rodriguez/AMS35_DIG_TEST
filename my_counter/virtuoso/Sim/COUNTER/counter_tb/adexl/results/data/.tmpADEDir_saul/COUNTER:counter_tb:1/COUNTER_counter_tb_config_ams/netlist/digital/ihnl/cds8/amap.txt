@@ -1,0 +1,5 @@
+netMap,*FILLCAPX4,*inh_gnd_gnd!,*\gnd! 
+netMap,*FILLCAPX4,*inh_vdd_vdd!,*\vdd! 
+netMap,*FILLCAPX4,*vdd!,*cds_globals.\vdd! 
+netMap,*FILLCAPX4,*gnd!,*cds_globals.\gnd! 
+cellMap,*FILLCAPX4,*FILLCAPX4,*CORELIBD,*cmos_sch

@@ -1,0 +1,17 @@
+// Library - COUNTER, Cell - counter_tb, View - schematic
+// LAST TIME SAVED: Feb 19 23:08:03 2026
+// NETLIST TIME: Feb 19 23:08:10 2026
+`timescale 1ns / 1ps 
+
+`worklib COUNTER
+`view schematic
+
+(* cds_ams_schematic *) 
+(* dfII_lib="COUNTER", dfII_cell="counter_tb", dfII_view="schematic", worklib_name="COUNTER", view_name="schematic", last_save_time="Feb 19 23:08:03 2026" *)
+
+module counter_tb ();
+
+// Buses in the design
+
+wire  [7:0]  out;
+

@@ -1,0 +1,15 @@
+cellMap,*BUFX2,*BUFX2,*CORELIBD,*cmos_sch
+netMap,*BUFX2,*vdd!,*vdd!
+netMap,*BUFX2,*gnd!,*0
+instMap,*BUFX2,*M_i_3,*M_i_3
+instMaster,*BUFX2,*M_i_3,*PRIMLIB_pmos4_spectre,*modp
+instMap,*BUFX2,*M_i_1,*M_i_1
+instMaster,*BUFX2,*M_i_1,*PRIMLIB_pmos4_spectre,*modp
+instMap,*BUFX2,*M_i_2,*M_i_2
+instMaster,*BUFX2,*M_i_2,*PRIMLIB_nmos4_spectre,*modn
+instMap,*BUFX2,*M_i_0,*M_i_0
+instMaster,*BUFX2,*M_i_0,*PRIMLIB_nmos4_spectre,*modn
+netMap,*BUFX2,*inh_gnd_gnd!,*inh_gnd
+netMap,*BUFX2,*inh_vdd_vdd!,*inh_vdd
+portMap,*BUFX2,*A,*A
+portMap,*BUFX2,*Q,*Q

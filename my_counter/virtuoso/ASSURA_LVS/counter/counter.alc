@@ -1,0 +1,25 @@
+!<alc> v1 26
+0   25    0 XOR2X1 layout CORELIBD
+0   24    0 XNOR2X2 layout CORELIBD
+0   23    0 NOR2X3 layout CORELIBD
+0   21    0 INVX16 layout CORELIBD
+0   20    0 HAX3 layout CORELIBD
+0   19    0 FILLCELLX4 layout CORELIBD
+0   16    0 FILLCAPX8 layout CORELIBD
+0   15    0 FILLCAPX4 layout CORELIBD
+0   14    0 FILLCAPX2 layout CORELIBD
+0   13    0 FILLCAPX16 layout CORELIBD
+0   12    0 DFX4 layout CORELIBD
+0   11    0 DFX3 layout CORELIBD
+0   10    0 CLKINVX4 layout CORELIBD
+0   22    0 INVX4 layout CORELIBD
+0    9    0 CLKBUFX4 layout CORELIBD
+0    8    0 CLKBUFX32 layout CORELIBD
+0    7    0 CLKBUFX3 layout CORELIBD
+0    6    0 CLKBUFX24 layout CORELIBD
+0    4    0 CLKBUFX16 layout CORELIBD
+0    3    0 CLKBUFX12 layout CORELIBD
+0    2    0 BUFX2 layout CORELIBD
+0    5    0 CLKBUFX2 layout CORELIBD
+0    1    0 AOI22X3 layout CORELIBD
+0   26    0 counter layout COUNTER

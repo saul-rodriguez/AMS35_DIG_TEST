@@ -1,0 +1,4 @@
+designtop="COUNTER.counter_tb:schematic"
+cell="counter" lib="COUNTER" view="functional" 
+cell="vsource" view="analogtext" 
+cell="stimulus_counter" lib="COUNTER" view="verilogams" 

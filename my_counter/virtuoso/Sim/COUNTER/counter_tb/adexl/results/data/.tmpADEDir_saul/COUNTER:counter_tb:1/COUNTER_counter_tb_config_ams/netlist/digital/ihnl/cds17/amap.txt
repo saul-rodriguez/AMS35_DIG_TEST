@@ -1,0 +1,5 @@
+netMap,*DFX3,*inh_gnd_gnd!,*\gnd! 
+netMap,*DFX3,*inh_vdd_vdd!,*\vdd! 
+netMap,*DFX3,*vdd!,*cds_globals.\vdd! 
+netMap,*DFX3,*gnd!,*cds_globals.\gnd! 
+cellMap,*DFX3,*DFX3,*CORELIBD,*cmos_sch

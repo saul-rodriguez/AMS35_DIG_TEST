@@ -1,0 +1,22 @@
+    M_MP4 (mn2 A Q inh_vdd) modp w=1.55u l=0.35u as=1.3175e-12 \
+        ad=1.3175e-12 ps=3.25u pd=3.25u nrd=0.3225806 nrs=0.3225806 ng=1
+    M_MP3 (mn2 x1 inh_vdd inh_vdd) modp w=1.55u l=0.35u as=1.3175e-12 \
+        ad=1.3175e-12 ps=3.25u pd=3.25u nrd=0.3225806 nrs=0.3225806 ng=1
+    M_MP5 (Q B mn2 inh_vdd) modp w=1.55u l=0.35u as=1.3175e-12 \
+        ad=1.3175e-12 ps=3.25u pd=3.25u nrd=0.3225806 nrs=0.3225806 ng=1
+    M_MP2 (dn6 B x1 inh_vdd) modp w=0.775u l=0.35u as=6.5875e-13 \
+        ad=6.5875e-13 ps=2.475u pd=2.475u nrd=0.6451613 nrs=0.6451613 ng=1
+    M_MP1 (inh_vdd A dn6 inh_vdd) modp w=0.775u l=0.35u as=6.5875e-13 \
+        ad=6.5875e-13 ps=2.475u pd=2.475u nrd=0.6451613 nrs=0.6451613 ng=1
+    M_MN5 (inh_gnd A dn12 inh_gnd) modn w=0.875u l=0.35u as=7.4375e-13 \
+        ad=7.4375e-13 ps=2.575u pd=2.575u nrd=0.5714286 nrs=0.5714286 ng=1
+    M_MN1 (inh_gnd A x1 inh_gnd) modn w=0.4u l=0.35u as=3.4e-13 ad=3.4e-13 \
+        ps=2.1u pd=2.1u nrd=1.25 nrs=1.25 ng=1
+    M_MN3 (Q x1 inh_gnd inh_gnd) modn w=0.8u l=0.35u as=6.8e-13 ad=6.8e-13 \
+        ps=2.5u pd=2.5u nrd=0.625 nrs=0.625 ng=1
+    M_MN2 (x1 B inh_gnd inh_gnd) modn w=0.4u l=0.35u as=3.4e-13 ad=3.4e-13 \
+        ps=2.1u pd=2.1u nrd=1.25 nrs=1.25 ng=1
+    M_MN4 (dn12 B Q inh_gnd) modn w=0.875u l=0.35u as=7.4375e-13 \
+        ad=7.4375e-13 ps=2.575u pd=2.575u nrd=0.5714286 nrs=0.5714286 ng=1
+ends XOR2X1
+// End of subcircuit definition.

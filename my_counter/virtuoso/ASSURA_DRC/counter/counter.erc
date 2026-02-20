@@ -1,0 +1,20 @@
+
+***** Begin Label Report *****
+
+ Label in cell 'counter layout COUNTER':
+  info: Assign pin label "vdd!" at (5.600, 110.550) to layer `net_met2'.
+  info: Assign pin label "gnd!" at (11.100, 106.400) to layer `net_met2'.
+  info: Assign pin label "out<7>" at (45.500, 0.250) to layer `net_met1'.
+  info: Assign pin label "out<6>" at (53.900, 0.250) to layer `net_met1'.
+  info: Assign pin label "out<5>" at (62.300, 0.250) to layer `net_met1'.
+  info: Assign pin label "out<4>" at (70.700, 0.250) to layer `net_met1'.
+  info: Assign pin label "out<3>" at (79.100, 0.250) to layer `net_met1'.
+  info: Assign pin label "out<2>" at (87.500, 0.250) to layer `net_met1'.
+  info: Assign pin label "out<1>" at (95.900, 0.250) to layer `net_met1'.
+  info: Assign pin label "out<0>" at (104.300, 0.250) to layer `net_met1'.
+  info: Assign pin label "clk" at (65.100, 124.550) to layer `net_met1'.
+  info: Assign pin label "enable" at (72.100, 124.550) to layer `net_met1'.
+  info: Assign pin label "reset" at (79.100, 124.550) to layer `net_met1'.
+
+***** End of Label Report *****
+

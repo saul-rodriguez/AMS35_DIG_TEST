@@ -1,0 +1,19 @@
+    M_i_1_0 (Q A inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_1 (inh_vdd A Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_2 (Q A inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_3 (inh_vdd A Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_0_2 (Q A inh_gnd inh_gnd) modn w=2.125u l=0.35u as=1.80625e-12 \
+        ad=1.80625e-12 ps=3.825u pd=3.825u nrd=0.2352941 nrs=0.2352941 \
+        ng=1
+    M_i_0_1 (inh_gnd A Q inh_gnd) modn w=2.125u l=0.35u as=1.80625e-12 \
+        ad=1.80625e-12 ps=3.825u pd=3.825u nrd=0.2352941 nrs=0.2352941 \
+        ng=1
+    M_i_0_0 (Q A inh_gnd inh_gnd) modn w=2.125u l=0.35u as=1.80625e-12 \
+        ad=1.80625e-12 ps=3.825u pd=3.825u nrd=0.2352941 nrs=0.2352941 \
+        ng=1
+ends INVX16
+// End of subcircuit definition.

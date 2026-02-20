@@ -1,0 +1,21 @@
+xmvlog(64): 24.09-s008: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xmvlog(64)	24.09-s008: Started on Feb 19, 2026 at 23:07:56 UTC
+xmvlog
+    -use5x
+    -SPECIFICUNIT stimulus_counter
+    -zparse /tmp/vamsZparek7241
+    -NOWARN DLNOHV
+    -work COUNTER
+    -view verilogams
+    -nostdout
+    -logfile /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/.cadence/dfII/TextSupport/Logs/Parser/verilogams/COUNTER/verilogams/compile0.log
+    -messages
+    -ams
+    -cdslib /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/cds.lib
+    /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/COUNTER/stimulus_counter/verilogams/verilog.vams
+
+file: /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/COUNTER/stimulus_counter/verilogams/verilog.vams
+	module COUNTER.stimulus_counter:verilogams
+		errors: 0, warnings: 0
+	 writing out DPL output:
+TOOL:	xmvlog(64)	24.09-s008: Exiting on Feb 19, 2026 at 23:07:56 UTC  (total: 00:00:00)

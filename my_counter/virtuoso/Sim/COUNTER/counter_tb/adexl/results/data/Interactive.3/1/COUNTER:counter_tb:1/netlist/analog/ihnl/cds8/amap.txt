@@ -1,0 +1,9 @@
+cellMap,*FILLCAPX4,*FILLCAPX4,*CORELIBD,*cmos_sch
+netMap,*FILLCAPX4,*vdd!,*vdd!
+netMap,*FILLCAPX4,*gnd!,*0
+instMap,*FILLCAPX4,*MP0,*MP0
+instMaster,*FILLCAPX4,*MP0,*PRIMLIB_pmos4_spectre,*modp
+instMap,*FILLCAPX4,*MN0,*MN0
+instMaster,*FILLCAPX4,*MN0,*PRIMLIB_nmos4_spectre,*modn
+netMap,*FILLCAPX4,*inh_gnd_gnd!,*inh_gnd
+netMap,*FILLCAPX4,*inh_vdd_vdd!,*inh_vdd

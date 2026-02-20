@@ -1,0 +1,6 @@
+    M_i_1 (Q A inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_0 (Q A inh_gnd inh_gnd) modn w=1.6u l=0.35u as=1.36e-12 \
+        ad=1.36e-12 ps=3.3u pd=3.3u nrd=0.3125 nrs=0.3125 ng=1
+ends INVX4
+// End of subcircuit definition.

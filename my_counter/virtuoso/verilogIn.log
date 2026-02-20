@@ -1,0 +1,58 @@
+@(#)$CDS: ihdl version 6.1.8-64b 09/03/2024 18:58 (sjfhw317) $  Thu Feb 19 21:06:29 2026
+
+INFO (VERILOGIN-589): Using xmvlog binary for compilation.
+WARNING (VERILOGIN-550): Cell view properties on symbol counter in library COUNTER do not match the properties in
+the HDL module description.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module CLKBUFX12. Therefore using library
+CORELIBD, cell CLKBUFX12, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module CLKBUFX2. Therefore using library
+CORELIBD, cell CLKBUFX2, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module CLKBUFX4. Therefore using library
+CORELIBD, cell CLKBUFX4, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module CLKBUFX24. Therefore using library
+CORELIBD, cell CLKBUFX24, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module CLKBUFX32. Therefore using library
+CORELIBD, cell CLKBUFX32, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module CLKBUFX3. Therefore using library
+CORELIBD, cell CLKBUFX3, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module BUFX2. Therefore using library
+CORELIBD, cell BUFX2, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module CLKBUFX16. Therefore using library
+CORELIBD, cell CLKBUFX16, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module INVX16. Therefore using library
+CORELIBD, cell INVX16, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module INVX4. Therefore using library
+CORELIBD, cell INVX4, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module DFX4. Therefore using library
+CORELIBD, cell DFX4, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module NOR2X3. Therefore using library
+CORELIBD, cell NOR2X3, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module AOI22X3. Therefore using library
+CORELIBD, cell AOI22X3, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module XOR2X1. Therefore using library
+CORELIBD, cell XOR2X1, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module HAX3. Therefore using library
+CORELIBD, cell HAX3, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module DFX3. Therefore using library
+CORELIBD, cell DFX3, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module XNOR2X2. Therefore using library
+CORELIBD, cell XNOR2X2, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module CLKINVX4. Therefore using library
+CORELIBD, cell CLKINVX4, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module FILLCAPX2. Therefore using library
+CORELIBD, cell FILLCAPX2, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module FILLCAPX4. Therefore using library
+CORELIBD, cell FILLCAPX4, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module FILLCAPX8. Therefore using library
+CORELIBD, cell FILLCAPX8, and view symbol as the symbol.
+INFO (VERILOGIN-126): Unable to find the Verilog definition for module FILLCAPX16. Therefore using library
+CORELIBD, cell FILLCAPX16, and view symbol as the symbol.
+INFO (VERILOGIN-575): Symbol 'counter' was not imported because it already exists in library 'COUNTER'.
+To overwrite the symbol, select an appropriate option from the Overwrite Symbol
+Views drop-down list and try again.
+Warning: Port order mismatch between views "schematic" and "symbol" of "COUNTER counter".
+Expecting to find "out<7:0>" in place of name "reset" in the "portOrder" property for view "schematic". Update the "portOrder" property using the Edit Property Pin Order command in the schematic or symbol editor.
+Warning: Port order mismatch between views "schematic" and "functional" of "COUNTER counter".
+Expecting to find "out<7:0>" in place of name "reset" in the "portOrder" property for view "schematic". Update the "portOrder" property using the Edit Property Pin Order command in the schematic or symbol editor.
+INFO (VERILOGIN-372): Checked-in schematic counter.
+INFO (VERILOGIN-206): End of Logfile.

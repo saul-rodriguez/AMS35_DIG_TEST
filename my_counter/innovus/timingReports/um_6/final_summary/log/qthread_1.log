@@ -1,0 +1,11 @@
+**INFO: Starting Blocking QThread with 4 CPU
+   ____________________________________________________________________
+__/ message from Blocking QThread
+Multi-CPU acceleration using 4 CPU(s).
+*** QThread MetricCollect [begin] (optDesign #6) : mem = 0.9M
+Multithreaded Timing Analysis is initialized with 4 threads
+
+Ending "set_metric_additional_insts" (total cpu=0:00:00.1, real=0:00:00.0, peak res=3848.8M, current mem=3145.5M)
+Ending "set_metric_inst_count_area" (total cpu=0:00:00.1, real=0:00:00.0, peak res=3212.9M, current mem=3152.5M)
+*** QThread MetricCollect [finish] (optDesign #6) : cpu/real = 0:00:00.3/0:00:00.3 (1.0), mem = 0.9M
+_______________________________________________________________________

@@ -1,0 +1,157 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.15-s106_1, built Wed Jul 16 17:15:29 PDT 2025
+Options:	
+Date:		Thu Feb 19 10:52:58 2026
+Host:		edatools (x86_64 w/Linux 6.17.0-14-generic) (8cores*16cpus*11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz 16384KB)
+OS:		Rocky Linux 8.10 (Green Obsidian)
+
+License:
+		[10:52:58.019882] Configured Lic search path (23.02-s006): 3000@lic08.ug.kth.se:29000@lic06.ug.kth.se
+
+		invs	Innovus Implementation System	23.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (128 mbytes). Set global soft_stack_size_limit to change the value.
+Info: Process UID = 161662 / 8fbb5b9a-462a-4ab9-80b3-47b8b747ee3b / aLm4R0cXSg
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> win
+<CMD> setOaxMode -compressLevel 0
+<CMD> setOaxMode -allowBitConnection true
+<CMD> setOaxMode -allowTechUpdate false
+<CMD> setOaxMode -updateMode true
+<CMD> setDesignMode -process 250
+##  Process: 250           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 250nm process node: total_c_th=5, relative_c_th=0.03 and coupling_c_th=3.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	For postRoute effortLevel low extraction, the coupling_c_th value will be used only when the -capFilterMode parameter of the setExtractRCMode command is set to relAndCoup or relOrCoup. Default value of -capFilterMode parameter in postRoute extraction effortLevel low is relOnly.
+	The accuracy mode for postRoute effortLevel low extraction will be set to 'standard'.
+	Default value for EffortLevel(-effortLevel option of the setExtractRCMode) in postRoute extraction mode is 'low'.
+<CMD> setViaGenMode -symmetrical_via_only true
+<CMD> set_table_style -no_frame_fix_width
+<CMD> set_global timing_report_enable_auto_column_width true
+<CMD> setMultiCpuUsage -localCpu 4
+<CMD> set init_gnd_net gnd!
+<CMD> set init_verilog ../src/counter.v
+<CMD> set init_mmmc_file AMS_C35.view
+<CMD> set init_oa_ref_lib {TECH_C35B4 CORELIBD COUNTER}
+<CMD> set init_pwr_net vdd!
+<CMD> init_design
+#% Begin Load MMMC data ... (date=02/19 10:54:34, mem=1803.5M)
+#% End Load MMMC data ... (date=02/19 10:54:34, total cpu=0:00:00.0, real=0:00:00.0, peak res=1804.8M, current mem=1804.8M)
+min_rc max_rc typ_rc
+Reading tech data from OA library 'TECH_C35B4' ...
+FE units: 0.001 microns/dbu, OA units: 0.001 microns/dbu, Conversion factor: 1
+**WARN: (IMPOAX-1645):	'minWidth' constraint is not supported on layer 'POLY1'. This constraint will be ignored by tool.
+**WARN: (IMPOAX-1645):	'minSpacing' constraint is not supported on layer 'POLY1'. This constraint will be ignored by tool.
+**WARN: (IMPOAX-1645):	'minWidth' constraint is not supported on layer 'POLY2'. This constraint will be ignored by tool.
+**WARN: (IMPOAX-1645):	'minSpacing' constraint is not supported on layer 'POLY2'. This constraint will be ignored by tool.
+Set DBUPerIGU to M2 pitch 1400.
+LEFDefaultRouteSpec(LDRS) is read from rule 'LEFDefaultRouteSpec' and library 'TECH_C35B4'. Only default vias, routing layers, pitch, routing width, routing direction, layer offset, wire extension constraints are read from it and rest of rules are read from foundry constraint group.
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Reading OA reference library 'CORELIBD' ...
+**WARN: (IMPOAX-1818):	Technology data of reflib 'TECH_C35B3' is different from technology data of 'TECH_C35B4'. This is not recommended and may cause certain NDRs/Sites/Via not read properly in tool.
+**WARN: (IMPOAX-738):	Non-Default Rule 'VSRDefaultSetup' has already been defined in Innovus. Its contents will be skipped.
+**WARN: (IMPOAX-8097):	Cell sub-class for ENDCAP cell 'FILLCAPX4' is either not defined or not correctly defined. Cell Type for 'FILLCAPX4' is being re-set to 'CORE' type.
+**WARN: (IMPOAX-8097):	Cell sub-class for ENDCAP cell 'FILLCELLX1' is either not defined or not correctly defined. Cell Type for 'FILLCELLX1' is being re-set to 'CORE' type.
+**WARN: (IMPOAX-8097):	Cell sub-class for ENDCAP cell 'FILLCAPX16' is either not defined or not correctly defined. Cell Type for 'FILLCAPX16' is being re-set to 'CORE' type.
+**WARN: (IMPOAX-8097):	Cell sub-class for ENDCAP cell 'FILLCELLX4' is either not defined or not correctly defined. Cell Type for 'FILLCELLX4' is being re-set to 'CORE' type.
+**WARN: (IMPOAX-8097):	Cell sub-class for ENDCAP cell 'FILLCELLX32' is either not defined or not correctly defined. Cell Type for 'FILLCELLX32' is being re-set to 'CORE' type.
+**WARN: (IMPOAX-8097):	Cell sub-class for ENDCAP cell 'FILLCAPX8' is either not defined or not correctly defined. Cell Type for 'FILLCAPX8' is being re-set to 'CORE' type.
+**WARN: (IMPOAX-8097):	Cell sub-class for ENDCAP cell 'FILLCAPX2' is either not defined or not correctly defined. Cell Type for 'FILLCAPX2' is being re-set to 'CORE' type.
+**WARN: (IMPOAX-8097):	Cell sub-class for ENDCAP cell 'FILLCELLX16' is either not defined or not correctly defined. Cell Type for 'FILLCELLX16' is being re-set to 'CORE' type.
+**WARN: (IMPOAX-8097):	Cell sub-class for ENDCAP cell 'FILLCAPX32' is either not defined or not correctly defined. Cell Type for 'FILLCAPX32' is being re-set to 'CORE' type.
+**WARN: (IMPOAX-8097):	Cell sub-class for ENDCAP cell 'FILLCELLX2' is either not defined or not correctly defined. Cell Type for 'FILLCELLX2' is being re-set to 'CORE' type.
+**WARN: (IMPOAX-8097):	Cell sub-class for ENDCAP cell 'FILLCELLX8' is either not defined or not correctly defined. Cell Type for 'FILLCELLX8' is being re-set to 'CORE' type.
+Reading OA reference library 'COUNTER' ...
+Loading view definition file from AMS_C35.view
+Starting library reading in 'Multi-threaded flow' (with '4' threads)
+Reading slow_liberty timing library /opt/pdk/ams/410/liberty/c35_3.3V/c35_CORELIBD_WC.lib.
+**WARN: (TECHLIB-1177):	'index_1' defined in 'lu_table_template' group should have at least '2' float values. This may lead to undesirable analysis results. (File /opt/pdk/ams/410/liberty/c35_3.3V/c35_CORELIBD_WC.lib, Line 162)
+Read 453 cells in library c35_CORELIBD_WC.
+Library reading multithread flow ended.
+Starting library reading in 'Multi-threaded flow' (with '4' threads)
+Reading fast_liberty timing library /opt/pdk/ams/410/liberty/c35_3.3V/c35_CORELIBD_BC.lib.
+**WARN: (TECHLIB-1177):	'index_1' defined in 'lu_table_template' group should have at least '2' float values. This may lead to undesirable analysis results. (File /opt/pdk/ams/410/liberty/c35_3.3V/c35_CORELIBD_BC.lib, Line 162)
+Read 453 cells in library c35_CORELIBD_BC.
+Library reading multithread flow ended.
+*** End library_loading (cpu=0.05min, real=0.02min, mem=327.5M, fe_cpu=0.46min, fe_real=1.62min, fe_mem=2113.0M) ***
+#% Begin Load netlist data ... (date=02/19 10:54:35, mem=1854.2M)
+*** Begin netlist parsing (mem=2113.0M) ***
+**WARN: (IMPVL-159):	Pin '\gnd! ' of cell 'TIEHIGH' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\vdd! ' of cell 'TIEHIGH' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\gnd! ' of cell 'TIELOW' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\vdd! ' of cell 'TIELOW' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\vdd! ' of cell 'TIEUP' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\gnd! ' of cell 'TIEUP' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\vdd! ' of cell 'TIEDOWN' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\gnd! ' of cell 'TIEDOWN' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\vdd! ' of cell 'TIE1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\gnd! ' of cell 'TIE1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\gnd! ' of cell 'TIE0' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\vdd! ' of cell 'TIE0' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\vdd! ' of cell 'XOR4X8' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\gnd! ' of cell 'XOR4X8' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\vdd! ' of cell 'XOR4X6' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\gnd! ' of cell 'XOR4X6' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\vdd! ' of cell 'XOR4X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\gnd! ' of cell 'XOR4X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\vdd! ' of cell 'XOR4X3' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin '\gnd! ' of cell 'XOR4X3' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+Created 453 new cells from 2 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+**ERROR: (IMPVL-209):	In Verilog file '../src/counter.v', check line 18 near the text @ for the issue: 'syntax error'.  Update the text accordingly.
+Type 'man IMPVL-209' for more detail.
+Verilog file '../src/counter.v' has errors!  See above.
+
+*** Memory Usage v#1 (Current mem = 2113.000M, initial mem = 848.402M) ***
+#% End Load netlist data ... (date=02/19 10:54:35, total cpu=0:00:00.0, real=0:00:00.0, peak res=1890.4M, current mem=1890.4M)
+**ERROR: (IMPVL-902):	Failed to read netlist ../src/counter.v. See previous error messages for details.  Resolve the issues and reload the design.
+
+--------------------------------------------------------------------------------
+Exiting Innovus on Thu Feb 19 10:58:27 2026
+  Total CPU time:     0:00:56
+  Total real time:    0:05:31
+  Peak memory (main): 1894.96MB
+
+
+*** Memory Usage v#1 (Current mem = 2113.000M, initial mem = 848.402M) ***
+*** Message Summary: 925 warning(s), 2 error(s)
+
+--- Ending "Innovus" (totcpu=0:00:56.7, real=0:05:29, mem=2113.0M) ---

@@ -1,0 +1,6 @@
+
+// Library name: COUNTER
+// Cell name: counter
+// View name: schematic
+// Inherited view list: schematic
+subckt counter

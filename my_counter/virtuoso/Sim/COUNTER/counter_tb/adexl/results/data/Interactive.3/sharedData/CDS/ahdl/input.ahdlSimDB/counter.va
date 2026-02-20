@@ -1,0 +1,299 @@
+`include "constants.vams"
+
+nature Power
+  access = Pwr;
+  units = "W";
+  abstol = 1e-09;
+endnature
+
+
+nature Position
+  access = Pos;
+  units = "m";
+  abstol = 1e-06;
+  ddt_nature = Velocity;
+endnature
+
+
+nature Angular_Acceleration
+  access = Alpha;
+  units = "rads/s^2";
+  abstol = 1e-06;
+  idt_nature = Angular_Velocity;
+endnature
+
+
+nature Temperature
+  access = Temp;
+  units = "C";
+  abstol = 0.0001;
+endnature
+
+
+nature Velocity
+  access = Vel;
+  units = "m/s";
+  abstol = 1e-06;
+  idt_nature = Position;
+  ddt_nature = Acceleration;
+endnature
+
+
+nature Acceleration
+  access = Acc;
+  units = "m/s^2";
+  abstol = 1e-06;
+  idt_nature = Velocity;
+  ddt_nature = Impulse;
+endnature
+
+
+nature Flux
+  access = Phi;
+  units = "Wb";
+  abstol = 1e-09;
+  ddt_nature = Voltage;
+endnature
+
+
+nature Charge
+  access = Q;
+  units = "coul";
+  abstol = 1e-14;
+  ddt_nature = Current;
+endnature
+
+
+nature Impulse
+  access = Imp;
+  units = "m/s^3";
+  abstol = 1e-06;
+  idt_nature = Acceleration;
+endnature
+
+
+nature Voltage
+  access = V;
+  units = "V";
+  abstol = 1e-06;
+  idt_nature = Flux;
+endnature
+
+
+nature Angular_Force
+  access = Tau;
+  units = "N*m";
+  abstol = 1e-06;
+endnature
+
+
+nature Magneto_Motive_Force
+  access = MMF;
+  units = "A*turn";
+  abstol = 1e-12;
+endnature
+
+
+nature Force
+  access = F;
+  units = "N";
+  abstol = 1e-06;
+endnature
+
+
+nature Angular_Velocity
+  access = Omega;
+  units = "rads/s";
+  abstol = 1e-06;
+  idt_nature = Angle;
+  ddt_nature = Angular_Acceleration;
+endnature
+
+
+nature Current
+  access = I;
+  units = "A";
+  abstol = 1e-12;
+  idt_nature = Charge;
+endnature
+
+
+nature Angle
+  access = Theta;
+  units = "rads";
+  abstol = 1e-06;
+  ddt_nature = Angular_Velocity;
+endnature
+
+
+discipline kinematic_v
+  domain continuous;
+  potential Velocity;
+  flow Force;
+enddiscipline
+
+
+discipline rotational_omega
+  domain continuous;
+  potential Angular_Velocity;
+  flow Angular_Force;
+enddiscipline
+
+
+discipline electrical
+  domain continuous;
+  potential Voltage;
+  flow Current;
+enddiscipline
+
+
+discipline rotational
+  domain continuous;
+  potential Angle;
+  flow Angular_Force;
+enddiscipline
+
+
+discipline kinematic
+  domain continuous;
+  potential Position;
+  flow Force;
+enddiscipline
+
+
+discipline voltage
+  domain continuous;
+  potential Voltage;
+enddiscipline
+
+
+discipline magnetic
+  domain continuous;
+  potential Magneto_Motive_Force;
+  flow Flux;
+enddiscipline
+
+
+discipline thermal
+  domain continuous;
+  potential Temperature;
+  flow Power;
+enddiscipline
+
+
+discipline current
+  domain continuous;
+  potential Current;
+enddiscipline
+
+(* vams_to_va="/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/netlist.vams" *)
+
+module counter;
+ //L=25
+//L=25
+//L=25
+//L=26
+//L=27
+//L=28
+//L=29
+//L=30
+//L=31
+//L=32
+//L=33
+//L=34
+//L=35
+//L=36
+//L=37
+//L=38
+//L=39
+//L=40
+//L=41
+//L=42
+//L=43
+//L=44
+//L=45
+//L=46
+//L=47
+//L=48
+//L=49
+//L=50
+//L=51
+//L=52
+//L=53
+//L=54
+//L=55
+//L=56
+//L=57
+//L=58
+//L=59
+//L=60
+//L=61
+//L=62
+//L=63
+//L=64
+//L=65
+//L=66
+//L=67
+//L=68
+//L=69
+//L=70
+//L=71
+//L=72
+//L=73
+//L=74
+//L=75
+//L=76
+//L=77
+//L=78
+//L=79
+//L=80
+//L=81
+//L=82
+//L=83
+//L=84
+//L=85
+//L=86
+//L=87
+//L=88
+//L=89
+//L=90
+//L=91
+//L=92
+//L=93
+//L=94
+//L=95
+//L=96
+//L=97
+//L=98
+//L=99
+//L=100
+//L=101
+//L=102
+//L=103
+//L=104
+//L=105
+//L=106
+//L=107
+//L=108
+//L=109
+//L=110
+//L=111
+//L=112
+//L=113
+//L=114
+//L=115
+//L=116
+//L=117
+//L=118
+//L=119
+//L=120
+//L=121
+//L=122
+//L=123
+//L=124
+//L=125
+//L=126
+//L=127
+//L=128
+
+endmodule

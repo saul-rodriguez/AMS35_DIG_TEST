@@ -1,0 +1,6 @@
+SOFTINCLUDE /opt/tools/cadence/installs/XCELIUM2409/tools/inca/files/IEEE_vhdlams/cds.lib
+include ../../cds.lib
+define COUNTER ../COUNTER
+define CORELIBD ../CORELIBD
+define worklib ../worklib
+define vhdlspice_skeletons ../vhdlspice_skeletons

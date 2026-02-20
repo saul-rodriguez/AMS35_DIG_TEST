@@ -1,0 +1,21 @@
+UltraSimEVcdFile ""
+UltraSimEVcdInfo ""
+UltraSimVcdFile ""
+UltraSimVcdInfo ""
+UltraSimVectorFile nil
+allDefinitionFiles ((t "/opt/pdk/ams/410/spectre/c35/soac/soac.scs"))
+allDspfFiles nil
+allEVcdFiles nil
+allIncludedPaths nil
+allPspiceFiles nil
+allSpefFiles nil
+allStimulusFiles nil
+allUltraSimVectorFile nil
+allVcdFiles nil
+definitionFiles ("/opt/pdk/ams/410/spectre/c35/soac/soac.scs")
+dspfFile nil
+dspfFilesFromModelIncludes nil
+includePath ""
+pspiceFile nil
+spefFile nil
+stimulusFile nil

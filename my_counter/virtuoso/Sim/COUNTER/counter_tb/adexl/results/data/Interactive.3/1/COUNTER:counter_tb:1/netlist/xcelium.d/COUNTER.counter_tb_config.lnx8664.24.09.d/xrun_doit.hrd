@@ -1,0 +1,10 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-AMSBIND
+-AMSCOMPILEFILE
+"file:/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/COUNTER/stimulus_counter/verilogams/verilog.vams lib:COUNTER cell:stimulus_counter view:verilogams"
+-makelib
+CORELIBD
+-endlib

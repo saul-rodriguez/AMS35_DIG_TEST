@@ -1,0 +1,4 @@
+"I1" ((("COUNTER" "stimulus_counter" "verilogams" "verilogams") ("COUNTER" "counter_tb" "schematic" "schematic")))
+"V0" ((("analogLib" "vdc" "spectre" "spectre") ("COUNTER" "counter_tb" "schematic" "schematic")))
+"I0" ((("COUNTER" "counter" "functional" "functional") ("COUNTER" "counter_tb" "schematic" "schematic")))
+"V1" ((("analogLib" "vdc" "spectre" "spectre") ("COUNTER" "counter_tb" "schematic" "schematic")))

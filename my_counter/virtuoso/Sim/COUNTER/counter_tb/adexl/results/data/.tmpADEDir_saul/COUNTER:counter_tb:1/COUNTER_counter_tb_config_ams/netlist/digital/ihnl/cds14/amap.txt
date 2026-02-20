@@ -1,0 +1,5 @@
+netMap,*XNOR2X2,*inh_gnd_gnd!,*\gnd! 
+netMap,*XNOR2X2,*inh_vdd_vdd!,*\vdd! 
+netMap,*XNOR2X2,*vdd!,*cds_globals.\vdd! 
+netMap,*XNOR2X2,*gnd!,*cds_globals.\gnd! 
+cellMap,*XNOR2X2,*XNOR2X2,*CORELIBD,*cmos_sch

@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Design Netlist Generated on: Feb 19 23:08:10 2026
+// Design library name: COUNTER
+// Design cell name: counter_tb
+// Design view name: config
+simulator lang=spectre binding=vlog  
+global 0

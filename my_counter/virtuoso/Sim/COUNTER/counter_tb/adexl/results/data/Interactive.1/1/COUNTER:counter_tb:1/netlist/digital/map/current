@@ -1,0 +1,32 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "counter_tb"
+  repList "verilogams veriloga behavioral functional module schematic spectre symbol"
+  stopList "symbol spectre"
+  globalList "gnd!"
+  hierDelim "."
+  globalHierPrefix "cds_globals."
+  prefixHierarchyWithCV "YES"
+  netlistDir "/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.1/1/COUNTER:counter_tb:1/netlist/digital"
+  busRef   "ORDERED"
+  netType   "BUS"
+  leftStr  "["
+  rangeStr  ":"
+  rightStr  "]"
+  slashCheck   "t"
+ )
+( defbus
+( "out" 7 0  "out" 7 0  )
+ )
+( net
+( "gnd!" "cds_globals.\\gnd! " )
+ )
+( model
+( "COUNTER/counter_tb/schematic" "counter_tb" )
+( "COUNTER/counter/schematic" "counter" )
+ )
+( "temperature" "cds_globals.\\temperature " )
+( "counter_tb" "ihnl/cds1/map" )
+( "counter" "ihnl/cds0/map" )
+ )

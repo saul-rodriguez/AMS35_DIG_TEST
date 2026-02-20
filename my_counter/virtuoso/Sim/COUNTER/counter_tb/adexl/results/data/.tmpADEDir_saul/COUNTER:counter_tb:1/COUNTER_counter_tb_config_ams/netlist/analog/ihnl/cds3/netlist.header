@@ -1,0 +1,6 @@
+
+// Library name: CORELIBD
+// Cell name: CLKBUFX3
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt CLKBUFX3

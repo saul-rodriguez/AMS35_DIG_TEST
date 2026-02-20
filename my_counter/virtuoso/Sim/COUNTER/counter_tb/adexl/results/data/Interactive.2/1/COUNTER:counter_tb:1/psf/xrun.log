@@ -1,0 +1,618 @@
+xrun(64): 24.09-s008: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s008: Started on Feb 19, 2026 at 23:08:17 UTC
+xrun
+	-f xrunArgs
+		-UNBUFFERED
+		-cdslib ./cds.lib
+		-errormax 50
+		-status
+		-nowarn DLNOHV
+		-nowarn DLCLAP
+		-v93
+		-incdir /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/
+		-ade
+		-timescale 1ns/1ns
+		-vtimescale 1ns/1ns
+		-discipline logic
+		-dresolution
+		-delay_mode None
+		-novitalaccl
+		-access r
+		-noparamerr
+		-amspartinfo ../psf/partition.info
+		-rnm_partinfo
+		-modelincdir /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/
+		./spiceModels.scs
+		./amsControlSpectre.scs
+		-input ./probe.tcl
+		-run
+		-exit
+		-xmsimargs "+amsrawdir ../psf"
+		-spectre_args "-ahdllibdir /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/sharedData/CDS/ahdl/input.ahdlSimDB"
+		-spectre_args +logstatus
+		-simcompatible_ams spectre
+		-name COUNTER.counter_tb:config
+		-amsconnrules ConnRules_3V_full_fast
+		+define+CDS_SELECT_CRS
+		+define+CONNRULES_3V_FULL_FAST
+		-f /opt/pdk/ams/410/verilog/c35b4/vxl.inc
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIBD_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIBD.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_V5_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_V5.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIB_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBC_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBCV5_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIB.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBV5.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/FILLANT.v
+			-v /local/slg/ams/hk/410/verilog/udp.v
+			+sdf_nocheck_celltype
+		-allowredefinition
+		-amsbind
+		-top COUNTER.counter_tb:schematic
+		-top cds_globals
+		./netlist.vams
+		-f ./textInputs
+			-amscompilefile "file:/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/COUNTER/stimulus_counter/verilogams/verilog.vams lib:COUNTER cell:stimulus_counter view:verilogams"
+		-v /home/saul/projects/AMS35_DIG_TEST/my_counter/src/c35_CORELIBD.v
+		-v /home/saul/projects/AMS35_DIG_TEST/my_counter/src/udp.v
+		./cds_globals.vams
+		-l ../psf/xrun.log
+		-spectre_args +aps
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIBD_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIBD.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_V5_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_V5.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIB_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBC_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBCV5_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIB.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBV5.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/FILLANT.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/udp.v" does not exist.
+file: ./netlist.vams
+	module COUNTER.counter:schematic
+		errors: 0, warnings: 0
+	module COUNTER.counter_tb:schematic
+		errors: 0, warnings: 0
+file: ./cds_globals.vams
+	module worklib.cds_globals:vams
+		errors: 0, warnings: 0
+file: /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/COUNTER/stimulus_counter/verilogams/verilog.vams
+	module COUNTER.stimulus_counter:verilogams
+		errors: 0, warnings: 0
+file: /home/saul/projects/AMS35_DIG_TEST/my_counter/src/c35_CORELIBD.v
+	module c35_CORELIBD.AOI22X3:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.BUFX2:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.CLKBUFX2:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.CLKBUFX3:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.CLKBUFX4:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.CLKBUFX12:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.CLKBUFX16:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.CLKBUFX24:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.CLKBUFX32:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.CLKINVX4:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.DFX3:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.DFX4:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.HAX3:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.INVX4:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.INVX16:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.NOR2X3:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.XNOR2X2:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.XOR2X1:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.FILLCAPX8:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.FILLCAPX4:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.FILLCAPX2:v
+		errors: 0, warnings: 0
+	module c35_CORELIBD.FILLCAPX16:v
+		errors: 0, warnings: 0
+file: /home/saul/projects/AMS35_DIG_TEST/my_counter/src/c35_CORELIBD.v
+	primitive c35_CORELIBD.seq_DFX3:v
+		errors: 0, warnings: 0
+	primitive c35_CORELIBD.seq_DFX4:v
+		errors: 0, warnings: 0
+xmvlog: *W,LIBNOU: Library "/home/saul/projects/AMS35_DIG_TEST/my_counter/src/udp.v" given but not used.
+xmvlog: *W,SPDUSD: Include directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/ given but not used.
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 15
+xmvlog: Memory Usage - Current physical: 23.7M, Current virtual: 62.2M, Peak physical: 23.7M
+xmvlog: CPU Usage - 0.0s system + 0.0s user = 0.1s total (0.1s, 71.9% cpu)
+AMSD Universal Connect Module UCM is enabled.
+		Caching library 'COUNTER' ....... Done
+		Caching library 'c35_CORELIBD' ....... Done
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+xmelab: *N,MSFLON: Xcelium will initiate mixed signal elaboration, Reason: .amsbind.scs.
+	Top level design units:
+		counter_tb
+		cds_globals
+	Discipline resolution Pass...
+	Reading SDF file from location "/home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf"
+	Writing compiled SDF file to "design_slow.sdf.X".
+xmsdfc: Memory Usage - Current physical: 12.8M, Current virtual: 43.8M, Peak physical: 12.8M
+xmsdfc: CPU Usage - 0.0s system + 0.0s user = 0.0s total (0.0s, 100.0% cpu)
+	Annotating SDF timing data:
+		Compiled SDF file:     design_slow.sdf.X
+		Log file:              sdf.log
+		Backannotation scope:  counter_tb.I0
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+	Annotation completed successfully...
+	SDF statistics: 
+		 No. of Pathdelays = 225     	 No. of Disabled Pathdelays = 0        Annotated = 100.00% (225/225) 
+		 No. of Tchecks    = 32      	 No. of Disabled Tchecks    = 0        Annotated = 100.00% (32.00/32) 
+
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+
+		Path Delays 	           225	             0	               225	                100.00
+
+		$width      	            16	             0	                16	                100.00
+
+		$setuphold  	            16	             0	             16.00	                100.00
+		      $setup	            16	             0	                16	                100.00
+		       $hold	            16	             0	                16	                100.00
+
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		COUNTER.stimulus_counter:verilogams <0x579c0121>
+			streams:   2, words:  1876
+		c35_CORELIBD.XOR2X1:v <0x218b6717>
+			streams:   0, words:     0
+		c35_CORELIBD.HAX3:v <0x02e9e2fd>
+			streams:   0, words:     0
+		c35_CORELIBD.HAX3:v <0x0ec4d143>
+			streams:   0, words:     0
+		c35_CORELIBD.HAX3:v <0x0e32ab25>
+			streams:   0, words:     0
+		c35_CORELIBD.HAX3:v <0x02a6ffe9>
+			streams:   0, words:     0
+		c35_CORELIBD.HAX3:v <0x021f989b>
+			streams:   0, words:     0
+		c35_CORELIBD.DFX4:v <0x7b1e2350>
+			streams:   0, words:     0
+		c35_CORELIBD.AOI22X3:v <0x47fe641e>
+			streams:   0, words:     0
+		c35_CORELIBD.AOI22X3:v <0x47b1790a>
+			streams:   0, words:     0
+		c35_CORELIBD.AOI22X3:v <0x47081e78>
+			streams:   0, words:     0
+		c35_CORELIBD.DFX3:v <0x46467def>
+			streams:   0, words:     0
+		c35_CORELIBD.DFX3:v <0x4a9d3437>
+			streams:   0, words:     0
+		c35_CORELIBD.XNOR2X2:v <0x4da08db7>
+			streams:   0, words:     0
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                   Instances  Unique
+		Modules:                 128      26
+		UDPs:                      8       2
+		Primitives:              184       5
+		Timing outputs:          110      10
+		Registers:                11       7
+		Scalar wires:            121       -
+		Always blocks:             1       1
+		Initial blocks:            1       1
+		Timing checks:            48      15
+		Interconnect:            152      19
+		Delayed tcheck signals:   16      10
+		Simulation timescale:    1ps
+	Writing initial simulation snapshot: COUNTER.counter_tb:config
+xmelab: Memory Usage - Final: 59.8M, Peak: 230.4M, Peak virtual: 340.5M
+xmelab: CPU Usage - 0.1s system + 0.1s user = 0.2s total (0.2s, 86.0% cpu)
+xmelab: ANNOTATION Time - 0.0s
+Loading snapshot COUNTER.counter_tb:config .................... Done
+	Starting analog simulation engine...
+AMSD Flexible Release Matrix --- using Spectre from installation:
+    /opt/tools/cadence/installs/SPECTRE241/tools/bin/spectre
+AMSD: Using spectre solver with arguments: -ahdllibdir /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/sharedData/CDS/ahdl/input.ahdlSimDB +logstatus +aps.
+xmsim: Warning from spectre.
+xmsim:     The environment variable CDS_AHDLCMI_ENABLE is no longer supported.
+xmsim:         Therefore, the simulator will use the default compiled C code flow.
+xcelium> source /opt/tools/cadence/installs/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> source /opt/tools/cadence/installs/XCELIUM2409/tools/xcelium/files/amsrc
+xcelium> 
+xcelium> # This is the NC-SIM(R) probe command file
+xcelium> # used in the AMS-ADE integration.
+xcelium> 
+xcelium> 
+xcelium> #
+xcelium> # Database settings
+xcelium> #
+xcelium> if { [info exists ::env(AMS_RESULTS_DIR) ] } { set AMS_RESULTS_DIR $env(AMS_RESULTS_DIR)} else {set AMS_RESULTS_DIR "../psf"}
+../psf
+xcelium> database -open ams_database -into ${AMS_RESULTS_DIR} -default
+Created default SHM database ams_database
+xcelium> 
+xcelium> #
+xcelium> # Probe settings
+xcelium> #
+xcelium> probe -create -emptyok -database ams_database {counter_tb.enable}
+Created probe 1
+xcelium> probe -create -emptyok -database ams_database {counter_tb.clk}
+Created probe 2
+xcelium> probe -create -emptyok -database ams_database {counter_tb.reset}
+Created probe 3
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[7]}
+Created probe 4
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[6]}
+Created probe 5
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[5]}
+Created probe 6
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[4]}
+Created probe 7
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[3]}
+Created probe 8
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[2]}
+Created probe 9
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[1]}
+Created probe 10
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[0]}
+Created probe 11
+xcelium> 
+xcelium> run
+
+Spectre (R) Circuit Simulator
+Version 24.1.0.288.isr5 64bit -- 3 Apr 2025
+Copyright (C) 1989-2025 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: saul   Host: edatools   HostID: 11AC0200   PID: 205202
+Memory  available: 55.8119 GB  physical: 67.1571 GB
+Linux   : Rocky Linux release 8.10 (Green Obsidian)
+CPU Type: 11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [2648.5] (  8 ),  1 [800.0] (  9 ),  2 [800.0] ( 10 )
+                 3 [800.0] ( 11 ),  4 [4661.6] ( 12 ),  5 [800.0] ( 13 )
+                 6 [4606.2] ( 14 ),  7 [800.0] ( 15 )
+        
+System load averages (1min, 5min, 15min) : 5.1 %, 2.2 %, 1.4 %
+Hyperthreading is enabled
+HPC is enabled
+
+
+Simulating `spiceModels.ams' on edatools at 11:08:26 PM, Thur Feb 19, 2026 (process id: 205202).
+Current working directory: /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist
+Command line:
+    /opt/tools/cadence/installs/SPECTRE241/tools/bin/spectre -64  \
+        spiceModels.ams +config  \
+        /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/ams.cfg  \
+        -ahdllibdir  \
+        /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/sharedData/CDS/ahdl/input.ahdlSimDB  \
+        +logstatus +aps -raw ../psf  \
+        -I/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/  \
+        +ams_control=xcelium.d/AMSD/ams_ctrl/ams_ctrl_204848_edatools
+Spectre Licensing Information:
+Spectre [23:08:26.121770] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se:29000@lic06.ug.kth.se
+
+Spectre Licensing Information:
+Spectre [23:08:26.225320] Periodic Lic check successful
+
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/spiceModels.ams
+
+Notice from spectre during circuit read-in.
+    Configuration file used: `/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/ams.cfg'.
+
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/spiceModels.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/soac.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/processOption.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/process.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/soac.va
+
+Warning from spectre during AHDL read-in.
+    WARNING (VACOMP-2435): The environment variable CDS_AHDLCMI_ENABLE is no longer supported. Therefore, the simulator will use the default compiled C code flow.
+
+Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.vams
+Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading file:  /opt/pdk/ams/410/spectre/c35/processOption/C35B4C3.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/cmos53.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/res.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/cap.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/bip.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/ind.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/esddiode.scs
+Reading file:  /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/amsControlSpectre.scs
+Reading file:  /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.2/1/COUNTER:counter_tb:1/netlist/.amsbind.scs
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/ams.cfg
+Time for NDB Parsing: CPU = 61.987 ms, elapsed = 96.0021 ms.
+Time accumulated: CPU = 131.544 ms, elapsed = 96.004 ms.
+Peak resident memory used = 176 Mbytes.
+
+Time for Elaboration: CPU = 10 ms, elapsed = 10.252 ms.
+Time accumulated: CPU = 141.601 ms, elapsed = 106.313 ms.
+Peak resident memory used = 186 Mbytes.
+
+
+Notice from spectre during hierarchy flattening.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+*****************************************************************************************
+* 
+* INFO: AMS_processOption = C35B4C3
+* 
+* INFO: Valid Modules  PIP VG5 HIRES
+* 
+*****************************************************************************************
+
+
+
+Warning from spectre during hierarchy flattening.
+    WARNING (SPECTRE-8527): There are some nodes and instances removed from the netlist topology check. Check the circuit and correct the topology. Or use preserve_inst to keep them if necessary.
+
+***********************************************
+  Total removed instances 1 ( dangling 1, terminals connected together 0)  
+
+Warning from spectre during hierarchy flattening.
+    WARNING (SPECTRE-8529): Dangling instance. counter_tb.V0 is removed.
+
+
+  Total removed nodes 1 ( dangling nodes 1, floating nodes 0 )
+
+Warning from spectre during hierarchy flattening.
+    WARNING (SPECTRE-8530): Dangling node. counter_tb.vddd is removed.
+
+***********************************************
+Time for EDB Visiting: CPU = 683 us, elapsed = 683.784 us.
+Time accumulated: CPU = 142.329 ms, elapsed = 107.041 ms.
+Peak resident memory used = 187 Mbytes.
+
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/mdl/lib/64bit/libSpectreEH_sh.so ...
+
+Warning from spectre during initial setup.
+    WARNING (SPECTRE-16460): SOAC_cvarm_vspsub:Specified subcircuit master `cvarm' was not found.
+    WARNING (SPECTRE-16462): SOAC_cvarm_vspsub:Error in specification of subcircuit master. Assert is ignored.
+    WARNING (SPECTRE-16460): SOAC_cvarm_vbs:Specified subcircuit master `cvarm' was not found.
+    WARNING (SPECTRE-16462): SOAC_cvarm_vbs:Error in specification of subcircuit master. Assert is ignored.
+    WARNING (SPECTRE-16460): SOAC_cvarm_vgb:Specified subcircuit master `cvarm' was not found.
+    WARNING (SPECTRE-16462): SOAC_cvarm_vgb:Error in specification of subcircuit master. Assert is ignored.
+    WARNING (SPECTRE-16460): SOAC_cvart_vspsub:Specified subcircuit master `cvart' was not found.
+    WARNING (SPECTRE-16462): SOAC_cvart_vspsub:Error in specification of subcircuit master. Assert is ignored.
+    WARNING (SPECTRE-16460): SOAC_cvart_vbs:Specified subcircuit master `cvart' was not found.
+        Further occurrences of this warning will be suppressed.
+    WARNING (SPECTRE-16462): SOAC_cvart_vbs:Error in specification of subcircuit master. Assert is ignored.
+        Further occurrences of this warning will be suppressed.
+Notice from spectre during initial setup.
+    Ignorevaref=yes is ignored since all nodes are connected to Verilog-A modules.
+Notice from spectre during topology check.
+    No connections to node `0'.
+Notice from spectre during initial setup.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+Netlist title:
+        //
+
+
+Global user options:
+               temp = 27
+            vabstol = 1e-06
+            iabstol = 1e-12
+           homotopy = 5
+              limit = delta
+         compatible = spice2
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+             pivrel = 0.001
+     checklimitdest = psf
+     enable_pre_ver = yes
+      ignorezerovar = yes
+             rawfmt = sst2
+               tnom = 27
+              scale = 1
+             scalem = 1
+             reltol = 0.0001
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 3
+            vsource 2     
+
+Analysis and control statement inventory:
+               info 4     
+               tran 1     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 0     
+
+Design checks inventory:
+          paramtest 1     
+             assert 175   
+
+
+Notice from spectre during initial setup.
+    1 vsources are shorted because their absolute value is less than or equal to 'vabsshort'.
+    APS enabled.
+    2 warnings suppressed.
+
+Time for parsing: CPU = 3.994 ms, elapsed = 182.945 ms.
+Time accumulated: CPU = 146.377 ms, elapsed = 290.046 ms.
+Peak resident memory used = 194 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+   -   (APS) Multi-threading. The recommended number of threads is 1, consider adding +mt=1 on command line.
+
+Warning from spectre.
+    WARNING (SPECTRE-470): No ground node was found in the netlist. To continue with this simulation, Spectre will add a gmin. If you want to use a specific ground node, define that as the first entry in the Spectre global statement and rerun the simulation.
+
+~~~~~~~~~~~~~~~~~~~~~~
+
+Notice from spectre during transient analysis `tran'.
+    No checklimit analysis defined for asserts. A default checklimit analysis 'SpectreChecklimitAnal' has been created with all asserts enabled.
+
+
+***********************************************
+Transient Analysis `tran': time = (0 s -> 1 us)
+***********************************************
+Convergence achieved in 1 iteration.
+DC simulation time: CPU = 146 us, elapsed = 807.047 us.
+No output was requested.
+
+Opening the AMSSST2 file ../psf/psf.trn ...
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 1 us
+    step = 1 ns
+    maxstep = 20 ns
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 1e-03
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = liberal
+    method = trapgear2
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+    rabsshort = 1 mOhm
+
+
+Notice from spectre during transient analysis `tran'.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+
+The analog simulator has reached stop time, please use `analog -stop <new stop time>' to extend the analog stop time.
+Simulation stopped via transient analysis stoptime at time 1 US
+Memory Usage - Current physical: 81.5M, Current virtual: 352.2M, Peak physical: 81.5M
+CPU Usage - 0.0s system + 0.0s user = 0.1s total (2.9% cpu)
+xcelium> exit
+    tran: time = 1 ns         (100 %), step = 1 ns          (100 %)
+`AutoStop = yes'. Analysis finished at 1 ns.
+
+Number of accepted tran steps =             1
+
+Maximum value achieved for any signal of each quantity: 
+If your circuit contains signals of the same quantity that are vastly different in size (such as high voltage circuitry combined with low voltage control circuitry), you should consider specifying global option `bin_relref=yes'.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Post-Transient Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   -   To further speed up simulation, consider
+          add ++aps on command line
+   -   Non-default settings that could significantly slow down simulation
+          abstol(V) = -1 V, default 1 uV
+          abstol(I) = -1 A, default 1 pA
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+During simulation, the CPU load for active processors is :
+         1 (3.4 %)       2 (3.4 %)       3 (6.9 %)       4 (42.9 %)
+         5 (40.0 %)      6 (6.9 %)       7 (6.7 %)       8 (6.9 %)
+        10 (6.7 %)      13 (6.5 %)      
+        Total: 130.2%
+Initial condition solution time: CPU = 168 us, elapsed = 829.935 us.
+Intrinsic tran analysis time:    CPU = 572 us, elapsed = 1.01995 ms.
+
+**** AMSD: Mixed-Signal Activity Statistics ****
+Number of A-to-D events:                       0
+  Number of A-to-D events in IEs:              0
+Number of D-to-A events:                       0
+  Number of D-to-A events in IEs:              0
+Number of VHDL-AMS Breaks:                     0
+Number of direct digital accesses:               0
+
+**** AMSD: IE Additional Activity Statistics ****
+                                          Detected IEs,    Reporting IEs / Total IEs
+Number of IEs with D-to-A X edge:                    0,    0/0
+Number of IEs with D-to-A Z edge:                    0,    0/0
+Number of IEs with A-to-D X edge:                    0,    0/0
+Number of IEs with A-to-D Z edge:                    0,    0/0
+List of IEs with max number of D-to-A edges:         0,    0/0
+List of IEs with max number of A-to-D edges:         0,    0/0
+Number of IEs with narrow/lost D-to-A pulses:        0
+List of IEs with max narrow/lost D-to-A pulses:      0,    0/0
+List of IEs with Vin exceeded limit:                 0,    0/0
+List of IEs with Vdd exceeded limit:                 0,    0/0
+List of IEs with port current reached ilimit:        0,    0/0
+
+Total time required for tran analysis `tran': CPU = 1.622 ms, elapsed = 4.65894 ms, util. = 34.8%.
+Time accumulated: CPU = 157.415 ms, elapsed = 306.497 ms.
+Peak resident memory used = 197 Mbytes.
+
+No output was requested.
+finalTimeOP: writing operating point information to rawfile.
+
+Opening the PSF file ../psf/finalTimeOP.info ...
+No output was requested.
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../psf/modelParameter.info ...
+No output was requested.
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../psf/element.info ...
+No output was requested.
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../psf/outputParameter.info ...
+AMSD: Time accumulated for digital engine, elapsed = 3.66044 ms.
+Spectre Licensing Information:
+Spectre Lic Summary:
+[23:08:27.027714] Cdslmd servers:3000@lic08.ug.kth.se:29000@lic06.ug.kth.se
+[23:08:27.027736] Feature usage summary:
+[23:08:27.027737] Virtuoso_Multi_mode_Simulation
+[23:08:27.027737] Spectre_AMS_MMSIM_Lk
+
+
+Aggregate audit (11:08:27 PM, Thur Feb 19, 2026):
+Time used: CPU = 161 ms, elapsed = 334 ms, util. = 48.3%.
+Time spent in licensing: elapsed = 37.8 ms, percentage of total = 11.3%.
+Peak memory used = 198 Mbytes.
+Simulation started at: 11:08:26 PM, Thur Feb 19, 2026, ended at: 11:08:27 PM, Thur Feb 19, 2026, with elapsed time (wall clock): 334 ms.
+spectre completes with 0 errors, 15 warnings, and 11 notices.
+Total License Acquisition Time : 0.0378 s.
+  xmsim  : License Acquisition Time -- 3e-06 s.
+  spectre: License Acquisition Time -- 0.0378 s.
+xmsim: Memory Usage - Final: 73.2M, Peak: 82.7M, Peak virtual: 416.0M
+xmsim: CPU Usage - 0.6s system + 0.6s user = 1.1s total (2.2s, 50.6% cpu)
+TOOL:	xrun(64)	24.09-s008: Exiting on Feb 19, 2026 at 23:08:27 UTC  (total: 00:00:10)

@@ -1,0 +1,1 @@
+/opt/pdk/ams/410/verilog/c35b4/c35_CORELIBD.v

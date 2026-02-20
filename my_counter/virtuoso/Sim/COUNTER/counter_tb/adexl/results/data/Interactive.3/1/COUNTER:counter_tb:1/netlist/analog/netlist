@@ -1,0 +1,713 @@
+
+// Library name: CORELIBD
+// Cell name: CLKBUFX32
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt CLKBUFX32
+    M_i_3_2 (inh_vdd A Q_neg inh_vdd) modp w=2.075u l=0.35u as=1.76375e-12 \
+        ad=1.76375e-12 ps=3.775u pd=3.775u nrd=0.2409639 nrs=0.2409639 \
+        ng=1
+    M_i_3_1 (Q_neg A inh_vdd inh_vdd) modp w=2.075u l=0.35u as=1.76375e-12 \
+        ad=1.76375e-12 ps=3.775u pd=3.775u nrd=0.2409639 nrs=0.2409639 \
+        ng=1
+    M_i_3_0 (inh_vdd A Q_neg inh_vdd) modp w=2.075u l=0.35u as=1.76375e-12 \
+        ad=1.76375e-12 ps=3.775u pd=3.775u nrd=0.2409639 nrs=0.2409639 \
+        ng=1
+    M_i_1_0 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_1 (inh_vdd Q_neg Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_2 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_3 (inh_vdd Q_neg Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_4 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_5 (inh_vdd Q_neg Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_6 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_7 (inh_vdd Q_neg Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_2_0 (inh_gnd A Q_neg inh_gnd) modn w=1.775u l=0.35u as=1.50875e-12 \
+        ad=1.50875e-12 ps=3.475u pd=3.475u nrd=0.2816901 nrs=0.2816901 \
+        ng=1
+    M_i_2_1 (Q_neg A inh_gnd inh_gnd) modn w=1.775u l=0.35u as=1.50875e-12 \
+        ad=1.50875e-12 ps=3.475u pd=3.475u nrd=0.2816901 nrs=0.2816901 \
+        ng=1
+    M_i_0_0 (Q Q_neg inh_gnd inh_gnd) modn w=2.55u l=0.35u as=2.1675e-12 \
+        ad=2.1675e-12 ps=4.25u pd=4.25u nrd=0.1960784 nrs=0.1960784 ng=1
+    M_i_0_4 (inh_gnd Q_neg Q inh_gnd) modn w=2.55u l=0.35u as=2.1675e-12 \
+        ad=2.1675e-12 ps=4.25u pd=4.25u nrd=0.1960784 nrs=0.1960784 ng=1
+    M_i_0_3 (Q Q_neg inh_gnd inh_gnd) modn w=2.55u l=0.35u as=2.1675e-12 \
+        ad=2.1675e-12 ps=4.25u pd=4.25u nrd=0.1960784 nrs=0.1960784 ng=1
+    M_i_0_2 (inh_gnd Q_neg Q inh_gnd) modn w=2.55u l=0.35u as=2.1675e-12 \
+        ad=2.1675e-12 ps=4.25u pd=4.25u nrd=0.1960784 nrs=0.1960784 ng=1
+    M_i_0_1 (Q Q_neg inh_gnd inh_gnd) modn w=2.55u l=0.35u as=2.1675e-12 \
+        ad=2.1675e-12 ps=4.25u pd=4.25u nrd=0.1960784 nrs=0.1960784 ng=1
+ends CLKBUFX32
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: CLKBUFX2
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt CLKBUFX2
+    M_i_3 (inh_vdd A Q_neg inh_vdd) modp w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_i_1 (Q Q_neg inh_vdd inh_vdd) modp w=1.4u l=0.35u as=1.19e-12 \
+        ad=1.19e-12 ps=3.1u pd=3.1u nrd=0.3571429 nrs=0.3571429 ng=1
+    M_i_2 (inh_gnd A Q_neg inh_gnd) modn w=0.4u l=0.35u as=3.4e-13 \
+        ad=3.4e-13 ps=2.1u pd=2.1u nrd=1.25 nrs=1.25 ng=1
+    M_i_0 (Q Q_neg inh_gnd inh_gnd) modn w=0.8u l=0.35u as=6.8e-13 \
+        ad=6.8e-13 ps=2.5u pd=2.5u nrd=0.625 nrs=0.625 ng=1
+ends CLKBUFX2
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: CLKBUFX16
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt CLKBUFX16
+    M_i_3_0 (inh_vdd A Q_neg inh_vdd) modp w=1.55u l=0.35u as=1.3175e-12 \
+        ad=1.3175e-12 ps=3.25u pd=3.25u nrd=0.3225806 nrs=0.3225806 ng=1
+    M_i_3_1 (Q_neg A inh_vdd inh_vdd) modp w=1.55u l=0.35u as=1.3175e-12 \
+        ad=1.3175e-12 ps=3.25u pd=3.25u nrd=0.3225806 nrs=0.3225806 ng=1
+    M_i_1_3 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_1 (inh_vdd Q_neg Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_2 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_0 (inh_vdd Q_neg Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_0_2 (inh_gnd Q_neg Q inh_gnd) modn w=2.125u l=0.35u as=1.80625e-12 \
+        ad=1.80625e-12 ps=3.825u pd=3.825u nrd=0.2352941 nrs=0.2352941 \
+        ng=1
+    M_i_0_0 (Q Q_neg inh_gnd inh_gnd) modn w=2.125u l=0.35u as=1.80625e-12 \
+        ad=1.80625e-12 ps=3.825u pd=3.825u nrd=0.2352941 nrs=0.2352941 \
+        ng=1
+    M_i_2 (inh_gnd A Q_neg inh_gnd) modn w=1.775u l=0.35u as=1.50875e-12 \
+        ad=1.50875e-12 ps=3.475u pd=3.475u nrd=0.2816901 nrs=0.2816901 \
+        ng=1
+    M_i_0_1 (Q Q_neg inh_gnd inh_gnd) modn w=2.125u l=0.35u as=1.80625e-12 \
+        ad=1.80625e-12 ps=3.825u pd=3.825u nrd=0.2352941 nrs=0.2352941 \
+        ng=1
+ends CLKBUFX16
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: CLKBUFX3
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt CLKBUFX3
+    M_i_3 (inh_vdd A Q_neg inh_vdd) modp w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_i_1 (Q Q_neg inh_vdd inh_vdd) modp w=2.1u l=0.35u as=1.785e-12 \
+        ad=1.785e-12 ps=3.8u pd=3.8u nrd=0.2380952 nrs=0.2380952 ng=1
+    M_i_2 (inh_gnd A Q_neg inh_gnd) modn w=0.4u l=0.35u as=3.4e-13 \
+        ad=3.4e-13 ps=2.1u pd=2.1u nrd=1.25 nrs=1.25 ng=1
+    M_i_0 (Q Q_neg inh_gnd inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+ends CLKBUFX3
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: CLKBUFX12
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt CLKBUFX12
+    M_i_1_1 (inh_vdd Q_neg Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_0 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_2 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_3 (inh_vdd A Q_neg inh_vdd) modp w=2.325u l=0.35u as=1.97625e-12 \
+        ad=1.97625e-12 ps=4.025u pd=4.025u nrd=0.2150538 nrs=0.2150538 \
+        ng=1
+    M_i_0_1 (inh_gnd Q_neg Q inh_gnd) modn w=2.4u l=0.35u as=2.04e-12 \
+        ad=2.04e-12 ps=4.1u pd=4.1u nrd=0.2083333 nrs=0.2083333 ng=1
+    M_i_0_0 (Q Q_neg inh_gnd inh_gnd) modn w=2.4u l=0.35u as=2.04e-12 \
+        ad=2.04e-12 ps=4.1u pd=4.1u nrd=0.2083333 nrs=0.2083333 ng=1
+    M_i_2 (inh_gnd A Q_neg inh_gnd) modn w=1.325u l=0.35u as=1.12625e-12 \
+        ad=1.12625e-12 ps=3.025u pd=3.025u nrd=0.3773585 nrs=0.3773585 \
+        ng=1
+ends CLKBUFX12
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: BUFX2
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt BUFX2
+    M_i_3 (inh_vdd A Q_neg inh_vdd) modp w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_i_1 (Q Q_neg inh_vdd inh_vdd) modp w=1.4u l=0.35u as=1.19e-12 \
+        ad=1.19e-12 ps=3.1u pd=3.1u nrd=0.3571429 nrs=0.3571429 ng=1
+    M_i_2 (inh_gnd A Q_neg inh_gnd) modn w=0.4u l=0.35u as=3.4e-13 \
+        ad=3.4e-13 ps=2.1u pd=2.1u nrd=1.25 nrs=1.25 ng=1
+    M_i_0 (Q Q_neg inh_gnd inh_gnd) modn w=0.8u l=0.35u as=6.8e-13 \
+        ad=6.8e-13 ps=2.5u pd=2.5u nrd=0.625 nrs=0.625 ng=1
+ends BUFX2
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: CLKINVX4
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt CLKINVX4
+    M_i_1 (Q A inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_0 (Q A inh_gnd inh_gnd) modn w=1.6u l=0.35u as=1.36e-12 \
+        ad=1.36e-12 ps=3.3u pd=3.3u nrd=0.3125 nrs=0.3125 ng=1
+ends CLKINVX4
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: FILLCAPX2
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt FILLCAPX2
+    MP0 (net5 net7 inh_vdd inh_vdd) modp w=2.85u l=0.5u as=2.4225e-12 \
+        ad=2.4225e-12 ps=4.55u pd=4.55u nrd=0.1754386 nrs=0.1754386 ng=1
+    MN0 (inh_gnd net5 net7 inh_gnd) modn w=2.85u l=0.5u as=2.4225e-12 \
+        ad=2.4225e-12 ps=4.55u pd=4.55u nrd=0.1754386 nrs=0.1754386 ng=1
+ends FILLCAPX2
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: FILLCAPX4
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt FILLCAPX4
+    MP0 (net5 net7 inh_vdd inh_vdd) modp w=2.85u l=3.3u as=2.4225e-12 \
+        ad=2.4225e-12 ps=4.55u pd=4.55u nrd=0.1754386 nrs=0.1754386 ng=1
+    MN0 (inh_gnd net5 net7 inh_gnd) modn w=4.2u l=1.25u as=3.57e-12 \
+        ad=3.57e-12 ps=5.9u pd=5.9u nrd=0.1190476 nrs=0.1190476 ng=1
+ends FILLCAPX4
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: FILLCAPX8
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt FILLCAPX8
+    MP0 (net5 net7 inh_vdd inh_vdd) modp w=2.85u l=8.9u as=2.4225e-12 \
+        ad=2.4225e-12 ps=4.55u pd=4.55u nrd=0.1754386 nrs=0.1754386 ng=1
+    MN0 (inh_gnd net5 net7 inh_gnd) modn w=9.8u l=1.25u as=8.33e-12 \
+        ad=8.33e-12 ps=11.5u pd=11.5u nrd=0.05102041 nrs=0.05102041 ng=1
+ends FILLCAPX8
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: FILLCAPX16
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt FILLCAPX16
+    MP0 (net5 net7 inh_vdd inh_vdd) modp w=2.85u l=20.1u as=2.4225e-12 \
+        ad=2.4225e-12 ps=4.55u pd=4.55u nrd=0.1754386 nrs=0.1754386 ng=1
+    MN0 (inh_gnd net5 net7 inh_gnd) modn w=21u l=1.25u as=1.785e-11 \
+        ad=1.785e-11 ps=22.7u pd=22.7u nrd=0.02380952 nrs=0.02380952 ng=1
+ends FILLCAPX16
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: CLKBUFX4
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt CLKBUFX4
+    M_i_3 (inh_vdd A Q_neg inh_vdd) modp w=0.775u l=0.35u as=6.5875e-13 \
+        ad=6.5875e-13 ps=2.475u pd=2.475u nrd=0.6451613 nrs=0.6451613 ng=1
+    M_i_1 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_2 (inh_gnd A Q_neg inh_gnd) modn w=0.45u l=0.35u as=3.825e-13 \
+        ad=3.825e-13 ps=2.15u pd=2.15u nrd=1.111111 nrs=1.111111 ng=1
+    M_i_0 (Q Q_neg inh_gnd inh_gnd) modn w=1.6u l=0.35u as=1.36e-12 \
+        ad=1.36e-12 ps=3.3u pd=3.3u nrd=0.3125 nrs=0.3125 ng=1
+ends CLKBUFX4
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: INVX16
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt INVX16
+    M_i_1_0 (Q A inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_1 (inh_vdd A Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_2 (Q A inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_3 (inh_vdd A Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_0_2 (Q A inh_gnd inh_gnd) modn w=2.125u l=0.35u as=1.80625e-12 \
+        ad=1.80625e-12 ps=3.825u pd=3.825u nrd=0.2352941 nrs=0.2352941 \
+        ng=1
+    M_i_0_1 (inh_gnd A Q inh_gnd) modn w=2.125u l=0.35u as=1.80625e-12 \
+        ad=1.80625e-12 ps=3.825u pd=3.825u nrd=0.2352941 nrs=0.2352941 \
+        ng=1
+    M_i_0_0 (Q A inh_gnd inh_gnd) modn w=2.125u l=0.35u as=1.80625e-12 \
+        ad=1.80625e-12 ps=3.825u pd=3.825u nrd=0.2352941 nrs=0.2352941 \
+        ng=1
+ends INVX16
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: INVX4
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt INVX4
+    M_i_1 (Q A inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_0 (Q A inh_gnd inh_gnd) modn w=1.6u l=0.35u as=1.36e-12 \
+        ad=1.36e-12 ps=3.3u pd=3.3u nrd=0.3125 nrs=0.3125 ng=1
+ends INVX4
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: XNOR2X2
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt XNOR2X2
+    M_i_9 (inh_vdd B I inh_vdd) modp w=1.575u l=0.35u as=1.33875e-12 \
+        ad=1.33875e-12 ps=3.275u pd=3.275u nrd=0.3174603 nrs=0.3174603 \
+        ng=1
+    M_i_5 (Q I inh_vdd inh_vdd) modp w=2.075u l=0.35u as=1.76375e-12 \
+        ad=1.76375e-12 ps=3.775u pd=3.775u nrd=0.2409639 nrs=0.2409639 \
+        ng=1
+    M_i_4 (inh_vdd B net_1 inh_vdd) modp w=2.075u l=0.35u as=1.76375e-12 \
+        ad=1.76375e-12 ps=3.775u pd=3.775u nrd=0.2409639 nrs=0.2409639 \
+        ng=1
+    M_i_8 (I A inh_vdd inh_vdd) modp w=1.575u l=0.35u as=1.33875e-12 \
+        ad=1.33875e-12 ps=3.275u pd=3.275u nrd=0.3174603 nrs=0.3174603 \
+        ng=1
+    M_i_3 (net_1 A Q inh_vdd) modp w=2.075u l=0.35u as=1.76375e-12 \
+        ad=1.76375e-12 ps=3.775u pd=3.775u nrd=0.2409639 nrs=0.2409639 \
+        ng=1
+    M_i_6 (net_2 A I inh_gnd) modn w=0.95u l=0.35u as=8.075e-13 \
+        ad=8.075e-13 ps=2.65u pd=2.65u nrd=0.5263158 nrs=0.5263158 ng=1
+    M_i_1 (net_0 B Q inh_gnd) modn w=1.275u l=0.35u as=1.08375e-12 \
+        ad=1.08375e-12 ps=2.975u pd=2.975u nrd=0.3921569 nrs=0.3921569 \
+        ng=1
+    M_i_7 (inh_gnd B net_2 inh_gnd) modn w=0.95u l=0.35u as=8.075e-13 \
+        ad=8.075e-13 ps=2.65u pd=2.65u nrd=0.5263158 nrs=0.5263158 ng=1
+    M_i_0 (Q A net_0 inh_gnd) modn w=1.275u l=0.35u as=1.08375e-12 \
+        ad=1.08375e-12 ps=2.975u pd=2.975u nrd=0.3921569 nrs=0.3921569 \
+        ng=1
+    M_i_2 (net_0 I inh_gnd inh_gnd) modn w=1.275u l=0.35u as=1.08375e-12 \
+        ad=1.08375e-12 ps=2.975u pd=2.975u nrd=0.3921569 nrs=0.3921569 \
+        ng=1
+ends XNOR2X2
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: NOR2X3
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt NOR2X3
+    M_i_3 (net_0 B inh_vdd inh_vdd) modp w=2.35u l=0.35u as=1.9975e-12 \
+        ad=1.9975e-12 ps=4.05u pd=4.05u nrd=0.212766 nrs=0.212766 ng=1
+    M_i_2 (Q A net_0 inh_vdd) modp w=2.35u l=0.35u as=1.9975e-12 \
+        ad=1.9975e-12 ps=4.05u pd=4.05u nrd=0.212766 nrs=0.212766 ng=1
+    M_i_1 (Q B inh_gnd inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+    M_i_0 (inh_gnd A Q inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+ends NOR2X3
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: CLKBUFX24
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt CLKBUFX24
+    M_i_3_1 (Q_neg A inh_vdd inh_vdd) modp w=2.325u l=0.35u as=1.97625e-12 \
+        ad=1.97625e-12 ps=4.025u pd=4.025u nrd=0.2150538 nrs=0.2150538 \
+        ng=1
+    M_i_3_0 (inh_vdd A Q_neg inh_vdd) modp w=2.325u l=0.35u as=1.97625e-12 \
+        ad=1.97625e-12 ps=4.025u pd=4.025u nrd=0.2150538 nrs=0.2150538 \
+        ng=1
+    M_i_1_3 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_2 (inh_vdd Q_neg Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_1 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_0 (inh_vdd Q_neg Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_4 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_5 (inh_vdd Q_neg Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_2 (inh_gnd A Q_neg inh_gnd) modn w=2.675u l=0.35u as=2.27375e-12 \
+        ad=2.27375e-12 ps=4.375u pd=4.375u nrd=0.1869159 nrs=0.1869159 \
+        ng=1
+    M_i_0_3 (inh_gnd Q_neg Q inh_gnd) modn w=2.4u l=0.35u as=2.04e-12 \
+        ad=2.04e-12 ps=4.1u pd=4.1u nrd=0.2083333 nrs=0.2083333 ng=1
+    M_i_0_2 (inh_gnd Q_neg Q inh_gnd) modn w=2.4u l=0.35u as=2.04e-12 \
+        ad=2.04e-12 ps=4.1u pd=4.1u nrd=0.2083333 nrs=0.2083333 ng=1
+    M_i_0_1 (Q Q_neg inh_gnd inh_gnd) modn w=2.4u l=0.35u as=2.04e-12 \
+        ad=2.04e-12 ps=4.1u pd=4.1u nrd=0.2083333 nrs=0.2083333 ng=1
+    M_i_0_0 (Q Q_neg inh_gnd inh_gnd) modn w=2.4u l=0.35u as=2.04e-12 \
+        ad=2.04e-12 ps=4.1u pd=4.1u nrd=0.2083333 nrs=0.2083333 ng=1
+ends CLKBUFX24
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: DFX3
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt DFX3
+    M_tp4 (cki ncki inh_vdd inh_vdd) modp w=1.05u l=0.35u as=8.925e-13 \
+        ad=8.925e-13 ps=2.75u pd=2.75u nrd=0.4761905 nrs=0.4761905 ng=1
+    M_tp8 (net3 net2 inh_vdd inh_vdd) modp w=0.85u l=0.35u as=7.225e-13 \
+        ad=7.225e-13 ps=2.55u pd=2.55u nrd=0.5882353 nrs=0.5882353 ng=1
+    M_tp7 (net2 ncki net0 inh_vdd) modp w=1.15u l=0.35u as=9.775e-13 \
+        ad=9.775e-13 ps=2.85u pd=2.85u nrd=0.4347826 nrs=0.4347826 ng=1
+    M_tp0 (net0 net4 inh_vdd inh_vdd) modp w=1.15u l=0.35u as=9.775e-13 \
+        ad=9.775e-13 ps=2.85u pd=2.85u nrd=0.4347826 nrs=0.4347826 ng=1
+    M_tp9 (net1 cki net2 inh_vdd) modp w=1.15u l=0.35u as=9.775e-13 \
+        ad=9.775e-13 ps=2.85u pd=2.85u nrd=0.4347826 nrs=0.4347826 ng=1
+    M_tp10 (inh_vdd net3 net1 inh_vdd) modp w=0.85u l=0.35u as=7.225e-13 \
+        ad=7.225e-13 ps=2.55u pd=2.55u nrd=0.5882353 nrs=0.5882353 ng=1
+    M_tp3 (inh_vdd CP ncki inh_vdd) modp w=0.925u l=0.35u as=7.8625e-13 \
+        ad=7.8625e-13 ps=2.625u pd=2.625u nrd=0.5405405 nrs=0.5405405 ng=1
+    M_tp6 (net8 ncki net4 inh_vdd) modp w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_tp5 (inh_vdd net0 net8 inh_vdd) modp w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_tp1 (Q net3 inh_vdd inh_vdd) modp w=2.1u l=0.35u as=1.785e-12 \
+        ad=1.785e-12 ps=3.8u pd=3.8u nrd=0.2380952 nrs=0.2380952 ng=1
+    M_tp2 (QN net1 inh_vdd inh_vdd) modp w=2.1u l=0.35u as=1.785e-12 \
+        ad=1.785e-12 ps=3.8u pd=3.8u nrd=0.2380952 nrs=0.2380952 ng=1
+    M_tp12 (net7 cki inh_vdd inh_vdd) modp w=1.1u l=0.35u as=9.35e-13 \
+        ad=9.35e-13 ps=2.8u pd=2.8u nrd=0.4545455 nrs=0.4545455 ng=1
+    M_tp11 (net4 D net7 inh_vdd) modp w=1.1u l=0.35u as=9.35e-13 \
+        ad=9.35e-13 ps=2.8u pd=2.8u nrd=0.4545455 nrs=0.4545455 ng=1
+    M_tn4 (cki ncki inh_gnd inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn9 (net2 cki net0 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn11 (net1 ncki net2 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn10 (net3 net2 inh_gnd inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn12 (inh_gnd net3 net1 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn0 (net0 net4 inh_gnd inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn3 (inh_gnd CP ncki inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn6 (net6 cki net4 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn7 (inh_gnd net0 net6 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn1 (Q net3 inh_gnd inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+    M_tn2 (QN net1 inh_gnd inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+    M_tn5 (net5 ncki inh_gnd inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn8 (net4 D net5 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+ends DFX3
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: AOI22X3
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt AOI22X3
+    M_i_0 (net_0 A1 Q inh_gnd) modn w=1.325u l=0.35u as=1.12625e-12 \
+        ad=1.12625e-12 ps=3.025u pd=3.025u nrd=0.3773585 nrs=0.3773585 \
+        ng=1
+    M_i_3 (net_1 B2 inh_gnd inh_gnd) modn w=1.325u l=0.35u as=1.12625e-12 \
+        ad=1.12625e-12 ps=3.025u pd=3.025u nrd=0.3773585 nrs=0.3773585 \
+        ng=1
+    M_i_2 (Q B1 net_1 inh_gnd) modn w=1.325u l=0.35u as=1.12625e-12 \
+        ad=1.12625e-12 ps=3.025u pd=3.025u nrd=0.3773585 nrs=0.3773585 \
+        ng=1
+    M_i_1 (inh_gnd A2 net_0 inh_gnd) modn w=1.325u l=0.35u as=1.12625e-12 \
+        ad=1.12625e-12 ps=3.025u pd=3.025u nrd=0.3773585 nrs=0.3773585 \
+        ng=1
+    M_i_4 (Q A1 net_2 inh_vdd) modp w=2.35u l=0.35u as=1.9975e-12 \
+        ad=1.9975e-12 ps=4.05u pd=4.05u nrd=0.212766 nrs=0.212766 ng=1
+    M_i_7 (inh_vdd B2 net_2 inh_vdd) modp w=2.35u l=0.35u as=1.9975e-12 \
+        ad=1.9975e-12 ps=4.05u pd=4.05u nrd=0.212766 nrs=0.212766 ng=1
+    M_i_5 (net_2 A2 Q inh_vdd) modp w=2.35u l=0.35u as=1.9975e-12 \
+        ad=1.9975e-12 ps=4.05u pd=4.05u nrd=0.212766 nrs=0.212766 ng=1
+    M_i_6 (net_2 B1 inh_vdd inh_vdd) modp w=2.35u l=0.35u as=1.9975e-12 \
+        ad=1.9975e-12 ps=4.05u pd=4.05u nrd=0.212766 nrs=0.212766 ng=1
+ends AOI22X3
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: DFX4
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt DFX4
+    M_tp4 (cki ncki inh_vdd inh_vdd) modp w=1.05u l=0.35u as=8.925e-13 \
+        ad=8.925e-13 ps=2.75u pd=2.75u nrd=0.4761905 nrs=0.4761905 ng=1
+    M_tp8 (net3 net2 inh_vdd inh_vdd) modp w=1.15u l=0.35u as=9.775e-13 \
+        ad=9.775e-13 ps=2.85u pd=2.85u nrd=0.4347826 nrs=0.4347826 ng=1
+    M_tp7 (net2 ncki net0 inh_vdd) modp w=1.15u l=0.35u as=9.775e-13 \
+        ad=9.775e-13 ps=2.85u pd=2.85u nrd=0.4347826 nrs=0.4347826 ng=1
+    M_tp0 (net0 net4 inh_vdd inh_vdd) modp w=1.15u l=0.35u as=9.775e-13 \
+        ad=9.775e-13 ps=2.85u pd=2.85u nrd=0.4347826 nrs=0.4347826 ng=1
+    M_tp9 (net1 cki net2 inh_vdd) modp w=1.15u l=0.35u as=9.775e-13 \
+        ad=9.775e-13 ps=2.85u pd=2.85u nrd=0.4347826 nrs=0.4347826 ng=1
+    M_tp10 (inh_vdd net3 net1 inh_vdd) modp w=1.15u l=0.35u as=9.775e-13 \
+        ad=9.775e-13 ps=2.85u pd=2.85u nrd=0.4347826 nrs=0.4347826 ng=1
+    M_tp3 (inh_vdd CP ncki inh_vdd) modp w=0.925u l=0.35u as=7.8625e-13 \
+        ad=7.8625e-13 ps=2.625u pd=2.625u nrd=0.5405405 nrs=0.5405405 ng=1
+    M_tp6 (net8 ncki net4 inh_vdd) modp w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_tp5 (inh_vdd net0 net8 inh_vdd) modp w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_tp1 (Q net3 inh_vdd inh_vdd) modp w=2.775u l=0.35u as=2.35875e-12 \
+        ad=2.35875e-12 ps=4.475u pd=4.475u nrd=0.1801802 nrs=0.1801802 \
+        ng=1
+    M_tp2 (QN net1 inh_vdd inh_vdd) modp w=2.775u l=0.35u as=2.35875e-12 \
+        ad=2.35875e-12 ps=4.475u pd=4.475u nrd=0.1801802 nrs=0.1801802 \
+        ng=1
+    M_tp12 (net7 cki inh_vdd inh_vdd) modp w=1.1u l=0.35u as=9.35e-13 \
+        ad=9.35e-13 ps=2.8u pd=2.8u nrd=0.4545455 nrs=0.4545455 ng=1
+    M_tp11 (net4 D net7 inh_vdd) modp w=1.1u l=0.35u as=9.35e-13 \
+        ad=9.35e-13 ps=2.8u pd=2.8u nrd=0.4545455 nrs=0.4545455 ng=1
+    M_tn4 (cki ncki inh_gnd inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn9 (net2 cki net0 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn10 (net3 net2 inh_gnd inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn12 (inh_gnd net3 net1 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn11 (net1 ncki net2 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn0 (net0 net4 inh_gnd inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn3 (inh_gnd CP ncki inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn6 (net6 cki net4 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn7 (inh_gnd net0 net6 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn1 (Q net3 inh_gnd inh_gnd) modn w=1.6u l=0.35u as=1.36e-12 \
+        ad=1.36e-12 ps=3.3u pd=3.3u nrd=0.3125 nrs=0.3125 ng=1
+    M_tn2 (QN net1 inh_gnd inh_gnd) modn w=1.6u l=0.35u as=1.36e-12 \
+        ad=1.36e-12 ps=3.3u pd=3.3u nrd=0.3125 nrs=0.3125 ng=1
+    M_tn5 (net5 ncki inh_gnd inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+    M_tn8 (net4 D net5 inh_gnd) modn w=0.5u l=0.35u as=4.25e-13 \
+        ad=4.25e-13 ps=2.2u pd=2.2u nrd=1.0 nrs=1.0 ng=1
+ends DFX4
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: HAX3
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt HAX3
+    M_instance_11 (NS NCO inh_vdd inh_vdd) modp w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+    M_instance_5 (inh_vdd B NCO inh_vdd) modp w=1.1u l=0.35u as=9.35e-13 \
+        ad=9.35e-13 ps=2.8u pd=2.8u nrd=0.4545455 nrs=0.4545455 ng=1
+    M_instance_4 (NCO A inh_vdd inh_vdd) modp w=1.1u l=0.35u as=9.35e-13 \
+        ad=9.35e-13 ps=2.8u pd=2.8u nrd=0.4545455 nrs=0.4545455 ng=1
+    M_instance_1 (inh_vdd NCO CO inh_vdd) modp w=2.1u l=0.35u as=1.785e-12 \
+        ad=1.785e-12 ps=3.8u pd=3.8u nrd=0.2380952 nrs=0.2380952 ng=1
+    M_instance_13 (SUM NS inh_vdd inh_vdd) modp w=2.1u l=0.35u \
+        as=1.785e-12 ad=1.785e-12 ps=3.8u pd=3.8u nrd=0.2380952 \
+        nrs=0.2380952 ng=1
+    M_instance_10 (inh_vdd B net_2 inh_vdd) modp w=1.2u l=0.35u \
+        as=1.02e-12 ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 \
+        nrs=0.4166667 ng=1
+    M_instance_9 (net_2 A NS inh_vdd) modp w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+    M_instance_7 (net_1 B NS inh_gnd) modn w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_instance_6 (NS A net_1 inh_gnd) modn w=0.7u l=0.35u as=5.95e-13 \
+        ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 nrs=0.7142857 ng=1
+    M_instance_3 (inh_gnd B net_0 inh_gnd) modn w=0.675u l=0.35u \
+        as=5.7375e-13 ad=5.7375e-13 ps=2.375u pd=2.375u nrd=0.7407407 \
+        nrs=0.7407407 ng=1
+    M_instance_2 (net_0 A NCO inh_gnd) modn w=0.675u l=0.35u as=5.7375e-13 \
+        ad=5.7375e-13 ps=2.375u pd=2.375u nrd=0.7407407 nrs=0.7407407 ng=1
+    M_instance_8 (net_1 NCO inh_gnd inh_gnd) modn w=0.7u l=0.35u \
+        as=5.95e-13 ad=5.95e-13 ps=2.4u pd=2.4u nrd=0.7142857 \
+        nrs=0.7142857 ng=1
+    M_instance_0 (inh_gnd NCO CO inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+    M_instance_12 (SUM NS inh_gnd inh_gnd) modn w=1.2u l=0.35u as=1.02e-12 \
+        ad=1.02e-12 ps=2.9u pd=2.9u nrd=0.4166667 nrs=0.4166667 ng=1
+ends HAX3
+// End of subcircuit definition.
+
+// Library name: CORELIBD
+// Cell name: XOR2X1
+// View name: cmos_sch
+// Inherited view list: cmos_sch
+subckt XOR2X1
+    M_MP4 (mn2 A Q inh_vdd) modp w=1.55u l=0.35u as=1.3175e-12 \
+        ad=1.3175e-12 ps=3.25u pd=3.25u nrd=0.3225806 nrs=0.3225806 ng=1
+    M_MP3 (mn2 x1 inh_vdd inh_vdd) modp w=1.55u l=0.35u as=1.3175e-12 \
+        ad=1.3175e-12 ps=3.25u pd=3.25u nrd=0.3225806 nrs=0.3225806 ng=1
+    M_MP5 (Q B mn2 inh_vdd) modp w=1.55u l=0.35u as=1.3175e-12 \
+        ad=1.3175e-12 ps=3.25u pd=3.25u nrd=0.3225806 nrs=0.3225806 ng=1
+    M_MP2 (dn6 B x1 inh_vdd) modp w=0.775u l=0.35u as=6.5875e-13 \
+        ad=6.5875e-13 ps=2.475u pd=2.475u nrd=0.6451613 nrs=0.6451613 ng=1
+    M_MP1 (inh_vdd A dn6 inh_vdd) modp w=0.775u l=0.35u as=6.5875e-13 \
+        ad=6.5875e-13 ps=2.475u pd=2.475u nrd=0.6451613 nrs=0.6451613 ng=1
+    M_MN5 (inh_gnd A dn12 inh_gnd) modn w=0.875u l=0.35u as=7.4375e-13 \
+        ad=7.4375e-13 ps=2.575u pd=2.575u nrd=0.5714286 nrs=0.5714286 ng=1
+    M_MN1 (inh_gnd A x1 inh_gnd) modn w=0.4u l=0.35u as=3.4e-13 ad=3.4e-13 \
+        ps=2.1u pd=2.1u nrd=1.25 nrs=1.25 ng=1
+    M_MN3 (Q x1 inh_gnd inh_gnd) modn w=0.8u l=0.35u as=6.8e-13 ad=6.8e-13 \
+        ps=2.5u pd=2.5u nrd=0.625 nrs=0.625 ng=1
+    M_MN2 (x1 B inh_gnd inh_gnd) modn w=0.4u l=0.35u as=3.4e-13 ad=3.4e-13 \
+        ps=2.1u pd=2.1u nrd=1.25 nrs=1.25 ng=1
+    M_MN4 (dn12 B Q inh_gnd) modn w=0.875u l=0.35u as=7.4375e-13 \
+        ad=7.4375e-13 ps=2.575u pd=2.575u nrd=0.5714286 nrs=0.5714286 ng=1
+ends XOR2X1
+// End of subcircuit definition.
+
+// Library name: COUNTER
+// Cell name: counter
+// View name: schematic
+// Inherited view list: schematic
+subckt counter
+    FE_PHC24_out_2 CLKBUFX32
+    FE_PHC58_enable CLKBUFX32
+    FE_PHC48_enable CLKBUFX2
+    FE_PHC15_FE_OFN0_out_7 CLKBUFX2
+    FE_PHC11_reset CLKBUFX2
+    FE_PHC53_enable CLKBUFX2
+    FE_PHC12_enable CLKBUFX2
+    FE_PHC31_out_7 CLKBUFX2
+    FE_PHC64_reset CLKBUFX2
+    FE_PHC29_out_6 CLKBUFX2
+    FE_PHC21_FE_OFN7_out_0 CLKBUFX2
+    FE_OFC0_out_7 CLKBUFX16
+    FE_OFC5_out_2 CLKBUFX16
+    FE_OFC4_out_3 CLKBUFX16
+    FE_OFC3_out_4 CLKBUFX16
+    FE_OFC2_out_5 CLKBUFX16
+    FE_OFC1_out_6 CLKBUFX16
+    FE_OFC10_out_0 CLKBUFX16
+    FE_PHC20_FE_OFN6_out_1 CLKBUFX3
+    FE_PHC22_out_3 CLKBUFX3
+    FE_PHC51_n_45 CLKBUFX12
+    FE_PHC28_n_39 CLKBUFX12
+    FE_PHC44_n_43 CLKBUFX12
+    FE_PHC47_n_43 CLKBUFX12
+    FE_PHC65_reset CLKBUFX12
+    CTS_cdb_buf_00008 BUFX2
+    g285 CLKINVX4
+    FILLCAP_T_0_7 FILLCAPX2
+    FILLCAP_T_0_13 FILLCAPX2
+    FILLCAP_T_0_17 FILLCAPX2
+    FILLCAP_T_0_18 FILLCAPX2
+    FILLCAP_T_0_20 FILLCAPX2
+    FILLCAP_T_0_22 FILLCAPX2
+    FILLCAP_T_0_23 FILLCAPX2
+    FILLCAP_T_0_24 FILLCAPX2
+    FILLCAP_T_0_25 FILLCAPX2
+    FILLCAP_T_0_28 FILLCAPX2
+    FILLCAP_T_0_2 FILLCAPX4
+    FILLCAP_T_0_6 FILLCAPX4
+    FILLCAP_T_0_9 FILLCAPX4
+    FILLCAP_T_0_10 FILLCAPX4
+    FILLCAP_T_0_15 FILLCAPX4
+    FILLCAP_T_0_16 FILLCAPX4
+    FILLCAP_T_0_21 FILLCAPX4
+    FILLCAP_T_0_27 FILLCAPX4
+    FILLCAP_T_0_1 FILLCAPX8
+    FILLCAP_T_0_3 FILLCAPX8
+    FILLCAP_T_0_5 FILLCAPX8
+    FILLCAP_T_0_8 FILLCAPX8
+    FILLCAP_T_0_12 FILLCAPX8
+    FILLCAP_T_0_14 FILLCAPX8
+    FILLCAP_T_0_19 FILLCAPX8
+    FILLCAP_T_0_26 FILLCAPX8
+    FILLCAP_T_0_4 FILLCAPX16
+    FILLCAP_T_0_11 FILLCAPX16
+    FE_PHC38_out_7 CLKBUFX4
+    FE_PHC50_enable CLKBUFX4
+    FE_PHC41_n_15 CLKBUFX4
+    FE_PHC55_n_19 CLKBUFX4
+    FE_PHC36_n_19 CLKBUFX4
+    FE_PHC33_n_20 CLKBUFX4
+    FE_PHC40_n_20 CLKBUFX4
+    FE_PHC26_n_24 CLKBUFX4
+    FE_PHC42_n_25 CLKBUFX4
+    FE_PHC56_n_29 CLKBUFX4
+    FE_PHC35_n_29 CLKBUFX4
+    FE_PHC27_n_29 CLKBUFX4
+    FE_PHC34_n_30 CLKBUFX4
+    FE_PHC43_n_30 CLKBUFX4
+    FE_PHC25_n_34 CLKBUFX4
+    FE_PHC18_FE_OFN3_out_4 CLKBUFX4
+    FE_PHC37_n_35 CLKBUFX4
+    FE_PHC45_n_35 CLKBUFX4
+    FE_PHC16_FE_OFN2_out_5 CLKBUFX4
+    FE_PHC17_FE_OFN1_out_6 CLKBUFX4
+    FE_PHC61_enable CLKBUFX4
+    FE_PHC13_n_14 CLKBUFX4
+    FE_PHC54_n_14 CLKBUFX4
+    FE_PHC52_reset CLKBUFX4
+    FE_PHC60_reset CLKBUFX4
+    FE_PHC63_reset CLKBUFX4
+    FE_PHC62_reset CLKBUFX4
+    FE_PHC57_reset CLKBUFX4
+    FE_PHC30_reset CLKBUFX4
+    FE_PHC14_reset CLKBUFX4
+    FE_PHC46_enable CLKBUFX4
+    FE_PHC39_enable CLKBUFX4
+    FE_PHC32_enable CLKBUFX4
+    FE_PHC19_enable CLKBUFX4
+    FE_PHC49_out_7 CLKBUFX4
+    FE_OFC9_out_1 INVX16
+    FE_OFC8_out_1 INVX4
+    g267__2883 XNOR2X2
+    g238__2398 NOR2X3
+    g262__7482 NOR2X3
+    g258__6131 NOR2X3
+    g254__5122 NOR2X3
+    g250__1617 NOR2X3
+    g246__5526 NOR2X3
+    g241__6260 NOR2X3
+    g266__9315 NOR2X3
+    FE_PHC59_n_14 CLKBUFX24
+    out_reg\[1\] DFX3
+    out_reg\[0\] DFX3
+    g240__5107 AOI22X3
+    g263__6161 AOI22X3
+    g259__5115 AOI22X3
+    g255__7098 AOI22X3
+    g251__1705 AOI22X3
+    g247__3680 AOI22X3
+    g242__4319 AOI22X3
+    out_reg\[7\] DFX4
+    out_reg\[2\] DFX4
+    out_reg\[3\] DFX4
+    out_reg\[4\] DFX4
+    out_reg\[5\] DFX4
+    out_reg\[6\] DFX4
+    g265__9945 HAX3
+    g257__1881 HAX3
+    g261__4733 HAX3
+    g249__2802 HAX3
+    g253__8246 HAX3
+    g245__6783 HAX3
+    g243__8428 XOR2X1
+ends counter
+// End of subcircuit definition.
+
+// Library name: COUNTER
+// Cell name: counter_tb
+// View name: schematic
+// Inherited view list: schematic
+I0 counter
+V1 (gndd 0) vsource dc=0 type=dc
+V0 (vddd 0) vsource dc=3.3 type=dc

@@ -1,0 +1,11 @@
+CADENCE IHNL04120
+$model
+COUNTER/counter/schematic COUNTER/counter/schematic/schematic/COUNTER_counter_tb_config/0 counter
+COUNTER/counter_tb/schematic COUNTER/counter_tb/schematic/schematic/COUNTER_counter_tb_config/1 counter_tb
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+temperature temperature
+$endparam

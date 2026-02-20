@@ -1,0 +1,1322 @@
+xrun(64): 24.09-s008: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s008: Started on Feb 19, 2026 at 23:15:43 UTC
+xrun
+	-f xrunArgs
+		-UNBUFFERED
+		-cdslib ./cds.lib
+		-errormax 50
+		-status
+		-nowarn DLNOHV
+		-nowarn DLCLAP
+		-v93
+		-incdir /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/
+		-ade
+		-timescale 1ns/1ns
+		-vtimescale 1ns/1ns
+		-discipline logic
+		-dresolution
+		-delay_mode None
+		-novitalaccl
+		-access r
+		-noparamerr
+		-amspartinfo ../psf/partition.info
+		-rnm_partinfo
+		-modelincdir /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/
+		./spiceModels.scs
+		./amsControlSpectre.scs
+		-input ./probe.tcl
+		-run
+		-exit
+		-xmsimargs "+amsrawdir ../psf"
+		-spectre_args "-ahdllibdir /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB"
+		-spectre_args +logstatus
+		-simcompatible_ams spectre
+		-name COUNTER.counter_tb:config
+		-amsconnrules ConnRules_3V_full_fast
+		+define+CDS_SELECT_CRS
+		+define+CONNRULES_3V_FULL_FAST
+		-f /opt/pdk/ams/410/verilog/c35b4/vxl.inc
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIBD_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIBD.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_V5_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_V5.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIB_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBC_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBCV5_3B.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIB.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBV5.v
+			-v /local/slg/ams/hk/410/verilog/c35b4/FILLANT.v
+			-v /local/slg/ams/hk/410/verilog/udp.v
+			+sdf_nocheck_celltype
+		-allowredefinition
+		-amsbind
+		-top COUNTER.counter_tb:schematic
+		-top cds_globals
+		./netlist.vams
+		-f ./textInputs
+			-amscompilefile "file:/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/COUNTER/stimulus_counter/verilogams/verilog.vams lib:COUNTER cell:stimulus_counter view:verilogams"
+			-makelib CORELIBD
+			-endlib
+		-v /home/saul/projects/AMS35_DIG_TEST/my_counter/src/c35_CORELIBD.v
+		-v /home/saul/projects/AMS35_DIG_TEST/my_counter/src/udp.v
+		./cds_globals.vams
+		-l ../psf/xrun.log
+		-spectre_args +aps
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIBD_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIBD.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_V5_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_CORELIB_V5.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIB_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBC_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBCV5_3B.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIB.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/c35_IOLIBV5.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/c35b4/FILLANT.v" does not exist.
+xmvlog: *W,LIBNOF: Library file or directory "/local/slg/ams/hk/410/verilog/udp.v" does not exist.
+file: ./netlist.vams
+	module COUNTER.counter:schematic
+		errors: 0, warnings: 0
+	module COUNTER.counter_tb:schematic
+		errors: 0, warnings: 0
+	module CORELIBD.CLKBUFX32:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.CLKBUFX2:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.FILLCAPX16:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.CLKBUFX4:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.INVX16:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.INVX4:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.XNOR2X2:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.NOR2X3:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.CLKBUFX24:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.DFX3:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.AOI22X3:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.DFX4:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.CLKBUFX16:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.HAX3:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.XOR2X1:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.CLKBUFX3:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.CLKBUFX12:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.BUFX2:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.CLKINVX4:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.FILLCAPX2:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.FILLCAPX4:cmos_sch
+		errors: 0, warnings: 0
+	module CORELIBD.FILLCAPX8:cmos_sch
+		errors: 0, warnings: 0
+file: ./cds_globals.vams
+	module worklib.cds_globals:vams
+		errors: 0, warnings: 0
+file: /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/COUNTER/stimulus_counter/verilogams/verilog.vams
+	module COUNTER.stimulus_counter:verilogams
+		errors: 0, warnings: 0
+xmvlog: *W,LIBNOU: Library "/home/saul/projects/AMS35_DIG_TEST/my_counter/src/c35_CORELIBD.v" given but not used.
+xmvlog: *W,LIBNOU: Library "/home/saul/projects/AMS35_DIG_TEST/my_counter/src/udp.v" given but not used.
+xmvlog: *W,SPDUSD: Include directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/ given but not used.
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 16
+xmvlog: Memory Usage - Current physical: 23.6M, Current virtual: 62.1M, Peak physical: 23.6M
+xmvlog: CPU Usage - 0.0s system + 0.0s user = 0.0s total (0.1s, 59.8% cpu)
+AMSD Universal Connect Module UCM is enabled.
+		Caching library 'CORELIBD' ....... Done
+		Caching library 'COUNTER' ....... Done
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+xmelab: *N,MSFLON: Xcelium will initiate mixed signal elaboration, Reason: .amsbind.scs.
+	Top level design units:
+		counter_tb
+		cds_globals
+	Discipline resolution Pass...
+	Reading SDF file from location "/home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf"
+	Writing compiled SDF file to "design_slow.sdf.X".
+xmsdfc: Memory Usage - Current physical: 12.9M, Current virtual: 43.8M, Peak physical: 12.9M
+xmsdfc: CPU Usage - 0.0s system + 0.0s user = 0.0s total (0.0s, 100.0% cpu)
+	Doing auto-insertion of connection elements...
+	Connect Rules applied are:
+		ConnRules_3V_full_fast
+	Annotating SDF timing data:
+		Compiled SDF file:     design_slow.sdf.X
+		Log file:              sdf.log
+		Backannotation scope:  counter_tb.I0
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC65_reset of module CLKBUFX12, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 177>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC64_reset of module CLKBUFX2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 187>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC63_reset of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 197>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC62_reset of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 207>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC61_enable of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 217>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC60_reset of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 227>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC59_n_14 of module CLKBUFX24, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 237>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC58_enable of module CLKBUFX32, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 247>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC57_reset of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 257>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC56_n_29 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 267>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC55_n_19 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 277>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC54_n_14 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 287>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC53_enable of module CLKBUFX2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 297>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC52_reset of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 307>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC51_n_45 of module CLKBUFX12, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 317>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC50_enable of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 327>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC49_out_7 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 337>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC48_enable of module CLKBUFX2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 347>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC47_n_43 of module CLKBUFX12, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 357>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC46_enable of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 367>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC45_n_35 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 377>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC44_n_43 of module CLKBUFX12, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 387>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC43_n_30 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 397>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC42_n_25 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 407>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC41_n_15 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 417>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC40_n_20 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 427>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC39_enable of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 437>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC38_out_7 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 447>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC37_n_35 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 457>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC36_n_19 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 467>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC35_n_29 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 477>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC34_n_30 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 487>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC33_n_20 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 497>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC32_enable of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 507>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC31_out_7 of module CLKBUFX2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 517>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC30_reset of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 527>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC29_out_6 of module CLKBUFX2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 537>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC28_n_39 of module CLKBUFX12, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 547>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC27_n_29 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 557>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC26_n_24 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 567>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC25_n_34 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 577>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC24_out_2 of module CLKBUFX32, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 587>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC22_out_3 of module CLKBUFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 597>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC21_FE_OFN7_out_0 of module CLKBUFX2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 607>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC20_FE_OFN6_out_1 of module CLKBUFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 617>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC19_enable of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 627>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC18_FE_OFN3_out_4 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 637>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC17_FE_OFN1_out_6 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 647>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC16_FE_OFN2_out_5 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 657>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC15_FE_OFN0_out_7 of module CLKBUFX2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 667>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC14_reset of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 677>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC13_n_14 of module CLKBUFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 687>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC12_enable of module CLKBUFX2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 697>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_PHC11_reset of module CLKBUFX2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 707>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.CTS_cdb_buf_00008 of module BUFX2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 717>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_OFC10_out_0 of module CLKBUFX16, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 727>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_OFC9_out_1 of module INVX16, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 737>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_OFC8_out_1 of module INVX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 747>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_OFC5_out_2 of module CLKBUFX16, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 757>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_OFC4_out_3 of module CLKBUFX16, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 767>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_OFC3_out_4 of module CLKBUFX16, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 777>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_OFC2_out_5 of module CLKBUFX16, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 787>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_OFC1_out_6 of module CLKBUFX16, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 797>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.FE_OFC0_out_7 of module CLKBUFX16, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 807>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[7]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 817>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[7]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 818>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[7]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 822>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[7]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 823>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[7]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 824>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[7]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 825>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g238__2398 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 834>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g238__2398 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 835>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[6]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 845>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[6]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 846>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[6]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 850>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[6]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 851>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[6]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 852>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[6]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 853>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g240__5107 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 862>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g240__5107 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 863>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g240__5107 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 864>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g240__5107 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 865>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g240__5107 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 866>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g240__5107 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 867>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g240__5107 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 868>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g240__5107 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 869>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g240__5107 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 870>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g240__5107 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 871>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g240__5107 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 872>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g240__5107 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 873>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g241__6260 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 883>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g241__6260 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 884>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g242__4319 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 894>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g242__4319 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 895>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g242__4319 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 896>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g242__4319 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 897>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g242__4319 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 898>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g242__4319 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 899>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g242__4319 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 900>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g242__4319 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 901>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g242__4319 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 902>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g242__4319 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 903>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g242__4319 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 904>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g242__4319 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 905>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[5]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 915>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[5]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 916>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[5]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 920>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[5]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 921>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[5]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 922>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[5]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 923>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g243__8428 of module XOR2X1, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 932>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g243__8428 of module XOR2X1, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 933>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g243__8428 of module XOR2X1, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 934>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g243__8428 of module XOR2X1, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 935>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g246__5526 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 945>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g246__5526 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 946>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g245__6783 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 956>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g245__6783 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 957>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g245__6783 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 958>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g245__6783 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 959>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g245__6783 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 960>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g245__6783 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 961>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[4]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 971>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[4]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 972>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[4]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 976>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[4]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 977>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[4]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 978>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[4]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 979>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g247__3680 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 988>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g247__3680 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 989>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g247__3680 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 990>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g247__3680 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 991>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g247__3680 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 992>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g247__3680 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 993>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g247__3680 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 994>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g247__3680 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 995>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g247__3680 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 996>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g247__3680 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 997>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g247__3680 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 998>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g247__3680 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 999>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g250__1617 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1009>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g250__1617 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1010>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g249__2802 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1020>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g249__2802 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1021>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g249__2802 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1022>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g249__2802 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1023>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g249__2802 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1024>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g249__2802 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1025>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[3]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1035>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[3]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1036>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[3]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1040>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[3]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1041>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[3]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1042>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[3]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1043>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g251__1705 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1052>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g251__1705 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1053>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g251__1705 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1054>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g251__1705 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1055>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g251__1705 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1056>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g251__1705 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1057>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g251__1705 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1058>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g251__1705 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1059>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g251__1705 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1060>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g251__1705 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1061>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g251__1705 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1062>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g251__1705 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1063>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g254__5122 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1073>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g254__5122 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1074>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g253__8246 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1084>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g253__8246 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1085>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g253__8246 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1086>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g253__8246 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1087>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g253__8246 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1088>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g253__8246 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1089>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g255__7098 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1099>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g255__7098 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1100>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g255__7098 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1101>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g255__7098 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1102>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g255__7098 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1103>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g255__7098 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1104>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g255__7098 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1105>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g255__7098 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1106>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g255__7098 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1107>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g255__7098 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1108>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g255__7098 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1109>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g255__7098 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1110>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[2]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1120>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[2]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1121>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[2]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1125>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[2]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1126>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[2]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1127>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[2]  of module DFX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1128>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g258__6131 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1137>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g258__6131 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1138>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g257__1881 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1148>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g257__1881 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1149>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g257__1881 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1150>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g257__1881 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1151>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g257__1881 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1152>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g257__1881 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1153>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[1]  of module DFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1163>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[1]  of module DFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1164>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[1]  of module DFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1168>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[1]  of module DFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1169>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[1]  of module DFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1170>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[1]  of module DFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1171>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g259__5115 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1180>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g259__5115 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1181>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g259__5115 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1182>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g259__5115 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1183>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g259__5115 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1184>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g259__5115 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1185>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g259__5115 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1186>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g259__5115 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1187>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g259__5115 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1188>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g259__5115 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1189>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g259__5115 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1190>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g259__5115 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1191>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g262__7482 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1201>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g262__7482 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1202>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g261__4733 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1212>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g261__4733 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1213>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g261__4733 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1214>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g261__4733 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1215>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g261__4733 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1216>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g261__4733 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1217>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[0]  of module DFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1227>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[0]  of module DFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1228>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[0]  of module DFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1232>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[0]  of module DFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1233>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[0]  of module DFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1234>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.\out_reg[0]  of module DFX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1235>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g263__6161 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1244>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g263__6161 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1245>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g263__6161 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1246>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g263__6161 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1247>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g263__6161 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1248>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g263__6161 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1249>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g263__6161 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1250>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g263__6161 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1251>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g263__6161 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1252>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g263__6161 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1253>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g263__6161 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1254>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g263__6161 of module AOI22X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1255>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g266__9315 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1265>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g266__9315 of module NOR2X3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1266>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g265__9945 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1276>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g265__9945 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1277>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g265__9945 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1278>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g265__9945 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1279>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g265__9945 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1280>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g265__9945 of module HAX3, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1281>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g267__2883 of module XNOR2X2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1291>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g267__2883 of module XNOR2X2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1292>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g267__2883 of module XNOR2X2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1293>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g267__2883 of module XNOR2X2, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1294>.
+xmelab: *W,SDFNSB: Attempt to annotate specify block data of instance counter_tb.I0.g285 of module CLKINVX4, which has no specify block </home/saul/projects/AMS35_DIG_TEST/my_counter/innovus/output/design_slow.sdf, line 1304>.
+	Annotation completed with 0 Errors and 257 Warnings
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,816|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC65_reset.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|10): SDF annotation on  segment 'counter_tb.I0.g262__7482.B'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|7): SDF annotation on  segment 'counter_tb.I0.g262__7482.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,329|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC64_reset.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|10): SDF annotation on  segment 'counter_tb.I0.g246__5526.B'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|7): SDF annotation on  segment 'counter_tb.I0.g246__5526.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|10): SDF annotation on  segment 'counter_tb.I0.g250__1617.B'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|7): SDF annotation on  segment 'counter_tb.I0.g250__1617.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|10): SDF annotation on  segment 'counter_tb.I0.g241__6260.B'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|7): SDF annotation on  segment 'counter_tb.I0.g241__6260.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|10): SDF annotation on  segment 'counter_tb.I0.g238__2398.B'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|7): SDF annotation on  segment 'counter_tb.I0.g238__2398.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|10): SDF annotation on  segment 'counter_tb.I0.g258__6131.B'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|7): SDF annotation on  segment 'counter_tb.I0.g258__6131.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC63_reset.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC60_reset.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC62_reset.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC61_enable.A'  will be ignored.
+input  A1, A2, B1, B2;
+            |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|12): SDF annotation on  segment 'counter_tb.I0.g242__4319.A2'  will be ignored.
+input  A1, A2, B1, B2;
+                |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|16): SDF annotation on  segment 'counter_tb.I0.g242__4319.B1'  will be ignored.
+input  A1, A2, B1, B2;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|8): SDF annotation on  segment 'counter_tb.I0.g242__4319.A1'  will be ignored.
+input  A1, A2, B1, B2;
+                    |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|20): SDF annotation on  segment 'counter_tb.I0.g242__4319.B2'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC52_reset.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,521|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC59_n_14.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC54_n_14.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,288|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC58_enable.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,461|10): SDF annotation on  segment 'counter_tb.I0.g267__2883.B'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,461|7): SDF annotation on  segment 'counter_tb.I0.g267__2883.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC57_reset.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC56_n_29.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC35_n_29.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC55_n_19.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC36_n_19.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC13_n_14.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,329|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC53_enable.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,873|7): SDF annotation on  segment 'counter_tb.I0.g285.A'  will be ignored.
+input  A1, A2, B1, B2;
+            |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|12): SDF annotation on  segment 'counter_tb.I0.g247__3680.A2'  will be ignored.
+input  A1, A2, B1, B2;
+                |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|16): SDF annotation on  segment 'counter_tb.I0.g247__3680.B1'  will be ignored.
+input  A1, A2, B1, B2;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|8): SDF annotation on  segment 'counter_tb.I0.g247__3680.A1'  will be ignored.
+input  A1, A2, B1, B2;
+                    |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|20): SDF annotation on  segment 'counter_tb.I0.g247__3680.B2'  will be ignored.
+input  A1, A2, B1, B2;
+            |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|12): SDF annotation on  segment 'counter_tb.I0.g255__7098.A2'  will be ignored.
+input  A1, A2, B1, B2;
+                |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|16): SDF annotation on  segment 'counter_tb.I0.g255__7098.B1'  will be ignored.
+input  A1, A2, B1, B2;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|8): SDF annotation on  segment 'counter_tb.I0.g255__7098.A1'  will be ignored.
+input  A1, A2, B1, B2;
+                    |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|20): SDF annotation on  segment 'counter_tb.I0.g255__7098.B2'  will be ignored.
+input  A1, A2, B1, B2;
+            |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|12): SDF annotation on  segment 'counter_tb.I0.g263__6161.A2'  will be ignored.
+input  A1, A2, B1, B2;
+                |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|16): SDF annotation on  segment 'counter_tb.I0.g263__6161.B1'  will be ignored.
+input  A1, A2, B1, B2;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|8): SDF annotation on  segment 'counter_tb.I0.g263__6161.A1'  will be ignored.
+input  A1, A2, B1, B2;
+                    |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|20): SDF annotation on  segment 'counter_tb.I0.g263__6161.B2'  will be ignored.
+input  A1, A2, B1, B2;
+            |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|12): SDF annotation on  segment 'counter_tb.I0.g259__5115.A2'  will be ignored.
+input  A1, A2, B1, B2;
+                |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|16): SDF annotation on  segment 'counter_tb.I0.g259__5115.B1'  will be ignored.
+input  A1, A2, B1, B2;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|8): SDF annotation on  segment 'counter_tb.I0.g259__5115.A1'  will be ignored.
+input  A1, A2, B1, B2;
+                    |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|20): SDF annotation on  segment 'counter_tb.I0.g259__5115.B2'  will be ignored.
+input  A1, A2, B1, B2;
+            |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|12): SDF annotation on  segment 'counter_tb.I0.g251__1705.A2'  will be ignored.
+input  A1, A2, B1, B2;
+                |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|16): SDF annotation on  segment 'counter_tb.I0.g251__1705.B1'  will be ignored.
+input  A1, A2, B1, B2;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|8): SDF annotation on  segment 'counter_tb.I0.g251__1705.A1'  will be ignored.
+input  A1, A2, B1, B2;
+                    |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|20): SDF annotation on  segment 'counter_tb.I0.g251__1705.B2'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,329|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC48_enable.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,329|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC11_reset.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,816|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC51_n_45.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC50_enable.A'  will be ignored.
+input  A1, A2, B1, B2;
+            |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|12): SDF annotation on  segment 'counter_tb.I0.g240__5107.A2'  will be ignored.
+input  A1, A2, B1, B2;
+                |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|16): SDF annotation on  segment 'counter_tb.I0.g240__5107.B1'  will be ignored.
+input  A1, A2, B1, B2;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|8): SDF annotation on  segment 'counter_tb.I0.g240__5107.A1'  will be ignored.
+input  A1, A2, B1, B2;
+                    |
+xmelab: *W,SDFNMX2 (./netlist.vams,606|20): SDF annotation on  segment 'counter_tb.I0.g240__5107.B2'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC49_out_7.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,329|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC31_out_7.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,816|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC47_n_43.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC46_enable.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,329|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC12_enable.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC45_n_35.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,816|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC44_n_43.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC43_n_30.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC42_n_25.A'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|7): SDF annotation on  segment 'counter_tb.I0.g254__5122.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|10): SDF annotation on  segment 'counter_tb.I0.g254__5122.B'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC41_n_15.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC40_n_20.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC39_enable.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC38_out_7.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC37_n_35.A'  will be ignored.
+input  CP, D;
+           |
+xmelab: *W,SDFNMX2 (./netlist.vams,557|11): SDF annotation on  segment 'counter_tb.I0.\out_reg[1] .D'  will be ignored.
+input  CP, D;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,557|8): SDF annotation on  segment 'counter_tb.I0.\out_reg[1] .CP'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC27_n_29.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC34_n_30.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC33_n_20.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC32_enable.A'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,756|7): SDF annotation on  segment 'counter_tb.I0.g243__8428.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,756|10): SDF annotation on  segment 'counter_tb.I0.g243__8428.B'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC30_reset.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,329|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC29_out_6.A'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,719|7): SDF annotation on  segment 'counter_tb.I0.g245__6783.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,719|10): SDF annotation on  segment 'counter_tb.I0.g245__6783.B'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,816|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC28_n_39.A'  will be ignored.
+input  CP, D;
+           |
+xmelab: *W,SDFNMX2 (./netlist.vams,637|11): SDF annotation on  segment 'counter_tb.I0.\out_reg[5] .D'  will be ignored.
+input  CP, D;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,637|8): SDF annotation on  segment 'counter_tb.I0.\out_reg[5] .CP'  will be ignored.
+input  CP, D;
+           |
+xmelab: *W,SDFNMX2 (./netlist.vams,637|11): SDF annotation on  segment 'counter_tb.I0.\out_reg[3] .D'  will be ignored.
+input  CP, D;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,637|8): SDF annotation on  segment 'counter_tb.I0.\out_reg[3] .CP'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC26_n_24.A'  will be ignored.
+input  CP, D;
+           |
+xmelab: *W,SDFNMX2 (./netlist.vams,637|11): SDF annotation on  segment 'counter_tb.I0.\out_reg[2] .D'  will be ignored.
+input  CP, D;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,637|8): SDF annotation on  segment 'counter_tb.I0.\out_reg[2] .CP'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC25_n_34.A'  will be ignored.
+input  CP, D;
+           |
+xmelab: *W,SDFNMX2 (./netlist.vams,637|11): SDF annotation on  segment 'counter_tb.I0.\out_reg[4] .D'  will be ignored.
+input  CP, D;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,637|8): SDF annotation on  segment 'counter_tb.I0.\out_reg[4] .CP'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,686|7): SDF annotation on  segment 'counter_tb.I0.FE_OFC5_out_2.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,288|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC24_out_2.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,789|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC22_out_3.A'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,719|7): SDF annotation on  segment 'counter_tb.I0.g257__1881.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,719|10): SDF annotation on  segment 'counter_tb.I0.g257__1881.B'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,329|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC21_FE_OFN7_out_0.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,719|10): SDF annotation on  segment 'counter_tb.I0.g265__9945.B'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,719|7): SDF annotation on  segment 'counter_tb.I0.g265__9945.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,789|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC20_FE_OFN6_out_1.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,436|7): SDF annotation on  segment 'counter_tb.I0.FE_OFC8_out_1.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC19_enable.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC18_FE_OFN3_out_4.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,686|7): SDF annotation on  segment 'counter_tb.I0.FE_OFC3_out_4.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC17_FE_OFN1_out_6.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,686|7): SDF annotation on  segment 'counter_tb.I0.FE_OFC1_out_6.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC16_FE_OFN2_out_5.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,686|7): SDF annotation on  segment 'counter_tb.I0.FE_OFC2_out_5.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,329|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC15_FE_OFN0_out_7.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,686|7): SDF annotation on  segment 'counter_tb.I0.FE_OFC0_out_7.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,379|7): SDF annotation on  segment 'counter_tb.I0.FE_PHC14_reset.A'  will be ignored.
+input  CP, D;
+           |
+xmelab: *W,SDFNMX2 (./netlist.vams,557|11): SDF annotation on  segment 'counter_tb.I0.\out_reg[0] .D'  will be ignored.
+input  CP, D;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,557|8): SDF annotation on  segment 'counter_tb.I0.\out_reg[0] .CP'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|10): SDF annotation on  segment 'counter_tb.I0.g266__9315.B'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,494|7): SDF annotation on  segment 'counter_tb.I0.g266__9315.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,846|7): SDF annotation on  segment 'counter_tb.I0.CTS_cdb_buf_00008.A'  will be ignored.
+input  CP, D;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,637|8): SDF annotation on  segment 'counter_tb.I0.\out_reg[7] .CP'  will be ignored.
+input  CP, D;
+           |
+xmelab: *W,SDFNMX2 (./netlist.vams,637|11): SDF annotation on  segment 'counter_tb.I0.\out_reg[7] .D'  will be ignored.
+input  CP, D;
+        |
+xmelab: *W,SDFNMX2 (./netlist.vams,637|8): SDF annotation on  segment 'counter_tb.I0.\out_reg[6] .CP'  will be ignored.
+input  CP, D;
+           |
+xmelab: *W,SDFNMX2 (./netlist.vams,637|11): SDF annotation on  segment 'counter_tb.I0.\out_reg[6] .D'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,406|7): SDF annotation on  segment 'counter_tb.I0.FE_OFC9_out_1.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,686|7): SDF annotation on  segment 'counter_tb.I0.FE_OFC10_out_0.A'  will be ignored.
+input  A;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,686|7): SDF annotation on  segment 'counter_tb.I0.FE_OFC4_out_3.A'  will be ignored.
+output [7:0] out;
+               |
+xmelab: *W,SDFNMX2 (./netlist.vams,26|15): SDF annotation on  segment 'counter_tb.I0.out'  will be ignored.
+output [7:0] out;
+               |
+xmelab: *W,SDFNMX2 (./netlist.vams,26|15): SDF annotation on  segment 'counter_tb.I0.out'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,719|7): SDF annotation on  segment 'counter_tb.I0.g249__2802.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,719|10): SDF annotation on  segment 'counter_tb.I0.g249__2802.B'  will be ignored.
+output [7:0] out;
+               |
+xmelab: *W,SDFNMX2 (./netlist.vams,26|15): SDF annotation on  segment 'counter_tb.I0.out'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,719|7): SDF annotation on  segment 'counter_tb.I0.g253__8246.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,719|10): SDF annotation on  segment 'counter_tb.I0.g253__8246.B'  will be ignored.
+output [7:0] out;
+               |
+xmelab: *W,SDFNMX2 (./netlist.vams,26|15): SDF annotation on  segment 'counter_tb.I0.out'  will be ignored.
+output [7:0] out;
+               |
+xmelab: *W,SDFNMX2 (./netlist.vams,26|15): SDF annotation on  segment 'counter_tb.I0.out'  will be ignored.
+input  A, B;
+       |
+xmelab: *W,SDFNMX2 (./netlist.vams,719|7): SDF annotation on  segment 'counter_tb.I0.g261__4733.A'  will be ignored.
+input  A, B;
+          |
+xmelab: *W,SDFNMX2 (./netlist.vams,719|10): SDF annotation on  segment 'counter_tb.I0.g261__4733.B'  will be ignored.
+output [7:0] out;
+               |
+xmelab: *W,SDFNMX2 (./netlist.vams,26|15): SDF annotation on  segment 'counter_tb.I0.out'  will be ignored.
+output [7:0] out;
+               |
+xmelab: *W,SDFNMX2 (./netlist.vams,26|15): SDF annotation on  segment 'counter_tb.I0.out'  will be ignored.
+output [7:0] out;
+               |
+xmelab: *W,SDFNMX2 (./netlist.vams,26|15): SDF annotation on  segment 'counter_tb.I0.out'  will be ignored.
+	Building instance overlay tables: .................... Done
+	Using implicit TMP libraries; associated with library COUNTER
+	Generating native compiled code:
+		COUNTER.stimulus_counter:verilogams <0x2235cee1>
+			streams:   2, words:  1876
+		connectLib.L2E_2:module <0x398761a7>
+			streams:  15, words:  8739
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:               131      44
+		Registers:              66     241
+		Scalar wires:           10       -
+		Vectored wires:          3       -
+		Always blocks:           7      77
+		Initial blocks:         37     121
+		Cont. assignments:       3      21
+		Interconnect:          786       -
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: COUNTER.counter_tb:config
+xmelab: Memory Usage - Final: 61.2M, Peak: 232.0M, Peak virtual: 342.4M
+xmelab: CPU Usage - 0.1s system + 0.1s user = 0.2s total (0.2s, 84.8% cpu)
+xmelab: ANNOTATION Time - 0.0s
+Loading snapshot COUNTER.counter_tb:config .................... Done
+Simulating in AMS-SIE mode...
+	Starting analog simulation engine...
+AMSD Flexible Release Matrix --- using Spectre from installation:
+    /opt/tools/cadence/installs/SPECTRE241/tools/bin/spectre
+AMSD: Using spectre solver with arguments: -ahdllibdir /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB +logstatus +aps.
+xmsim: Warning from spectre.
+xmsim:     The environment variable CDS_AHDLCMI_ENABLE is no longer supported.
+xmsim:         Therefore, the simulator will use the default compiled C code flow.
+xcelium> source /opt/tools/cadence/installs/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> source /opt/tools/cadence/installs/XCELIUM2409/tools/xcelium/files/amsrc
+xcelium> 
+xcelium> # This is the NC-SIM(R) probe command file
+xcelium> # used in the AMS-ADE integration.
+xcelium> 
+xcelium> 
+xcelium> #
+xcelium> # Database settings
+xcelium> #
+xcelium> if { [info exists ::env(AMS_RESULTS_DIR) ] } { set AMS_RESULTS_DIR $env(AMS_RESULTS_DIR)} else {set AMS_RESULTS_DIR "../psf"}
+../psf
+xcelium> database -open ams_database -into ${AMS_RESULTS_DIR} -default
+Created default SHM database ams_database
+xcelium> 
+xcelium> #
+xcelium> # Probe settings
+xcelium> #
+xcelium> probe -create -emptyok -database ams_database {counter_tb.enable}
+Created probe 1
+xcelium> probe -create -emptyok -database ams_database {counter_tb.clk}
+Created probe 2
+xcelium> probe -create -emptyok -database ams_database {counter_tb.reset}
+Created probe 3
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[7]}
+Created probe 4
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[6]}
+Created probe 5
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[5]}
+Created probe 6
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[4]}
+Created probe 7
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[3]}
+Created probe 8
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[2]}
+Created probe 9
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[1]}
+Created probe 10
+xcelium> probe -create -emptyok -database ams_database {counter_tb.out[0]}
+Created probe 11
+xcelium> 
+xcelium> run
+
+Spectre (R) Circuit Simulator
+Version 24.1.0.288.isr5 64bit -- 3 Apr 2025
+Copyright (C) 1989-2025 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: saul   Host: edatools   HostID: 11AC0200   PID: 206567
+Memory  available: 55.9855 GB  physical: 67.1571 GB
+Linux   : Rocky Linux release 8.10 (Green Obsidian)
+CPU Type: 11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [800.0] (  8 ),  1 [993.9] (  9 ),  2 [800.0] ( 10 )
+                 3 [800.0] ( 11 ),  4 [3313.9] ( 12 ),  5 [4629.4] ( 13 )
+                 6 [800.0] ( 14 ),  7 [2498.0] ( 15 )
+        
+System load averages (1min, 5min, 15min) : 1.0 %, 0.9 %, 1.0 %
+Hyperthreading is enabled
+HPC is enabled
+
+
+Simulating `spiceModels.ams' on edatools at 11:15:52 PM, Thur Feb 19, 2026 (process id: 206567).
+Current working directory: /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist
+Command line:
+    /opt/tools/cadence/installs/SPECTRE241/tools/bin/spectre -64  \
+        spiceModels.ams +config  \
+        /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/ams.cfg  \
+        -ahdllibdir  \
+        /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB  \
+        +logstatus +aps -raw ../psf  \
+        -I/home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/  \
+        +ams_control=xcelium.d/AMSD/ams_ctrl/ams_ctrl_206219_edatools
+Spectre Licensing Information:
+Spectre [23:15:52.121746] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se:29000@lic06.ug.kth.se
+
+Spectre Licensing Information:
+Spectre [23:15:52.030569] Periodic Lic check successful
+
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/spiceModels.ams
+
+Notice from spectre during circuit read-in.
+    Configuration file used: `/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/ams.cfg'.
+
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB/connectLib__L2E_2__module__0x10000001_behavioral.va
+
+Warning from spectre during AHDL read-in.
+    WARNING (VACOMP-2435): The environment variable CDS_AHDLCMI_ENABLE is no longer supported. Therefore, the simulator will use the default compiled C code flow.
+
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.vams
+Reading file:  /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/spiceModels.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/soac.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/processOption.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/process.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/soac.va
+Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading file:  /opt/pdk/ams/410/spectre/c35/processOption/C35B4C3.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/cmos53.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/res.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/cap.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/bip.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/ind.scs
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/esddiode.scs
+Reading file:  /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/amsControlSpectre.scs
+Reading file:  /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/1/COUNTER:counter_tb:1/netlist/.amsbind.scs
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/ams.cfg
+Time for NDB Parsing: CPU = 91.392 ms, elapsed = 125.64 ms.
+Time accumulated: CPU = 153.961 ms, elapsed = 125.641 ms.
+Peak resident memory used = 178 Mbytes.
+
+Opening directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB/ (775)
+Created directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB//1ccf0119a8c6d669b7c14480888dbd47.connectLib__L2E_2__module__0x10000001_behavioral.ahdlcmi/ (775)
+Reading file:  /home/saul/projects/IL2244/Sim/TOP_2D/top_2d__tb/adexl/results/data/Interactive.0/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB/1ccf0119a8c6d669b7c14480888dbd47.connectLib__L2E_2__module__0x10000001_behavioral.ahdlcmi/Linux-64/obj/optimize/5.0/libahdlcmi_connectLib__L2E_2__module__0x10000001_behavioral.so
+Created directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB//1ccf0119a8c6d669b7c14480888dbd47.connectLib__L2E_2__module__0x10000001_behavioral.ahdlcmi/Linux-64/obj/optimize/5.0 
+Copying files from directory /home/saul/projects/IL2244/Sim/TOP_2D/top_2d__tb/adexl/results/data/Interactive.0/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB/1ccf0119a8c6d669b7c14480888dbd47.connectLib__L2E_2__module__0x10000001_behavioral.ahdlcmi/Linux-64/ to directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB//1ccf0119a8c6d669b7c14480888dbd47.connectLib__L2E_2__module__0x10000001_behavioral.ahdlcmi/Linux-64/
+Finished copying files from /home/saul/projects/IL2244/Sim/TOP_2D/top_2d__tb/adexl/results/data/Interactive.0/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB/1ccf0119a8c6d669b7c14480888dbd47.connectLib__L2E_2__module__0x10000001_behavioral.ahdlcmi/Linux-64/ to /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB//1ccf0119a8c6d669b7c14480888dbd47.connectLib__L2E_2__module__0x10000001_behavioral.ahdlcmi/Linux-64/.
+The simulator has reused the existing Verilog-A libraries for this simulation run. If you do not want to use these libraries, set the 'CDS_AHDL_REUSE_LIB' environment variable to 'NO' and rerun the simulation.
+Existing shared object for module connectLib__L2E_2__module__0x10000001_behavioral is up to date.
+Installed compiled interface for connectLib__L2E_2__module__0x10000001_behavioral.
+Opening directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB/ (775)
+Created directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB//3c9333c892e7ca8b855fbd0eadea8b27.modp_ahdl.ahdlcmi/ (775)
+Created directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB//3c9333c892e7ca8b855fbd0eadea8b27.modp_ahdl.ahdlcmi/Linux-64/ (775)
+Compiling ahdlcmi module library for modp_ahdl.
+Finished compilation in 682 ms (elapsed) for modp_ahdl.
+Installed compiled interface for modp_ahdl.
+Opening directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB/ (775)
+Created directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB//3c9333c892e7ca8b855fbd0eadea8b27.modn_ahdl.ahdlcmi/ (775)
+Created directory /home/saul/projects/AMS35_DIG_TEST/my_counter/virtuoso/Sim/COUNTER/counter_tb/adexl/results/data/Interactive.3/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB//3c9333c892e7ca8b855fbd0eadea8b27.modn_ahdl.ahdlcmi/Linux-64/ (775)
+Compiling ahdlcmi module library for modn_ahdl.
+Finished compilation in 671 ms (elapsed) for modn_ahdl.
+Installed compiled interface for modn_ahdl.
+Time for Elaboration: CPU = 182.978 ms, elapsed = 1.55273 s.
+Time accumulated: CPU = 336.986 ms, elapsed = 1.67842 s.
+Peak resident memory used = 216 Mbytes.
+
+
+Notice from spectre during hierarchy flattening.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+*****************************************************************************************
+* 
+* INFO: AMS_processOption = C35B4C3
+* 
+* INFO: Valid Modules  PIP VG5 HIRES
+* 
+*****************************************************************************************
+
+
+Time for EDB Visiting: CPU = 23.361 ms, elapsed = 23.361 ms.
+Time accumulated: CPU = 360.41 ms, elapsed = 1.70184 s.
+Peak resident memory used = 217 Mbytes.
+
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/mdl/lib/64bit/libSpectreEH_sh.so ...
+
+Warning from spectre during initial setup.
+    WARNING (SPECTRE-16460): SOAC_cvarm_vspsub:Specified subcircuit master `cvarm' was not found.
+    WARNING (SPECTRE-16462): SOAC_cvarm_vspsub:Error in specification of subcircuit master. Assert is ignored.
+    WARNING (SPECTRE-16460): SOAC_cvarm_vbs:Specified subcircuit master `cvarm' was not found.
+    WARNING (SPECTRE-16462): SOAC_cvarm_vbs:Error in specification of subcircuit master. Assert is ignored.
+    WARNING (SPECTRE-16460): SOAC_cvarm_vgb:Specified subcircuit master `cvarm' was not found.
+    WARNING (SPECTRE-16462): SOAC_cvarm_vgb:Error in specification of subcircuit master. Assert is ignored.
+    WARNING (SPECTRE-16460): SOAC_cvart_vspsub:Specified subcircuit master `cvart' was not found.
+    WARNING (SPECTRE-16462): SOAC_cvart_vspsub:Error in specification of subcircuit master. Assert is ignored.
+    WARNING (SPECTRE-16460): SOAC_cvart_vbs:Specified subcircuit master `cvart' was not found.
+        Further occurrences of this warning will be suppressed.
+    WARNING (SPECTRE-16462): SOAC_cvart_vbs:Error in specification of subcircuit master. Assert is ignored.
+        Further occurrences of this warning will be suppressed.
+Notice from spectre during initial setup.
+    Ignorevaref=yes is ignored since all nodes are connected to Verilog-A modules.
+Notice from spectre during topology check.
+    No connections to node `vdd!'.
+    Only one connection to the following 754 nodes:
+        counter_tb.I0.FE_PHC24_out_2.M_i_3_2_turbo_m2.psub!
+        counter_tb.I0.FE_PHC24_out_2.M_i_3_1.psub!
+        counter_tb.I0.FE_PHC24_out_2.M_i_1_0_turbo_m4.psub!
+        counter_tb.I0.FE_PHC24_out_2.M_i_1_1_turbo_m4.psub!
+        counter_tb.I0.FE_PHC24_out_2.M_i_2_0.psub!
+        Further occurrences of this notice will be suppressed.
+    No DC path from node `vdd!' to ground, Gmin installed to provide path.
+
+
+Netlist title:
+        //
+
+
+Global user options:
+               temp = 27
+            vabstol = 1e-06
+            iabstol = 1e-12
+           homotopy = 5
+              limit = delta
+         compatible = spice2
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+             pivrel = 0.001
+     checklimitdest = psf
+     enable_pre_ver = yes
+      ignorezerovar = yes
+             rawfmt = sst2
+               save = selected
+               tnom = 27
+              scale = 1
+             scalem = 1
+             reltol = 0.0001
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 1447
+            bsim3v3 809   
+connectLib__L2E_2__module__0x10000001_behavioral 3     
+          modn_ahdl 389   
+          modp_ahdl 420   
+            vsource 2     
+
+Analysis and control statement inventory:
+               info 4     
+               tran 1     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 11    
+
+Design checks inventory:
+          paramtest 810   
+             assert 175   
+
+
+Notice from spectre during initial setup.
+    APS enabled.
+    1 notice suppressed.
+    2 warnings suppressed.
+
+Spectre Licensing Information:
+Spectre [23:15:54.513698] Periodic Lic check successful
+
+
+Notice from spectre.
+    Multithreading enabled: 8 threads in the system with 16 available processors.
+
+Time for parsing: CPU = 102.546 ms, elapsed = 311.169 ms.
+Time accumulated: CPU = 463 ms, elapsed = 2.01305 s.
+Peak resident memory used = 237 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+   -   (APS) Multi-threading. The recommended number of threads is 4, consider adding +mt=4 on command line.
+~~~~~~~~~~~~~~~~~~~~~~
+
+Notice from spectre during transient analysis `tran'.
+    No checklimit analysis defined for asserts. A default checklimit analysis 'SpectreChecklimitAnal' has been created with all asserts enabled.
+
+
+***********************************************
+Transient Analysis `tran': time = (0 s -> 1 us)
+***********************************************
+
+Notice from spectre during IC analysis, during transient analysis `tran'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 244.209 ms, elapsed = 41.0309 ms.
+
+Opening the AMSSST2 file ../psf/psf.trn ...
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 1 us
+    step = 1 ns
+    maxstep = 20 ns
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = liberal
+    method = trapgear2
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+    rabsshort = 1 mOhm
+
+
+Output and IC/nodeset summary:
+                 save   11      (voltage)
+
+    tran: time = 25.43 ns    (2.54 %), step = 1.789 ns     (179 m%)
+    tran: time = 75.37 ns    (7.54 %), step = 985.9 ps    (98.6 m%)
+    tran: time = 125.9 ns    (12.6 %), step = 2.173 ns     (217 m%)
+    tran: time = 175.9 ns    (17.6 %), step = 964.2 ps    (96.4 m%)
+    tran: time = 225.3 ns    (22.5 %), step = 1.775 ns     (177 m%)
+    tran: time = 275.9 ns    (27.6 %), step = 1.158 ns     (116 m%)
+    tran: time = 327.9 ns    (32.8 %), step = 3.002 ns     (300 m%)
+    tran: time = 375.3 ns    (37.5 %), step = 934.4 ps    (93.4 m%)
+    tran: time = 425.4 ns    (42.5 %), step = 1.786 ns     (179 m%)
+    tran: time = 476 ns      (47.6 %), step = 1.179 ns     (118 m%)
+    tran: time = 525.9 ns    (52.6 %), step = 2.159 ns     (216 m%)
+    tran: time = 575.8 ns    (57.6 %), step = 996.7 ps    (99.7 m%)
+    tran: time = 625.3 ns    (62.5 %), step = 1.777 ns     (178 m%)
+    tran: time = 675.8 ns    (67.6 %), step = 1.139 ns     (114 m%)
+    tran: time = 727.8 ns    (72.8 %), step = 2.963 ns     (296 m%)
+    tran: time = 775.3 ns    (77.5 %), step = 936.8 ps    (93.7 m%)
+    tran: time = 825.3 ns    (82.5 %), step = 1.742 ns     (174 m%)
+    tran: time = 875.8 ns    (87.6 %), step = 1.136 ns     (114 m%)
+    tran: time = 925.9 ns    (92.6 %), step = 2.176 ns     (218 m%)
+    tran: time = 975.4 ns    (97.5 %), step = 703.5 ps    (70.4 m%)
+
+The analog simulator has reached stop time, please use `analog -stop <new stop time>' to extend the analog stop time.
+Simulation stopped via transient analysis stoptime at time 1 US
+Memory Usage - Current physical: 92.5M, Current virtual: 361.1M, Peak physical: 92.5M
+CPU Usage - 0.2s system + 0.2s user = 0.4s total (2.4% cpu)
+xcelium> exit
+Number of accepted tran steps =             12478
+
+Maximum value achieved for any signal of each quantity: 
+V: V(counter_tb.I0.out_reg[5].net7) = 3.677 V
+I: I(counter_tb.V1:p) = 9.206 mA
+If your circuit contains signals of the same quantity that are vastly different in size (such as high voltage circuitry combined with low voltage control circuitry), you should consider specifying global option `bin_relref=yes'.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Post-Transient Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   -   To further speed up simulation, consider
+          add ++aps on command line
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+During simulation, the CPU load for active processors is :
+         0 (30.1 %)      1 (33.8 %)      2 (41.3 %)      3 (29.2 %)
+         4 (24.5 %)      5 (34.8 %)      6 (34.3 %)      7 (19.9 %)
+         8 (37.5 %)      9 (34.3 %)     10 (26.2 %)     11 (38.5 %)
+        12 (50.4 %)     13 (53.2 %)     14 (28.5 %)     15 (49.1 %)
+        Total: 565.6%
+Initial condition solution time: CPU = 244.268 ms, elapsed = 41.0588 ms.
+Intrinsic tran analysis time:    CPU = 81.7946 s, elapsed = 13.8217 s.
+
+**** AMSD: Mixed-Signal Activity Statistics ****
+Number of A-to-D events:                       0
+  Number of A-to-D events in IEs:              0
+Number of D-to-A events:                     112
+  Number of D-to-A events in IEs:            112
+Number of VHDL-AMS Breaks:                     0
+Number of direct digital accesses:               0
+
+**** AMSD: IE Additional Activity Statistics ****
+                                          Detected IEs,    Reporting IEs / Total IEs
+Number of IEs with D-to-A X edge:                    3,    3/3
+Number of IEs with D-to-A Z edge:                    0,    3/3
+Number of IEs with A-to-D X edge:                    0,    3/3
+Number of IEs with A-to-D Z edge:                    0,    3/3
+List of IEs with max number of D-to-A edges:         1,    3/3
+   counter_tb.clk__L2E_2__logic    (102)
+List of IEs with max number of A-to-D edges:         1,    3/3
+   counter_tb.clk__L2E_2__logic    (0)
+Number of IEs with narrow/lost D-to-A pulses:        0
+List of IEs with max narrow/lost D-to-A pulses:      1,    3/3
+   counter_tb.clk__L2E_2__logic    (0)
+List of IEs with Vin exceeded limit:                 0,    0/3
+List of IEs with Vdd exceeded limit:                 0,    0/3
+List of IEs with port current reached ilimit:        0,    0/3
+
+Total time required for tran analysis `tran': CPU = 82.085 s (1m  22.1s), elapsed = 13.9146 s, util. = 590%.
+Time accumulated: CPU = 82.5564 s (1m  22.6s), elapsed = 15.9509 s.
+Peak resident memory used = 249 Mbytes.
+
+finalTimeOP: writing operating point information to rawfile.
+
+Opening the PSF file ../psf/finalTimeOP.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../psf/outputParameter.info ...
+AMSD: Time accumulated for digital engine, elapsed = 61.5251 ms.
+Spectre Licensing Information:
+Spectre Lic Summary:
+[23:16:08.018547] Cdslmd servers:3000@lic08.ug.kth.se:29000@lic06.ug.kth.se
+[23:16:08.542856] Feature usage summary:
+[23:16:08.542857] Virtuoso_Multi_mode_Simulation
+[23:16:08.542858] Spectre_AMS_MMSIM_Lk
+
+
+Aggregate audit (11:16:08 PM, Thur Feb 19, 2026):
+Time used: CPU = 82.6 s (1m  22.6s), elapsed = 16 s, util. = 515%.
+Time spent in licensing: elapsed = 58.9 ms.
+Peak memory used = 249 Mbytes.
+Simulation started at: 11:15:52 PM, Thur Feb 19, 2026, ended at: 11:16:08 PM, Thur Feb 19, 2026, with elapsed time (wall clock): 16 s.
+spectre completes with 0 errors, 11 warnings, and 12 notices.
+Total License Acquisition Time : 0.0589 s.
+  xmsim  : License Acquisition Time -- 2e-06 s.
+  spectre: License Acquisition Time -- 0.0589 s.
+xmsim: Memory Usage - Final: 87.6M, Peak: 93.3M, Peak virtual: 485.6M
+xmsim: CPU Usage - 7.2s system + 80.4s user = 87.7s total (17.9s, 100.0% cpu)
+TOOL:	xrun(64)	24.09-s008: Exiting on Feb 19, 2026 at 23:16:08 UTC  (total: 00:00:25)

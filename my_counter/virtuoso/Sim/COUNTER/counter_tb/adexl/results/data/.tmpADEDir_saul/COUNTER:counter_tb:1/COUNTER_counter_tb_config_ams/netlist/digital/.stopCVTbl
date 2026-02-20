@@ -1,0 +1,3 @@
+("PRIMLIB" "pmos4" "spectre" "spectre") t
+("PRIMLIB" "nmos4" "spectre" "spectre") t
+("analogLib" "vdc" "spectre" "spectre") t

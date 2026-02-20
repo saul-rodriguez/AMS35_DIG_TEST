@@ -1,0 +1,26 @@
+    M_i_3_0 (inh_vdd A Q_neg inh_vdd) modp w=1.55u l=0.35u as=1.3175e-12 \
+        ad=1.3175e-12 ps=3.25u pd=3.25u nrd=0.3225806 nrs=0.3225806 ng=1
+    M_i_3_1 (Q_neg A inh_vdd inh_vdd) modp w=1.55u l=0.35u as=1.3175e-12 \
+        ad=1.3175e-12 ps=3.25u pd=3.25u nrd=0.3225806 nrs=0.3225806 ng=1
+    M_i_1_3 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_1 (inh_vdd Q_neg Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_2 (Q Q_neg inh_vdd inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_1_0 (inh_vdd Q_neg Q inh_vdd) modp w=2.8u l=0.35u as=2.38e-12 \
+        ad=2.38e-12 ps=4.5u pd=4.5u nrd=0.1785714 nrs=0.1785714 ng=1
+    M_i_0_2 (inh_gnd Q_neg Q inh_gnd) modn w=2.125u l=0.35u as=1.80625e-12 \
+        ad=1.80625e-12 ps=3.825u pd=3.825u nrd=0.2352941 nrs=0.2352941 \
+        ng=1
+    M_i_0_0 (Q Q_neg inh_gnd inh_gnd) modn w=2.125u l=0.35u as=1.80625e-12 \
+        ad=1.80625e-12 ps=3.825u pd=3.825u nrd=0.2352941 nrs=0.2352941 \
+        ng=1
+    M_i_2 (inh_gnd A Q_neg inh_gnd) modn w=1.775u l=0.35u as=1.50875e-12 \
+        ad=1.50875e-12 ps=3.475u pd=3.475u nrd=0.2816901 nrs=0.2816901 \
+        ng=1
+    M_i_0_1 (Q Q_neg inh_gnd inh_gnd) modn w=2.125u l=0.35u as=1.80625e-12 \
+        ad=1.80625e-12 ps=3.825u pd=3.825u nrd=0.2352941 nrs=0.2352941 \
+        ng=1
+ends CLKBUFX16
+// End of subcircuit definition.

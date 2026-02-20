@@ -1,0 +1,3 @@
+define LIB_MAP ( $LIB_MAP \
+, ../../../../../../../../../../../../../../../../../../../opt/pdk/ams/410/verilog/c35b4/c35_CORELIBD.v => c35_CORELIBD \
+)
